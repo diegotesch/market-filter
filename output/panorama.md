@@ -1,77 +1,77 @@
 # Panorama do catalogo
 
-- **180,915** produtos coletados
+- **179,561** produtos coletados
 - **10** feed(s)
 
-- **180,915** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **179,561** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 164,264 | 90.8% |
-| Clovis Calçados BR | 8,198 | 4.5% |
-| Kabum BR | 4,635 | 2.6% |
-| Lauri Esporte | 2,304 | 1.3% |
-| Alianças Imperiais BR | 561 | 0.3% |
+| C&A BR | 162,977 | 90.8% |
+| Clovis Calçados BR | 8,198 | 4.6% |
+| Kabum BR | 4,586 | 2.6% |
+| Lauri Esporte | 2,282 | 1.3% |
+| Alianças Imperiais BR | 559 | 0.3% |
+| Afiliados Galícia Educação | 471 | 0.3% |
 | Legale Lover BR | 468 | 0.3% |
-| Afiliados Galícia Educação | 467 | 0.3% |
-| Shark-Ninja BR | 13 | 0.0% |
+| Shark-Ninja BR | 15 | 0.0% |
 | Exypna | 5 | 0.0% |
 
 ## Faixas de preco
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 71,666 | 39.6% |
-| R$ 100 a 250 | 69,555 | 38.4% |
-| ate R$ 50 | 30,226 | 16.7% |
-| R$ 250 a 500 | 4,828 | 2.7% |
-| R$ 500 a 1.000 | 2,601 | 1.4% |
-| acima de R$ 1.000 | 2,039 | 1.1% |
+| R$ 50 a 100 | 71,113 | 39.6% |
+| R$ 100 a 250 | 69,116 | 38.5% |
+| ate R$ 50 | 29,785 | 16.6% |
+| R$ 250 a 500 | 4,929 | 2.7% |
+| R$ 500 a 1.000 | 2,602 | 1.4% |
+| acima de R$ 1.000 | 2,016 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 86,567 | 47.8% |
+| C&A | 86,069 | 47.9% |
 | Moleca | 551 | 0.3% |
-| ASICS | 549 | 0.3% |
-| ON Running | 533 | 0.3% |
+| ASICS | 547 | 0.3% |
+| ON Running | 522 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
+| Galícia Educação | 471 | 0.3% |
 | Legale Educacional | 468 | 0.3% |
-| Galícia Educação | 467 | 0.3% |
 | Modare | 425 | 0.2% |
 | Melissa | 425 | 0.2% |
-| New Balance | 381 | 0.2% |
-| Columbia | 381 | 0.2% |
+| Columbia | 380 | 0.2% |
+| New Balance | 377 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 36,778 | 20.3% |
-| Moda Masculina > Roupas > Blusas | 15,180 | 8.4% |
-| Moda Feminina > Roupas > Calças | 14,121 | 7.8% |
-| Moda Feminina > Roupas > Shorts | 12,525 | 6.9% |
-| Infantil > Roupas > Blusas | 12,428 | 6.9% |
-| Moda Feminina > Roupas > Vestidos | 8,186 | 4.5% |
-| Moda Masculina > Roupas > Bermudas | 6,536 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,943 | 2.7% |
-| Moda Masculina > Roupas > Calças | 4,661 | 2.6% |
-| Infantil > Roupas > Bermudas | 4,515 | 2.5% |
-| Infantil > Roupas > Calças | 3,488 | 1.9% |
-| Moda Feminina > Moda Íntima > Sutiãs | 2,804 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 36,784 | 20.5% |
+| Moda Masculina > Roupas > Blusas | 14,941 | 8.3% |
+| Moda Feminina > Roupas > Calças | 13,974 | 7.8% |
+| Moda Feminina > Roupas > Shorts | 12,451 | 6.9% |
+| Infantil > Roupas > Blusas | 12,216 | 6.8% |
+| Moda Feminina > Roupas > Vestidos | 8,197 | 4.6% |
+| Moda Masculina > Roupas > Bermudas | 6,442 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,874 | 2.7% |
+| Moda Masculina > Roupas > Calças | 4,625 | 2.6% |
+| Infantil > Roupas > Bermudas | 4,522 | 2.5% |
+| Infantil > Roupas > Calças | 3,493 | 1.9% |
+| Moda Feminina > Moda Íntima > Calcinhas | 2,784 | 1.6% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
 - kit de 2 blocos de notas you can do this — R$ 25.99
-- camiseta infantil de algodão manga longa listrada marrom — R$ 49.99
 - Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
-- camiseta infantil de algodão manga longa listrada marrom — R$ 49.99
+- calça jeans slim plus size - black jeans — R$ 179.99
+- calça jeans slim plus size - black jeans — R$ 179.99
 - calça jeans slim plus size - black jeans — R$ 179.99
 
 **Clovis Calçados BR**
@@ -106,10 +106,10 @@
 - (COMBO) Par de alianças 6mm Mod. R5+ Anel Princesa — R$ 427.90
 - (COMBO) Par de alianças 8mm mod R8 + anel Rainha — R$ 457.90
 
-**Legale Lover BR**
+**Afiliados Galícia Educação**
 
-- Formação do Advogado Trabalhista — R$ 94.90
-- Redação Jurídica — R$ 94.90
-- Visual Law — R$ 94.90
-- Formação do Advogado Criminalista — R$ 94.90
-- Audiência Trabalhista — R$ 94.90
+- WhatsApp com IA para Vendas — R$ 59.90
+- WhatsApp com IA para Atendimento — R$ 59.90
+- Uso Seguro de IA no Trabalho — R$ 59.90
+- Power BI com Copilot — R$ 59.90
+- NotebookLM no Trabalho — R$ 59.90
