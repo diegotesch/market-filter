@@ -1,18 +1,18 @@
 # Panorama do catalogo
 
-- **179,281** produtos coletados
+- **177,940** produtos coletados
 - **10** feed(s)
 
-- **179,281** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **177,940** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 162,770 | 90.8% |
+| C&A BR | 161,484 | 90.8% |
 | Clovis Calçados BR | 8,198 | 4.6% |
-| Kabum BR | 4,532 | 2.5% |
-| Lauri Esporte | 2,262 | 1.3% |
+| Kabum BR | 4,493 | 2.5% |
+| Lauri Esporte | 2,246 | 1.3% |
 | Alianças Imperiais BR | 559 | 0.3% |
 | Afiliados Galícia Educação | 471 | 0.3% |
 | Legale Lover BR | 468 | 0.3% |
@@ -23,46 +23,46 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 71,361 | 39.8% |
-| R$ 100 a 250 | 68,741 | 38.3% |
-| ate R$ 50 | 29,636 | 16.5% |
-| R$ 250 a 500 | 4,928 | 2.7% |
-| R$ 500 a 1.000 | 2,585 | 1.4% |
-| acima de R$ 1.000 | 2,030 | 1.1% |
+| R$ 50 a 100 | 70,832 | 39.8% |
+| R$ 100 a 250 | 68,334 | 38.4% |
+| ate R$ 50 | 29,262 | 16.4% |
+| R$ 250 a 500 | 4,930 | 2.8% |
+| R$ 500 a 1.000 | 2,556 | 1.4% |
+| acima de R$ 1.000 | 2,026 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 85,672 | 47.8% |
+| C&A | 84,673 | 47.6% |
 | Moleca | 551 | 0.3% |
-| ASICS | 543 | 0.3% |
-| ON Running | 511 | 0.3% |
+| ASICS | 539 | 0.3% |
 | Beira Rio | 506 | 0.3% |
+| ON Running | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
 | Galícia Educação | 471 | 0.3% |
 | Legale Educacional | 468 | 0.3% |
 | Modare | 425 | 0.2% |
 | Melissa | 425 | 0.2% |
 | Columbia | 378 | 0.2% |
-| New Balance | 374 | 0.2% |
+| New Balance | 369 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 36,718 | 20.5% |
-| Moda Masculina > Roupas > Blusas | 14,725 | 8.2% |
-| Moda Feminina > Roupas > Calças | 14,058 | 7.8% |
-| Moda Feminina > Roupas > Shorts | 12,481 | 7.0% |
-| Infantil > Roupas > Blusas | 12,261 | 6.8% |
-| Moda Feminina > Roupas > Vestidos | 8,190 | 4.6% |
-| Moda Masculina > Roupas > Bermudas | 6,451 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,916 | 2.7% |
-| Moda Masculina > Roupas > Calças | 4,546 | 2.5% |
-| Infantil > Roupas > Bermudas | 4,519 | 2.5% |
-| Infantil > Roupas > Calças | 3,577 | 2.0% |
-| Moda Feminina > Moda Íntima > Calcinhas | 2,768 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 36,468 | 20.5% |
+| Moda Masculina > Roupas > Blusas | 14,696 | 8.3% |
+| Moda Feminina > Roupas > Calças | 13,933 | 7.8% |
+| Moda Feminina > Roupas > Shorts | 12,397 | 7.0% |
+| Infantil > Roupas > Blusas | 12,166 | 6.8% |
+| Moda Feminina > Roupas > Vestidos | 8,025 | 4.5% |
+| Moda Masculina > Roupas > Bermudas | 6,409 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,886 | 2.7% |
+| Moda Masculina > Roupas > Calças | 4,518 | 2.5% |
+| Infantil > Roupas > Bermudas | 4,511 | 2.5% |
+| Infantil > Roupas > Calças | 3,514 | 2.0% |
+| Moda Feminina > Moda Íntima > Calcinhas | 2,764 | 1.6% |
 
 ## Exemplos de produto
 

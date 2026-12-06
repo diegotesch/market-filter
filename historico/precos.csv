@@ -34,12 +34,12 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 27557779245,46967,Kabum BR,"Adaptador USB-C para HDMI, USB C e USB A, MD9, Alumínio - 7750",49.9,79.99,39.9,79.99,2026-08-19,2026-10-15
 27557779723,46967,Kabum BR,"Mousepad Gamer Havit Control, Extra Grande (900x300mm), Preto - HV-MP830",25.99,29.99,25.99,49.99,2026-08-19,2026-11-07
 27586550449,46967,Kabum BR,"Mouse Gamer Logitech G403 HERO com RGB LIGHTSYNC, 6 Botões Programáveis, Ajuste de Peso e Sensor HERO 25K - 910-005631",239.99,229.99,203.99,298.62,2026-08-19,2026-12-05
-27609436525,46967,Kabum BR,"Headset com fio USB Logitech H390 com Almofadas, Controles de Áudio Integrado e Microfone com Redução de Ruído - 981-000014",199.99,189.99,170.99,229.9,2026-08-19,2026-11-24
+27609436525,46967,Kabum BR,"Headset com fio USB Logitech H390 com Almofadas, Controles de Áudio Integrado e Microfone com Redução de Ruído - 981-000014",219.99,199.99,170.99,229.9,2026-08-19,2026-12-06
 27652111369,46967,Kabum BR,"Headset Gamer Havit, Drivers 53mm, Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",179.99,169.99,169.99,223.99,2026-08-19,2026-12-05
 27673452101,46967,Kabum BR,"Cadeira Gamer Alpha Gamer Zeta, Até 120 Kg, Preto e Vermelho - AGZETA-BK-R",749.99,799.99,649.99,799.99,2026-08-19,2026-09-29
 27720949271,46967,Kabum BR,"Webcam Full HD Logitech C920s com Microfone Embutido, Proteção de Privacidade, Widescreen 1080p, Compatível Logitech Capture - 960-001257",429.99,359.99,359.99,499.99,2026-08-19,2026-11-10
 27849546775,46967,Kabum BR,Teclado e Mouse Logitech MK540 Advanced Sem Fio Multimídia Tecnologia Unifying Cinza ABNT2 - 920-008674,279.99,289.99,272.9,299.99,2026-08-19,2026-10-30
-28234421547,46967,Kabum BR,Mochila Targus Urbanite Plus 15.6´ - TBB582DI70,129.99,189.99,129.99,189.99,2026-08-19,2026-10-27
+28234421547,46967,Kabum BR,Mochila Targus Urbanite Plus 15.6´ - TBB582DI70,229.9,129.99,129.99,229.9,2026-08-19,2026-12-06
 28680567575,46967,Kabum BR,"Nobreak TS Shara UPS Compact Pro Universal 1400VA, 6x Tomadas 10A, Bivolt - 4431",869.99,869.99,869.99,869.99,2026-08-19,2026-08-19
 29220288579,46967,Kabum BR,"Monitor Gamer LG UltraGear 27"", FHD, 240Hz, 1ms, IPS, FreeSync Premium, G-Sync, HDR10, Altura Ajustável - 27GN750-B.AWZ",1619.99,1799.99,1249.99,1799.99,2026-08-19,2026-12-05
 29823513981,46967,Kabum BR,"Cadeira Office Husky 500, Preto, Encosto de Cabeça Fixo, Encosto Ajustável com 3 Níveis, Base em Aço Cromado - HTCD010",949.9,1199.9,599.9,1478.76,2026-08-19,2026-12-02
@@ -2369,7 +2369,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 35787215323,58627,C&A BR,Tint Balm Dailus Margarita De Morango única,19.99,17.99,17.99,19.99,2026-08-18,2026-10-23
 35787215325,58627,C&A BR,Lapiseira Retratil Olhos Marrom única,29.99,23.99,23.99,29.99,2026-08-18,2026-10-23
 35787215326,58627,C&A BR,Máscara Cilios Volume Russo única,29.99,29.99,29.99,29.99,2026-08-18,2026-08-18
-35787377334,46967,Kabum BR,"Placa-Mãe ASUS TUF GAMING A520M-PLUS II, AMD AM4, mATX, DDR4, Preto - 90MB17G0-M0EAY0",579.99,669.99,479.99,669.99,2026-08-19,2026-12-04
+35787377334,46967,Kabum BR,"Placa-Mãe ASUS TUF GAMING A520M-PLUS II, AMD AM4, mATX, DDR4, Preto - 90MB17G0-M0EAY0",669.99,579.99,479.99,669.99,2026-08-19,2026-12-06
 35787839853,58627,C&A BR,kit de 3 calcinhas biquini delírio rosa,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
 35787839854,58627,C&A BR,kit de 3 calcinhas biquini delírio rosa,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
 35787839855,58627,C&A BR,kit de 3 calcinhas biquini delírio rosa,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
@@ -4381,7 +4381,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 37050541248,58627,C&A BR,camiseta de algodão peanuts manhattan 1969 manga curta off white,35.99,35.99,35.99,35.99,2026-08-18,2026-08-18
 37050541249,58627,C&A BR,camiseta de algodão peanuts manhattan 1969 manga curta off white,35.99,35.99,35.99,35.99,2026-08-18,2026-08-18
 37050541256,58627,C&A BR,relógio masculino orient analógico calendário mbss1155a p2sx prateado,299.99,299.99,299.99,299.99,2026-08-18,2026-08-18
-37050753901,46967,Kabum BR,"Cadeira Gamer Ergonômica DT3 Nero XL, Até 150Kg, Com Almofada, Descanso de Braço 4D, Bubble - 13636-9",2499.99,1899.9,1899.9,2499.99,2026-08-19,2026-12-05
+37050753901,46967,Kabum BR,"Cadeira Gamer Ergonômica DT3 Nero XL, Até 150Kg, Com Almofada, Descanso de Braço 4D, Bubble - 13636-9",1999.99,2499.99,1899.9,2499.99,2026-08-19,2026-12-06
 37051928046,58627,C&A BR,vult pó compacto soleil único,50.99,55.99,50.99,55.99,2026-08-18,2026-10-09
 37051928102,58627,C&A BR,corretivo liquido nano hd v310 vult único,21.99,23.99,21.99,23.99,2026-08-18,2026-10-09
 37053476466,46967,Kabum BR,"Mouse Gamer Sem Fio Logitech G Pro X Superlight 2 com Lightspeed, 32000 DPI, Sensor Hero 2, com Bateria Recarregável, Preto - 910-006629",1199.99,759.99,719.99,1199.99,2026-08-19,2026-11-27
@@ -9568,7 +9568,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 37634302104,91942,C&A BR,camiseta de algodão new york verde militar,29.99,35.99,29.99,35.99,2026-08-18,2026-09-01
 37634302105,91942,C&A BR,camiseta de algodão new york verde militar,29.99,35.99,29.99,35.99,2026-08-18,2026-09-01
 37634302435,91942,C&A BR,Máscara para Lábios Kiss NY - Magic Gel Mask - 1Un único,19.99,19.99,19.99,19.99,2026-08-18,2026-08-18
-37634969419,46967,Kabum BR,"Cabo HDMI 2.1 8K Ultra HD ELG Speed, 4K 144hz, 2 Metros - HS8K20",44.9,49.9,39.9,79.99,2026-08-30,2026-12-04
+37634969419,46967,Kabum BR,"Cabo HDMI 2.1 8K Ultra HD ELG Speed, 4K 144hz, 2 Metros - HS8K20",79.99,44.9,39.9,79.99,2026-08-30,2026-12-06
 37637708014,91942,C&A BR,short de moletom infantil com cordão bege,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
 37637708015,91942,C&A BR,short de moletom infantil com cordão bege,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
 37637708016,91942,C&A BR,short de moletom infantil com cordão bege,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
@@ -10269,7 +10269,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 37763916117,91942,C&A BR,camiseta classic feminina de algodão peruano mindset branca,89.99,89.99,89.99,89.99,2026-08-18,2026-08-18
 37764947982,46967,Kabum BR,"Kaspersky Antivírus Standard 10 Dispositivos 1 Ano, Digital para Download - KL1041KDKFS",56.99,196.99,56.99,196.99,2026-08-19,2026-12-02
 37764947985,46967,Kabum BR,"Kaspersky Antivírus Plus 5 Dispositivos 1 Ano, Digital para Download - KL1042KDEFS",197.99,50.99,50.99,197.99,2026-08-25,2026-12-03
-37764947986,46967,Kabum BR,"Kaspersky Antivírus Premium 1 Dispositivo 1 Ano, Digital para Download - KL1047KDAFS",42.99,153.99,42.99,153.99,2026-09-11,2026-12-02
+37764947986,46967,Kabum BR,"Kaspersky Antivírus Premium 1 Dispositivo 1 Ano, Digital para Download - KL1047KDAFS",153.99,42.99,42.99,153.99,2026-09-11,2026-12-06
 37766679572,58627,C&A BR,base bauny tint acabamento acetinado com fps 20 040,45.99,45.99,45.99,45.99,2026-08-18,2026-08-18
 37766679573,58627,C&A BR,base bauny tint acabamento acetinado com fps 20 070,35.99,35.99,35.99,35.99,2026-08-18,2026-08-18
 37766679575,58627,C&A BR,corretivo bauny líquido 090 100,35.99,35.99,35.99,35.99,2026-08-18,2026-08-18
@@ -10790,7 +10790,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 38016718638,91942,C&A BR,short mom jeans plus size destroyed cintura super alta azul,159.99,99.99,99.99,159.99,2026-08-22,2026-10-10
 38016718639,91942,C&A BR,short mom jeans plus size destroyed cintura super alta azul,159.99,99.99,99.99,159.99,2026-08-22,2026-10-10
 38016718640,91942,C&A BR,short mom jeans plus size destroyed cintura super alta azul,159.99,99.99,99.99,159.99,2026-08-22,2026-10-10
-38016719166,46967,Kabum BR,"Mouse Gamer Redragon King Cobra 2, RGB Chroma, 24000DPI, Sensor Óptico, USB, Preto - M711-FPS-1",179.99,189.99,179.9,210.62,2026-08-19,2026-11-11
+38016719166,46967,Kabum BR,"Mouse Gamer Redragon King Cobra 2, RGB Chroma, 24000DPI, Sensor Óptico, USB, Preto - M711-FPS-1",210.62,179.99,179.9,210.62,2026-08-19,2026-12-06
 38017551235,58627,C&A BR,regata de tricot lurex dourada,39.99,39.99,39.99,39.99,2026-08-22,2026-08-22
 38020557489,91942,C&A BR,camiseta de algodão manga curta estampada marrom,29.99,29.99,29.99,29.99,2026-08-18,2026-08-18
 38020557490,91942,C&A BR,camiseta de algodão manga curta estampada marrom,29.99,29.99,29.99,29.99,2026-08-18,2026-08-18
@@ -13154,7 +13154,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 38551612734,91942,C&A BR,perfume paco rabanne 1 million royal edp 100ml único,479.99,799.99,479.99,799.99,2026-08-18,2026-09-02
 38551612737,91942,C&A BR,Perfume Bad Boy Cobalt Masculino Eau De Parfum - 100Ml Único,789.99,789.99,789.99,789.99,2026-08-18,2026-08-18
 38551612749,91942,C&A BR,espuma de limpeza facial ricca,26.99,37.49,26.99,37.49,2026-08-18,2026-09-05
-38551614064,46967,Kabum BR,"Ventoinha Rise Mode Hex Turbine PWM, 120mm, Led ARGB, Branco - RM-H-ARGB-TOR-W",23.99,25.99,18.45,49.99,2026-08-19,2026-11-24
+38551614064,46967,Kabum BR,"Ventoinha Rise Mode Hex Turbine PWM, 120mm, Led ARGB, Branco - RM-H-ARGB-TOR-W",49.99,23.99,18.45,49.99,2026-08-19,2026-12-06
 38556129663,91942,C&A BR,top nadador canelado com bojo removível - preto,69.99,59.99,59.99,69.99,2026-08-18,2026-09-11
 38556129664,91942,C&A BR,top nadador canelado com bojo removível - preto,69.99,59.99,59.99,69.99,2026-08-18,2026-09-11
 38556129665,91942,C&A BR,top nadador canelado com bojo removível - preto,69.99,59.99,59.99,69.99,2026-08-18,2026-09-11
@@ -13961,7 +13961,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 38640093622,58627,C&A BR,calça jeans wide leg cropped cintura super alta azul,159.99,159.99,159.99,159.99,2026-08-18,2026-08-18
 38640093623,58627,C&A BR,calça jeans wide leg cropped cintura super alta azul,159.99,159.99,159.99,159.99,2026-08-18,2026-08-18
 38640335663,46967,Kabum BR,"Microfone Gamer GXTrust GXT 242 Lance Streaming, Podcast, USB - 22614",129.99,159.9,129.99,159.9,2026-08-19,2026-09-29
-38640335689,46967,Kabum BR,"Teclado Mecânico Gamer Razer BlackWidow V3 Tenkeyless, Chroma Razer RGB, Switch Yellow, US, Preto - RZ03-03491800-R3M1",349.99,399.99,349.99,1309.99,2026-08-19,2026-11-24
+38640335689,46967,Kabum BR,"Teclado Mecânico Gamer Razer BlackWidow V3 Tenkeyless, Chroma Razer RGB, Switch Yellow, US, Preto - RZ03-03491800-R3M1",1309.99,349.99,349.99,1309.99,2026-08-19,2026-12-06
 38640335905,46967,Kabum BR,"Suporte Articulado para Monitor de 17 a 32 Evolut ESG-10, Pistão a Gás - ESG-10",159.99,152.42,152.42,195.9,2026-08-19,2026-11-28
 38640335907,46967,Kabum BR,"Suporte Base para Monitor C3Tech, RGB, Suporta Até 50kg Dobrado e 20kg Aberto, 1 Saída USB 3.0 e 3 Saídas USB 2.0, Preto - BM-L100BK",159.99,254.99,159.99,254.99,2026-08-19,2026-09-30
 38641508738,58627,C&A BR,bermuda reta de sarja com bolsos chino verde,119.99,99.99,99.99,139.99,2026-08-18,2026-09-11
@@ -14012,7 +14012,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 38647273098,91942,C&A BR,camiseta de algodão manga curta folhagem verde,29.99,29.99,29.99,29.99,2026-08-18,2026-08-18
 38647273099,91942,C&A BR,camiseta de algodão manga curta folhagem verde,29.99,29.99,29.99,29.99,2026-08-18,2026-08-18
 38647274042,91942,C&A BR,body splash seduction gold kiss new york 200ml,39.99,23.99,23.99,39.99,2026-08-18,2026-12-04
-38647274044,91942,C&A BR,body splash pink romance kiss new york 200ml,28.99,35.99,28.99,35.99,2026-08-18,2026-11-08
+38647274044,91942,C&A BR,body splash pink romance kiss new york 200ml,39.99,28.99,28.99,39.99,2026-08-18,2026-12-06
 38647274057,91942,C&A BR,body splash giovanna baby classic,27.99,34.99,27.99,49.99,2026-08-18,2026-11-07
 38647274058,91942,C&A BR,body splash lady in red kiss new york 235ml,39.99,27.99,27.99,39.99,2026-08-18,2026-12-05
 38647507639,58627,C&A BR,calça carrot de sarja cintura alta com cinto verde,109.99,139.99,109.99,139.99,2026-08-18,2026-09-01
@@ -14029,7 +14029,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 38647508610,58627,C&A BR,camiseta de algodão manga curta folhagem verde,29.99,29.99,29.99,29.99,2026-08-18,2026-08-18
 38647508611,58627,C&A BR,camiseta de algodão manga curta folhagem verde,29.99,29.99,29.99,29.99,2026-08-18,2026-08-18
 38647509747,58627,C&A BR,body splash seduction gold kiss new york 200ml,39.99,23.99,23.99,39.99,2026-08-18,2026-12-04
-38647509749,58627,C&A BR,body splash pink romance kiss new york 200ml,28.99,35.99,28.99,35.99,2026-08-18,2026-11-07
+38647509749,58627,C&A BR,body splash pink romance kiss new york 200ml,39.99,28.99,28.99,39.99,2026-08-18,2026-12-06
 38647509750,58627,C&A BR,body splash lady in red kiss new york 235ml,39.99,27.99,27.99,39.99,2026-08-18,2026-12-04
 38648729825,46967,Kabum BR,"Kaspersky Antivírus Plus 10 Dispositivos 1 Ano, Digital para Download - KL1042KDKFS",55.99,219.99,55.99,219.99,2026-08-19,2026-12-02
 38648729826,46967,Kabum BR,"Kaspersky Antivirus Premium 10 Dispositivos 1 Ano, Digital para Download - KL1047KDKFS",67.99,273.99,67.99,273.99,2026-08-19,2026-12-02
@@ -16363,7 +16363,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 39090769365,91942,C&A BR,cropped de linho alça fina rosa,45.99,45.99,45.99,45.99,2026-08-18,2026-08-18
 39090769366,91942,C&A BR,cropped de linho alça fina rosa,45.99,45.99,45.99,45.99,2026-08-18,2026-08-18
 39090771413,46967,Kabum BR,"Teclado e Mouse Rise Mode Office OF 02, USB, ABNT2, Preto - RM-TM-02-FB",35.99,39.99,35.99,49.99,2026-08-19,2026-10-27
-39090771438,46967,Kabum BR,"Headset Gamer Rise Mode G1 Special Edition White, Driver 50mm, Led Rainbow, USB e P3 3.5mm, Branco - RM-HS-G1SE-W",99.99,266.99,99.99,266.99,2026-08-19,2026-11-11
+39090771438,46967,Kabum BR,"Headset Gamer Rise Mode G1 Special Edition White, Driver 50mm, Led Rainbow, USB e P3 3.5mm, Branco - RM-HS-G1SE-W",266.99,99.99,99.99,266.99,2026-08-19,2026-12-06
 39095693053,46967,Kabum BR,Animal Crossing: New Horizons,349.0,349.0,349.0,349.0,2026-08-19,2026-08-19
 39095693054,46967,Kabum BR,Animal Crossing: Happy Home Paradise DLC,151.0,151.0,151.0,151.0,2026-08-19,2026-08-19
 39095693055,46967,Kabum BR,Donkey Kong Country: Tropical Freeze,233.83,349.0,233.83,349.0,2026-08-19,2026-10-26
@@ -16875,7 +16875,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 39158557946,91942,C&A BR,blusa de flamê básica manga curta decote redondo verde mate,19.99,29.99,19.99,29.99,2026-08-18,2026-09-01
 39158557947,91942,C&A BR,blusa de flamê básica manga curta decote redondo verde mate,19.99,29.99,19.99,29.99,2026-08-18,2026-09-01
 39158557948,91942,C&A BR,blusa de flamê básica manga curta decote redondo verde mate,19.99,29.99,19.99,29.99,2026-08-18,2026-09-01
-39158563743,46967,Kabum BR,"Kit Gamer GXTrust 790 Headset com Microfone, Mouse LED 6400 DPI, Mousepad Antiderrapante, Preto - 25117",99.99,133.99,99.99,159.9,2026-08-19,2026-11-04
+39158563743,46967,Kabum BR,"Kit Gamer GXTrust 790 Headset com Microfone, Mouse LED 6400 DPI, Mousepad Antiderrapante, Preto - 25117",159.9,99.99,99.99,159.9,2026-08-19,2026-12-06
 39162593380,46967,Kabum BR,"Nobreak Gamer Ragtech One Up Nitro 2000VA (1400W), Senoidal, RGB, bivolt - 4590",1999.99,2029.99,1929.99,2099.99,2026-08-19,2026-10-21
 39162593525,46967,Kabum BR,"Headset Gamer Infantil Sem Fio HyperX Cloud Mini Bluetooth, Limitador de Volume, Branco - 7G8F2AA",55.99,59.99,55.99,259.9,2026-08-19,2026-11-25
 39163704528,91942,C&A BR,calça skinny jeans com bolsos azul,119.99,149.99,119.99,149.99,2026-08-22,2026-09-01
@@ -17846,7 +17846,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 39279223507,91942,C&A BR,short saia jeans juvenil transpassado azul,89.99,89.99,89.99,89.99,2026-08-22,2026-08-22
 39279223508,91942,C&A BR,short saia jeans juvenil transpassado azul,89.99,89.99,89.99,89.99,2026-08-22,2026-08-22
 39279223509,91942,C&A BR,short saia jeans juvenil transpassado azul,89.99,89.99,89.99,89.99,2026-08-22,2026-08-22
-39279236792,46967,Kabum BR,"Cadeira Gamer Corsair TC100 Relaxed Leatherette, Até 120Kg, Com Almofadas, Reclinável, Cilindro de Gás Classe 4, Preto - CF-9010050-WW",1999.98,1499.99,1099.99,1999.98,2026-08-19,2026-12-05
+39279236792,46967,Kabum BR,"Cadeira Gamer Corsair TC100 Relaxed Leatherette, Até 120Kg, Com Almofadas, Reclinável, Cilindro de Gás Classe 4, Preto - CF-9010050-WW",1499.99,1999.98,1099.99,1999.98,2026-08-19,2026-12-06
 39279236793,46967,Kabum BR,"Cadeira Gamer Corsair TC100 Relaxed Fabric, Até 120Kg, Com Almofadas, Reclinável, Cilindro de Gás Classe 4, Preto - CF-9010051-WW",1299.9,1279.99,1099.99,1299.9,2026-08-19,2026-11-07
 39279236794,46967,Kabum BR,"Cadeira Gamer Corsair TC100 Relaxed Fabric, Até 120Kg, Com Almofadas, Reclinável, Cilindro de Gás Classe 4, Preto e Cinza - CF-9010052-WW",1399.99,1400.0,1099.99,1910.78,2026-08-19,2026-11-24
 39280796639,58627,C&A BR,camisa infantil de algodão texturizada branca,79.99,99.99,79.99,99.99,2026-08-18,2026-09-01
@@ -22519,7 +22519,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 39668649826,58627,C&A BR,base mari maria cover up 20a,59.99,45.99,45.99,59.99,2026-08-18,2026-11-20
 39668649830,58627,C&A BR,base mari maria cover up 33v,59.99,37.99,37.99,59.99,2026-08-18,2026-12-03
 39668649831,58627,C&A BR,base mari maria cover up 34n,59.99,39.99,39.99,59.99,2026-08-18,2026-12-04
-39668649837,58627,C&A BR,base mari maria cover up 36o,37.99,37.99,37.99,37.99,2026-08-18,2026-08-18
+39668649837,58627,C&A BR,base mari maria cover up 36o,59.99,37.99,37.99,59.99,2026-08-18,2026-12-06
 39671846319,91942,C&A BR,tênis infantil com velcro metalizado branco,99.99,109.99,99.99,109.99,2026-08-18,2026-09-15
 39671846320,91942,C&A BR,tênis infantil com velcro metalizado branco,99.99,109.99,99.99,109.99,2026-08-18,2026-09-15
 39671846321,91942,C&A BR,tênis infantil com velcro metalizado branco,99.99,109.99,99.99,109.99,2026-08-18,2026-09-15
@@ -22540,7 +22540,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 39671847332,91942,C&A BR,base mari maria cover up 20a,59.99,45.99,45.99,59.99,2026-08-18,2026-11-20
 39671847336,91942,C&A BR,base mari maria cover up 33v,59.99,37.99,37.99,59.99,2026-08-18,2026-12-03
 39671847337,91942,C&A BR,base mari maria cover up 34n,59.99,39.99,39.99,59.99,2026-08-18,2026-12-04
-39671847343,91942,C&A BR,base mari maria cover up 36o,37.99,37.99,37.99,37.99,2026-08-18,2026-08-18
+39671847343,91942,C&A BR,base mari maria cover up 36o,59.99,37.99,37.99,59.99,2026-08-18,2026-12-06
 39672286580,58627,C&A BR,regata de tricot decote redondo bege,45.99,45.99,45.99,45.99,2026-08-18,2026-08-18
 39672286581,58627,C&A BR,regata de tricot decote redondo bege,45.99,45.99,45.99,45.99,2026-08-18,2026-08-18
 39672286582,58627,C&A BR,regata de tricot decote redondo bege,45.99,45.99,45.99,45.99,2026-08-18,2026-08-18
@@ -23741,7 +23741,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 39911218901,91942,C&A BR,saia longa de tule com paetê mindset off white,119.99,119.99,119.99,119.99,2026-08-18,2026-08-18
 39911218902,91942,C&A BR,saia longa de tule com paetê mindset off white,119.99,119.99,119.99,119.99,2026-08-18,2026-08-18
 39911218903,91942,C&A BR,saia longa de tule com paetê mindset off white,119.99,119.99,119.99,119.99,2026-08-18,2026-08-18
-39918597040,46967,Kabum BR,"Processador Intel Core Ultra 7 265KF, 3.9GHz (5.5GHz Turbo), Cache 30MB, 20 Núcleos, 20 Threads, LGA 1851, Sem Vídeo Integrado - BX80768265KF",1859.99,2942.63,1609.99,2942.63,2026-08-22,2026-12-03
+39918597040,46967,Kabum BR,"Processador Intel Core Ultra 7 265KF, 3.9GHz (5.5GHz Turbo), Cache 30MB, 20 Núcleos, 20 Threads, LGA 1851, Sem Vídeo Integrado - BX80768265KF",2942.63,1859.99,1609.99,2942.63,2026-08-22,2026-12-06
 39923391482,98680,Clovis Calçados BR,Chinelo Masculino Sprint Rider - 12015 PRETO/VERMELHO 01 37/38,59.99,59.99,59.99,59.99,2026-08-09,2026-08-09
 39923391488,98680,Clovis Calçados BR,Sandália Infantil Feminina Fofurinha Zaxynina 18988 LILÁS 20,59.99,59.99,59.99,59.99,2026-08-09,2026-08-09
 39932252593,46967,Kabum BR,"Headset Gamer Corsair HS55 Stereo P2 3.5mm, Drivers 50mm, Branco - CA-9011261-NA",209.99,279.99,209.99,349.9,2026-08-19,2026-11-20
@@ -24337,7 +24337,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 40074538106,58627,C&A BR,biquíni calcinha tanga dupla face folhagens verde,59.99,59.99,59.99,59.99,2026-08-22,2026-08-22
 40074538107,58627,C&A BR,biquíni calcinha tanga dupla face folhagens verde,59.99,59.99,59.99,59.99,2026-08-22,2026-08-22
 40074538108,58627,C&A BR,biquíni calcinha tanga dupla face folhagens verde,59.99,59.99,59.99,59.99,2026-08-22,2026-08-22
-40075062681,46967,Kabum BR,"Cabo de Rede Patch Cord CAT.6 Plus Cable,10m, Azul - PC-ETH6U100BL",24.9,28.99,21.9,28.99,2026-08-19,2026-08-25
+40075062681,46967,Kabum BR,"Cabo de Rede Patch Cord CAT.6 Plus Cable,10m, Azul - PC-ETH6U100BL",28.99,24.9,21.9,28.99,2026-08-19,2026-12-06
 40077525873,98680,Clovis Calçados BR,Bota Infantil Feminina Fanfik Style Kidy 3630005 CAFÉ 28,149.99,149.99,149.99,149.99,2026-08-09,2026-08-09
 40077525874,98680,Clovis Calçados BR,Tamanco Feminino Flat Moleca 5525105 MARFIM 34,79.99,79.99,79.99,79.99,2026-08-09,2026-08-09
 40077525875,98680,Clovis Calçados BR,Sapatênis Masculino Star Ferracini 1056 MARINHO 01 45,319.99,319.99,319.99,319.99,2026-08-09,2026-08-09
@@ -24526,7 +24526,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 40128815023,98680,Clovis Calçados BR,Sapato Feminino Salto Baixo Modare - 7016461 NATURAL 35,99.99,99.99,99.99,99.99,2026-08-09,2026-08-09
 40136365471,46967,Kabum BR,"Cadeira Gamer Thunderx3 TGC12 Profissional, Até 120kg, Com Almofadas, Reclinável, Descanso de Braço 2D, Rosa e Preto - 78203",1099.99,1189.9,1099.99,1189.9,2026-08-19,2026-11-21
 40136365492,46967,Kabum BR,"Caixa de Som Portátil JBL CLIP5, Bluetooth, IP67, Preto - JBLCLIP5",340.51,369.9,304.9,519.99,2026-08-19,2026-12-04
-40136365508,46967,Kabum BR,"Monitor Gamer AOC 24"", Full HD, 100Hz, 1ms, Adaptive-Sync, HDR, Preto - 24B35HM2",499.99,599.99,499.99,650.0,2026-08-19,2026-10-30
+40136365508,46967,Kabum BR,"Monitor Gamer AOC 24"", Full HD, 100Hz, 1ms, Adaptive-Sync, HDR, Preto - 24B35HM2",650.0,499.99,499.99,650.0,2026-08-19,2026-12-06
 40136365517,46967,Kabum BR,"Kit Teclado e Mouse Gamer Cooler Master Devastador 3, RGB, 4800 DPI, US, Preto - SGB-3000-KKMF4-US",199.99,309.9,199.99,309.9,2026-08-19,2026-11-04
 40138642793,97992,Alianças Imperiais BR,Anel Solitário Moeda Antiga com Zircônias Mod. Delhi,157.9,147.9,147.9,157.9,2026-08-09,2026-09-26
 40138642794,97992,Alianças Imperiais BR,Par Alianças 10mm Com 24 Pedras mod. Onix + Anel Delhi,597.9,559.9,559.9,597.9,2026-08-09,2026-09-26
@@ -28767,7 +28767,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 40704162311,91942,C&A BR,camiseta de algodão peruano bold manga curta azul,99.99,119.99,99.99,119.99,2026-08-18,2026-09-01
 40704162312,91942,C&A BR,camiseta de algodão peruano bold manga curta azul,99.99,119.99,99.99,119.99,2026-08-18,2026-09-01
 40704166945,46967,Kabum BR,"Suporte de Mesa para Monitor de 14"" a 32"" Vinik SM420C, com Base de Vidro e Organizador de Cabos, VESA, Preto - 152839",129.99,129.99,129.99,129.99,2026-08-19,2026-08-19
-40704166946,46967,Kabum BR,"Monitor Gamer Rise Mode Elite 27"", FHD, 165Hz, IPS, FreeSync, HDR 400, DisplayPort e HDMI, sRGB 99%, Preto - RM-MOG-27F165FH-B",799.99,949.99,799.99,949.99,2026-08-19,2026-12-05
+40704166946,46967,Kabum BR,"Monitor Gamer Rise Mode Elite 27"", FHD, 165Hz, IPS, FreeSync, HDR 400, DisplayPort e HDMI, sRGB 99%, Preto - RM-MOG-27F165FH-B",949.99,799.99,799.99,949.99,2026-08-19,2026-12-06
 40707974526,91942,C&A BR,regata esportiva básica decote nadador cinza,39.99,39.99,39.99,39.99,2026-08-18,2026-08-18
 40707974527,91942,C&A BR,regata esportiva básica decote nadador cinza,39.99,39.99,39.99,39.99,2026-08-18,2026-08-18
 40707974528,91942,C&A BR,regata esportiva básica decote nadador cinza,39.99,39.99,39.99,39.99,2026-08-18,2026-08-18
@@ -32143,7 +32143,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 41034464990,58627,C&A BR,bermuda masculina com recorte lateral preta,89.99,89.99,89.99,89.99,2026-08-18,2026-08-18
 41036910714,46967,Kabum BR,"MacBook Air Apple 15"" Chip M4, CPU 10 Núcleos, GPU 10 Núcleos, Neural Engine 16 Núcleos, 16GB RAM, SSD 256GB, Estelar - MW1J3BZ/A",10199.99,12299.99,10159.99,13589.9,2026-08-19,2026-09-22
 41036910721,46967,Kabum BR,"iPad Air Apple 13"" 128GB, Chip M3, Wi-Fi + Cellular, Câmera Traseira 12MP, Cinza-espacial - MCJ14BZ/A",7999.99,10999.0,4999.99,10999.0,2026-08-19,2026-12-04
-41036910722,46967,Kabum BR,"iPad Air Apple 13"" 128GB, Chip M3, Wi-Fi + Cellular, Câmera Traseira 12MP, Azul - MCJ24BZ/A",7999.99,10999.99,5499.99,10999.99,2026-08-19,2026-12-04
+41036910722,46967,Kabum BR,"iPad Air Apple 13"" 128GB, Chip M3, Wi-Fi + Cellular, Câmera Traseira 12MP, Azul - MCJ24BZ/A",10999.99,7999.99,5499.99,10999.99,2026-08-19,2026-12-06
 41036910723,46967,Kabum BR,"iPad Air Apple 13"" 128GB, Chip M3, Wi-Fi + Cellular, Câmera Traseira 12MP, Estelar - MCJ34BZ/A",7999.99,10999.0,5799.99,10999.0,2026-08-19,2026-12-04
 41036910724,46967,Kabum BR,"iPad Air Apple 13"" 256GB, Chip M3, Wi-Fi + Cellular, Câmera Traseira 12MP, Cinza-espacial - MCJ54BZ/A",7999.99,12799.0,5499.99,12799.0,2026-08-19,2026-12-04
 41036910725,46967,Kabum BR,"iPad Air Apple 13"" 256GB, Chip M3, Wi-Fi + Cellular, Câmera Traseira 12MP, Azul - MCJ64BZ/A",12199.0,6999.99,5199.99,12199.0,2026-08-19,2026-11-21
@@ -32556,7 +32556,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 41083963808,58627,C&A BR,camiseta oversized masculina de moletom sem felpa bege,59.99,59.99,59.99,59.99,2026-08-23,2026-08-23
 41083963809,58627,C&A BR,camiseta oversized masculina de moletom sem felpa bege,59.99,59.99,59.99,59.99,2026-08-23,2026-08-23
 41083963810,58627,C&A BR,camiseta oversized masculina de moletom sem felpa bege,59.99,59.99,59.99,59.99,2026-08-23,2026-08-23
-41084262767,46967,Kabum BR,"Placa-Mãe ASUS TUF GAMING X870-PLUS WIFI 7, AMD AM5, DDR5, WIFI, Preto - 90MB1IU0-M0EAY0",2198.99,3499.99,1899.99,3499.99,2026-08-19,2026-11-27
+41084262767,46967,Kabum BR,"Placa-Mãe ASUS TUF GAMING X870-PLUS WIFI 7, AMD AM5, DDR5, WIFI, Preto - 90MB1IU0-M0EAY0",3499.99,2198.99,1899.99,3499.99,2026-08-19,2026-12-06
 41085035446,58627,C&A BR,polo masculina de algodão peruano bold manga curta preta,139.99,139.99,139.99,139.99,2026-08-18,2026-08-18
 41085035447,58627,C&A BR,polo masculina de algodão peruano bold manga curta preta,139.99,139.99,139.99,139.99,2026-08-18,2026-08-18
 41085035448,58627,C&A BR,polo masculina de algodão peruano bold manga curta preta,139.99,139.99,139.99,139.99,2026-08-18,2026-08-18
@@ -34096,7 +34096,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 41209398212,91942,C&A BR,boné de sarja aba curva a little bit dramatic azul,39.99,49.99,39.99,49.99,2026-08-18,2026-09-01
 41209526060,58627,C&A BR,meia cano longo stitch azul,15.99,15.99,15.99,15.99,2026-08-22,2026-08-22
 41209526227,58627,C&A BR,boné de sarja aba curva a little bit dramatic azul,39.99,49.99,39.99,49.99,2026-08-18,2026-09-01
-41209862759,46967,Kabum BR,"Water Cooler Segotep Bezer 240 ARGB, 240mm, Preto - BeZer 240 ARGB",219.99,209.99,209.99,239.99,2026-08-19,2026-12-03
+41209862759,46967,Kabum BR,"Water Cooler Segotep Bezer 240 ARGB, 240mm, Preto - BeZer 240 ARGB",265.9,219.99,209.99,265.9,2026-08-19,2026-12-06
 41209862760,46967,Kabum BR,"Water Cooler Segotep Bezer 240 ARGB, 240mm, Branco - BeZer 240 ARGB-W",245.99,251.99,239.99,326.99,2026-08-19,2026-12-04
 41209862782,46967,Kabum BR,"Roteador Mesh Wi-fi 6 Gigabit Tp-link, Dual-Band AX3000, Branco - Halo H80X",579.9,699.9,579.9,699.9,2026-09-02,2026-10-07
 41209862791,46967,Kabum BR,"Headset Gamer XT Racer Supreme XTH-320, RGB, Drivers de 50mm, USB 2.0, Profissional, Preto - XTH-320",99.99,169.99,99.99,209.99,2026-08-19,2026-11-02
@@ -38792,7 +38792,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 41650297316,98680,Clovis Calçados BR,Mochila Masculina Royal Style 3504 MARINHO,99.99,99.99,99.99,99.99,2026-08-09,2026-08-09
 41651168084,46967,Kabum BR,"Monitor VX Pro 15.4"", HD, HDMI e VGA, Preto - VX154X",199.99,229.9,129.99,229.9,2026-08-19,2026-11-16
 41651168093,46967,Kabum BR,"Gabinete Gamer Asus ProArt PA602, E-ATX, Full Tower, Lateral em Vidro Temperado, PWM 2x200mm e 1x 140mm Fan, Preto - 90DC00J0-B00000",1799.99,1999.99,1499.99,1999.99,2026-08-19,2026-10-21
-41651168113,46967,Kabum BR,"Roteador Acer Predator Connect T7 BE11000, Wi-Fi 7, Três Bandas, Branco - FF.G2RTA.007",599.0,1499.9,569.9,1799.9,2026-08-19,2026-12-03
+41651168113,46967,Kabum BR,"Roteador Acer Predator Connect T7 BE11000, Wi-Fi 7, Três Bandas, Branco - FF.G2RTA.007",1799.9,599.0,569.9,1799.9,2026-08-19,2026-12-06
 41654851325,91942,C&A BR,sandália fechada infantil stitch azul,39.99,39.99,39.99,39.99,2026-08-18,2026-08-18
 41654851326,91942,C&A BR,sandália fechada infantil stitch azul,39.99,39.99,39.99,39.99,2026-08-18,2026-08-18
 41654851327,91942,C&A BR,sandália fechada infantil stitch azul,39.99,39.99,39.99,39.99,2026-08-18,2026-08-18
@@ -39091,7 +39091,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 41681858548,58627,C&A BR,tênis infantil cano médio lilo e stitch rosa,89.99,89.99,89.99,89.99,2026-08-22,2026-08-22
 41681858549,58627,C&A BR,tênis infantil cano médio lilo e stitch rosa,89.99,89.99,89.99,89.99,2026-08-22,2026-08-22
 41681858550,58627,C&A BR,tênis infantil cano médio lilo e stitch rosa,89.99,89.99,89.99,89.99,2026-08-22,2026-08-22
-41682592390,46967,Kabum BR,"Nobreak Gamer Ragtech One Up Predator Senoidal, 800VA, 560W, RGB, Bateria Interna, Entrada Bivolt - 4570",899.99,1926.47,899.99,1926.47,2026-08-19,2026-11-17
+41682592390,46967,Kabum BR,"Nobreak Gamer Ragtech One Up Predator Senoidal, 800VA, 560W, RGB, Bateria Interna, Entrada Bivolt - 4570",1926.47,899.99,899.99,1926.47,2026-08-19,2026-12-06
 41682592454,46967,Kabum BR,"Gabinete Gamer NZXT H510i Rivals Edição Limitada, Mid Tower, RGB, ATX, Lateral em Vidro Lateral, Amarelo - CA-H510I-MH-RV",825.88,779.99,779.99,825.88,2026-08-19,2026-09-02
 41683312111,58627,C&A BR,vestido infantil com tule floral metalizado off white,99.99,99.99,99.99,99.99,2026-08-18,2026-08-18
 41683312112,58627,C&A BR,vestido infantil com tule floral metalizado off white,99.99,99.99,99.99,99.99,2026-08-18,2026-08-18
@@ -40762,7 +40762,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 41814970449,58627,C&A BR,polo básica feminina de algodão manga curta canelada cinza,69.99,89.99,69.99,89.99,2026-08-18,2026-09-01
 41814970450,58627,C&A BR,polo básica feminina de algodão manga curta canelada cinza,69.99,89.99,69.99,89.99,2026-08-18,2026-09-01
 41814970451,58627,C&A BR,polo básica feminina de algodão manga curta canelada cinza,69.99,89.99,69.99,89.99,2026-08-18,2026-09-01
-41815273079,46967,Kabum BR,"Mouse Gamer Redragon Plank, RGB, 16000 DPI, 9 Botões, Preto - M812-RGB",99.99,125.9,99.99,125.9,2026-08-19,2026-12-04
+41815273079,46967,Kabum BR,"Mouse Gamer Redragon Plank, RGB, 16000 DPI, 9 Botões, Preto - M812-RGB",125.9,99.99,99.99,125.9,2026-08-19,2026-12-06
 41815273128,46967,Kabum BR,"Headset Fifine H3, RGB, USB, PS4, PS5, XBOX, Branco - H3W",159.99,159.9,139.99,299.99,2026-08-19,2026-09-17
 41815273147,46967,Kabum BR,"Teclado Óptico Gamer NZXT Function 2 Full Size, RBG, USB-C, Layout US, Preto - KB-001NB-US",599.99,929.98,599.9,929.98,2026-08-19,2026-10-14
 41815273148,46967,Kabum BR,"Teclado Óptico Gamer NZXT Function 2 Full Size, RBG, USB-C, Layout US, Branco - KB-001NW-US",549.99,599.99,549.99,929.98,2026-08-19,2026-10-21
@@ -44483,7 +44483,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 42018391166,91942,C&A BR,blusa básica decote v manga curta roxo claro,39.99,39.99,39.99,39.99,2026-08-22,2026-08-22
 42018391167,91942,C&A BR,blusa básica decote v manga curta roxo claro,39.99,39.99,39.99,39.99,2026-08-22,2026-08-22
 42018401509,46967,Kabum BR,"Cadeira Gamer XT Racer Viking Series, Até 120Kg, Com Almofadas, Reclinável, Descanso de Braço 3D, Preto - XTR-014",999.99,899.99,799.99,999.99,2026-08-19,2026-12-04
-42018401533,46967,Kabum BR,"Controle Bluetooth 8BitDo Ultimate, Preto - 80NA02",369.0,385.9,369.0,385.9,2026-08-19,2026-11-18
+42018401533,46967,Kabum BR,"Controle Bluetooth 8BitDo Ultimate, Preto - 80NA02",385.9,369.0,369.0,385.9,2026-08-19,2026-12-06
 42020298174,58627,C&A BR,bermuda baggy masculina jeans destroyed azul,129.99,139.99,129.99,139.99,2026-08-18,2026-09-01
 42020298175,58627,C&A BR,bermuda baggy masculina jeans destroyed azul,129.99,139.99,129.99,139.99,2026-08-18,2026-09-01
 42020298176,58627,C&A BR,bermuda baggy masculina jeans destroyed azul,129.99,139.99,129.99,139.99,2026-08-18,2026-09-01
@@ -54142,7 +54142,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 42376672268,58627,C&A BR,relógio masculino orient solartech analógico calendário mbss1502 d1sx prateado,599.99,599.99,599.99,599.99,2026-08-19,2026-08-19
 42376672270,58627,C&A BR,relógio feminino orient analógico fbss0145s1sx prateado,659.99,659.99,659.99,659.99,2026-08-18,2026-08-18
 42376672273,58627,C&A BR,relógio masculino orient analógico calendário mbss1502p1sx prateado,599.99,599.99,599.99,599.99,2026-08-18,2026-08-18
-42378909374,46967,Kabum BR,"Mouse Bungee Gamer Redragon , Preto - MA301",69.99,99.99,69.99,99.99,2026-08-23,2026-11-28
+42378909374,46967,Kabum BR,"Mouse Bungee Gamer Redragon , Preto - MA301",99.99,69.99,69.99,99.99,2026-08-23,2026-12-06
 42378909384,46967,Kabum BR,"Headset Gamer Sem Fio Redragon Zeus Pro, 7.1, Driver 53mm, Bluetooth, Preto - H510-PRO",483.99,319.99,279.99,483.99,2026-08-19,2026-11-19
 42378909390,46967,Kabum BR,"Mouse Gamer Sem Fio Redragon ST4R Pro, 26000 DPI, 6 Botões, Bluetooth, Preto - M917GB-PRO",299.99,159.99,159.99,299.99,2026-08-19,2026-12-03
 42379704171,58627,C&A BR,chinelo havaianas slim squar azul,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
@@ -55488,7 +55488,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 42445767896,46967,Kabum BR,"Monitor Gamer ASUS TUF 27"", Full HD, 240Hz, 0.3ms, Fast IPS, VRR, G-Sync Comp, FreeSync Premium, HDR10, Som Integrado, Preto - VG279QM5A",2000.0,1199.99,999.99,2000.0,2026-08-19,2026-12-02
 42445767898,46967,Kabum BR,"Gabinete Gamer Corsair iCUE Link 5000T LX RGB, Mid-Tower, E-ATX, Vidro Temperado, 3x FANs, Branco - CC-9011299-WW",1910.99,1699.99,1699.99,1910.99,2026-08-19,2026-09-08
 42445767900,46967,Kabum BR,"Gabinete Gamer Corsair 5000T Mid-Tower, E-ATX, Lateral em Vidro temperado, Sem FANs, Branco - CC-9011301-WW",939.99,939.99,939.99,939.99,2026-08-19,2026-08-19
-42445767916,46967,Kabum BR,"Cadeira De Escritório Ergonômica DT3 Diana+, Até 150Kg, Ajuste de Altura, Preto - 14445-8",1549.9,1499.9,1429.99,1599.9,2026-08-19,2026-11-18
+42445767916,46967,Kabum BR,"Cadeira De Escritório Ergonômica DT3 Diana+, Até 150Kg, Ajuste de Altura, Preto - 14445-8",1599.9,1549.9,1429.99,1599.9,2026-08-19,2026-12-06
 42445767921,46967,Kabum BR,"Bolsa HORI Slim Tough Pouch, para Nintendo Switch, Preta - NSW-810U",248.99,248.99,248.99,248.99,2026-08-22,2026-08-22
 42445886935,91942,C&A BR,regata básica feminina de algodão canelada off white,39.99,49.99,39.99,49.99,2026-08-18,2026-09-01
 42445886936,91942,C&A BR,regata básica feminina de algodão canelada off white,39.99,49.99,39.99,49.99,2026-08-18,2026-09-01
@@ -57806,7 +57806,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 42577748528,58627,C&A BR,short jeans infantil com bordado stitch azul,89.99,89.99,89.99,89.99,2026-08-18,2026-08-18
 42577748529,58627,C&A BR,short jeans infantil com bordado stitch azul,89.99,89.99,89.99,89.99,2026-08-18,2026-08-18
 42577748769,58627,C&A BR,kit relógio feminino mondaine analógico 32698l0mvne3kc prateado,229.99,229.99,229.99,229.99,2026-08-18,2026-08-18
-42580029701,46967,Kabum BR,Kit reposição para Robô Aspirador KABUM! smart 500/700 - 1 Reservatório de Água + 2 Panos de Limpeza - KSHPR193,39.99,99.9,39.99,99.9,2026-08-19,2026-11-17
+42580029701,46967,Kabum BR,Kit reposição para Robô Aspirador KABUM! smart 500/700 - 1 Reservatório de Água + 2 Panos de Limpeza - KSHPR193,99.9,39.99,39.99,99.9,2026-08-19,2026-12-06
 42580030148,46967,Kabum BR,"iPhone 16 Apple 128GB, Câmera Dupla de 48MP, Tela 6.1"", Branco",5799.0,5499.99,4849.99,5799.0,2026-08-19,2026-10-13
 42580911120,58627,C&A BR,conjunto curto infantil de algodão homem aranha off white,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
 42580911121,58627,C&A BR,conjunto curto infantil de algodão homem aranha off white,59.99,59.99,59.99,59.99,2026-08-18,2026-08-18
@@ -59886,7 +59886,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 42747195526,58627,C&A BR,blush iluminador bruna tavares cushion glow peach,48.99,69.99,48.99,69.99,2026-08-18,2026-09-04
 42747195527,58627,C&A BR,blush iluminador bruna tavares cushion glow coral,44.99,48.99,44.99,69.99,2026-08-18,2026-10-08
 42747195528,58627,C&A BR,blush iluminador bruna tavares cushion glow wine,44.99,48.99,44.99,69.99,2026-08-18,2026-10-09
-42748393047,46967,Kabum BR,"Monitor Gamer AOC 23.8"", Full HD, 200Hz, 0.3ms, IPS, G-Sync, HDR, Ângulo Ajustável, Preto - 24G42HE",779.99,1043.69,709.99,1043.69,2026-08-19,2026-12-05
+42748393047,46967,Kabum BR,"Monitor Gamer AOC 23.8"", Full HD, 200Hz, 0.3ms, IPS, G-Sync, HDR, Ângulo Ajustável, Preto - 24G42HE",1043.69,779.99,709.99,1043.69,2026-08-19,2026-12-06
 42748393050,46967,Kabum BR,"Suporte de Mesa Articulado Bluecase Ergo Flexy para Monitor, 17"" a 32"", com Portas USB, Suspensão Mecânica, Até 9kg, Preto - BSMTS01U-1BBX",129.99,135.9,109.9,135.9,2026-08-19,2026-09-30
 42748393062,46967,Kabum BR,"Luminária de Mesa Elements Solare, LED, Bivolt, Cinza - 71181",599.99,765.9,449.9,765.9,2026-08-19,2026-12-03
 42748393063,46967,Kabum BR,"Luminária de Mesa Elements Solare, LED, Bivolt, Bege - 71180",599.99,699.9,449.9,699.9,2026-08-19,2026-12-03
@@ -67281,7 +67281,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43084882851,58627,C&A BR,minissaia feminina jeans texturizada azul,59.99,99.99,59.99,99.99,2026-08-18,2026-09-01
 43084882852,58627,C&A BR,minissaia feminina jeans texturizada azul,59.99,99.99,59.99,99.99,2026-08-18,2026-09-01
 43088260050,46967,Kabum BR,"Apple Watch Series 11 GPS + Cellular, Caixa Natural de titânio de 46 mm, Pulseira Esportiva Cinza-Pedra, Tamanho M/G - MFCX4AM/A",6249.98,6249.99,6249.98,9899.0,2026-08-19,2026-11-20
-43088260051,46967,Kabum BR,"Apple Watch Series 11 GPS + Cellular, Caixa Natural de Titânio de 46 mm, Pulseira Natural Estilo Milanês, Tamanho M/G - MFD04AM/A",6839.99,6999.99,6839.99,6999.99,2026-08-19,2026-10-20
+43088260051,46967,Kabum BR,"Apple Watch Series 11 GPS + Cellular, Caixa Natural de Titânio de 46 mm, Pulseira Natural Estilo Milanês, Tamanho M/G - MFD04AM/A",10499.0,6839.99,6839.99,10499.0,2026-08-19,2026-12-06
 43088260052,46967,Kabum BR,"Apple Watch Series 11 GPS + Cellular, Caixa Ardósia de Titânio de 46 mm, Pulseira Esportiva Preta, Tamanho M/G - MFD24AM/A",9899.0,7299.99,6149.99,9899.0,2026-08-19,2026-11-28
 43088260053,46967,Kabum BR,"Apple Watch Series 11 GPS + Cellular, Caixa Dourada de Titânio de 46 mm, Pulseira Esportiva Blush-clara, Tamanho M/G - MFD64AM/A",6149.99,9899.0,6149.99,9899.0,2026-08-19,2026-10-01
 43088260061,46967,Kabum BR,"Headset Gamer JBL Quantum 250, Com Micicrofone, Preto - JBLQTUM250BLK",279.99,229.99,229.99,399.99,2026-08-19,2026-11-25
@@ -72796,7 +72796,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43294094068,46967,Kabum BR,"Teclado Mecânico Gamer Razer BlackWidow V3, Chroma RGB, Switch Green, Edição Especial, Layout US - RZ03-03543300-R3U1",399.99,399.99,399.99,399.99,2026-08-20,2026-08-20
 43294094069,46967,Kabum BR,"Mouse Gamer Razer Cobra, Chroma RGB, 8500 DPI, Pokémon Kanto Starters Edition - RZ01-04650400-R3M1",699.99,339.99,339.9,699.99,2026-08-19,2026-11-29
 43294094070,46967,Kabum BR,"Headset Gamer JBL Quantum 250, Com Microfone, Branco - JBLQTUM250WHT",299.99,229.99,229.99,420.0,2026-08-19,2026-12-04
-43294094071,46967,Kabum BR,"Headset Gamer JBL Quantum 250, Com Microfone, Roxo - JBLQTUM250PUR",239.99,209.99,173.99,499.99,2026-08-19,2026-12-02
+43294094071,46967,Kabum BR,"Headset Gamer JBL Quantum 250, Com Microfone, Roxo - JBLQTUM250PUR",499.99,239.99,173.99,499.99,2026-08-19,2026-12-06
 43294217059,91942,C&A BR,camiseta amalfi juvenil em algodão estampada off white,39.99,39.99,39.99,39.99,2026-08-22,2026-08-22
 43294217060,91942,C&A BR,camiseta amalfi juvenil em algodão estampada off white,39.99,39.99,39.99,39.99,2026-08-22,2026-08-22
 43294217061,91942,C&A BR,camiseta amalfi juvenil em algodão estampada off white,39.99,39.99,39.99,39.99,2026-08-22,2026-08-22
@@ -73050,7 +73050,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43294381175,58627,C&A BR,vestido curto feminino com linho mindset amarelo,119.99,119.99,119.99,119.99,2026-08-18,2026-08-18
 43295647601,46967,Kabum BR,Suporte Ergonômico Octoo Uptable para Notebook com Cooler - Cromado/Cinza UPC-01,69.99,69.99,69.99,69.99,2026-08-19,2026-08-19
 43295647622,46967,Kabum BR,"Mousepad Trust Big Foot com Apoio de Pulso (236x205mm), Ergonômico, Antiderrapante, Preto - 16977",29.99,36.99,29.99,36.99,2026-08-19,2026-09-11
-43295648313,46967,Kabum BR,"Headset Gamer Sem Fio Corsair Void Wireless V2, RGB, RGB, Bluetooth, Dolby Atmos, Branco - CA-9011380-WW",599.99,629.99,599.99,999.99,2026-08-19,2026-11-25
+43295648313,46967,Kabum BR,"Headset Gamer Sem Fio Corsair Void Wireless V2, RGB, RGB, Bluetooth, Dolby Atmos, Branco - CA-9011380-WW",999.99,599.99,599.99,999.99,2026-08-19,2026-12-06
 43295736138,58627,C&A BR,conjunto curto infantil de algodão listrado rosa,79.99,89.99,79.99,89.99,2026-08-18,2026-10-08
 43295736139,58627,C&A BR,conjunto curto infantil de algodão listrado rosa,79.99,89.99,79.99,89.99,2026-08-18,2026-10-08
 43295736140,58627,C&A BR,conjunto curto infantil de algodão listrado rosa,79.99,89.99,79.99,89.99,2026-08-18,2026-10-08
@@ -80156,7 +80156,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43478691340,91942,C&A BR,camiseta de algodão peruano decote v amarela,35.99,29.99,29.99,35.99,2026-08-18,2026-09-11
 43478691341,91942,C&A BR,camiseta de algodão peruano decote v amarela,35.99,29.99,29.99,35.99,2026-08-18,2026-09-11
 43478691342,91942,C&A BR,camiseta de algodão peruano decote v amarela,35.99,29.99,29.99,35.99,2026-08-18,2026-09-11
-43478700922,46967,Kabum BR,"Memória RAM XPG Gammix D35, 16GB, 3200MHz, DDR4, CL16, Preto - AX4U320016G16A-SBKD35",1199.99,1129.99,899.99,1199.99,2026-08-19,2026-12-03
+43478700922,46967,Kabum BR,"Memória RAM XPG Gammix D35, 16GB, 3200MHz, DDR4, CL16, Preto - AX4U320016G16A-SBKD35",1088.99,1199.99,899.99,1199.99,2026-08-19,2026-12-06
 43479445175,58627,C&A BR,camiseta feminina de algodão estampa com paetê off white,49.99,49.99,49.99,49.99,2026-08-18,2026-08-18
 43479445176,58627,C&A BR,camiseta feminina de algodão estampa com paetê off white,49.99,49.99,49.99,49.99,2026-08-18,2026-08-18
 43479445177,58627,C&A BR,camiseta feminina de algodão estampa com paetê off white,49.99,49.99,49.99,49.99,2026-08-18,2026-08-18
@@ -84250,7 +84250,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43623067334,58627,C&A BR,kit de 3 pares de meias cano médio lupo colorida,39.99,39.99,39.99,39.99,2026-08-18,2026-08-18
 43627537343,46967,Kabum BR,"Gabinete Gamer Lian Li Vector V100, Mid-Tower, ATX, Vidro Temperado, ARGB, Sem FANs, Preto - V100X",459.99,429.99,399.99,479.99,2026-08-19,2026-12-04
 43630168974,46967,Kabum BR,"Placa de Vídeo ASRock RX 9060 XT SL 16GO AMD Radeon, 16GB, GDDR6, 128bits, Triple Fan, OpenGL 4.6, RDNA 4 - RX9060XT SL 16GO",3999.99,3399.99,3399.99,3999.99,2026-08-25,2026-09-01
-43630168978,46967,Kabum BR,"Mesa Gamer DT3 F10, 1200 x 600mm, Proteção Antiderrapante, Preto - 14518-9",1399.9,999.9,999.9,1399.9,2026-08-19,2026-12-05
+43630168978,46967,Kabum BR,"Mesa Gamer DT3 F10, 1200 x 600mm, Proteção Antiderrapante, Preto - 14518-9",1099.99,1399.9,999.9,1399.9,2026-08-19,2026-12-06
 43632201178,91942,C&A BR,calça de pijama avulsa listrada amarela,69.99,69.99,69.99,69.99,2026-08-18,2026-08-18
 43632201179,91942,C&A BR,calça de pijama avulsa listrada amarela,69.99,69.99,69.99,69.99,2026-08-18,2026-08-18
 43632201180,91942,C&A BR,calça de pijama avulsa listrada amarela,69.99,69.99,69.99,69.99,2026-08-18,2026-08-18
@@ -85069,7 +85069,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43654383854,46967,Kabum BR,"Memória RAM Corsair Vengeance para AMD, 64GB (2x32GB), 5200MHz, DDR5, CL40, Preto - CMK64GX5M2B5200Z40",7499.99,7204.99,7204.99,7499.99,2026-08-19,2026-08-20
 43654383951,46967,Kabum BR,"SSD Adata SU650, 2TB, 2.5"", SATA III, Leitura: 540 MB/s, Gravação: 450 MB/s, Preto - ASU650SS-2TT-R",2229.9,2159.9,2159.9,2229.9,2026-08-19,2026-11-24
 43654384126,46967,Kabum BR,"Fonte Gamdias Kratos P2 850, 850W, ARGB, 80 Plus Gold, Sem Cabo, Perto - KRATOS P2-850G L.A",999.99,919.99,919.99,999.99,2026-08-19,2026-11-28
-43654384130,46967,Kabum BR,"Placa Mãe ASUS ROG STRIX B850-E GAMING WIFI, AMD AM5 , ATX, DDR5, Wi-fi 7, Bluetooth, Preto - ROG STRIX B850-E GAMING WIFI",2803.99,3399.9,2699.9,3399.9,2026-08-19,2026-12-02
+43654384130,46967,Kabum BR,"Placa Mãe ASUS ROG STRIX B850-E GAMING WIFI, AMD AM5 , ATX, DDR5, Wi-fi 7, Bluetooth, Preto - ROG STRIX B850-E GAMING WIFI",3399.9,2803.99,2699.9,3399.9,2026-08-19,2026-12-06
 43654384299,46967,Kabum BR,"Cabo PlusCable USB-C para HDMI 2.0b, 2 Metros, Preto - HDMIC20",54.9,59.9,54.9,73.99,2026-08-19,2026-09-14
 43654384300,46967,Kabum BR,"Mouse Gamer sem Fio Attack Shark X1 Ultraleve com Base de Carregamento Magnético RGB, Tri-Mode, 40.000 DPI, Sensor Óptico PAW3395 PRO, 6 Botões - Preto",199.99,179.99,144.99,399.99,2026-08-19,2026-11-26
 43654384301,46967,Kabum BR,"Mouse Gamer sem Fio Attack Shark X1, Ultraleve, com Base de Carregamento Magnético RGB, Tri-Mode, 40.000 DPI, Sensor Óptico PAW3395 PRO, 6 Botões - Branco",199.99,144.99,142.09,399.99,2026-08-19,2026-11-26
@@ -88287,7 +88287,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43742371640,46967,Kabum BR,"Placa de Vídeo XFX Mercury RX 9070 XT OC WHITE MAGNETIC AIR EDITION WITH AMD Radeon, RGB, 16GB, GDDR6, HDMI 3xDP, RDNA 4 - RX-97TMARGW9",5589.9,5589.9,5589.9,5589.9,2026-08-23,2026-08-23
 43742371643,46967,Kabum BR,"SSD SanDisk SN8100, 2TB, M.2 2280, PCIe 5.0 x4, NVMe, Leitura: 14900 MB/s, Gravação: 14000 MB/s - WDS200T1X0M",4799.99,4599.99,4599.99,4799.99,2026-08-19,2026-11-11
 43742371880,46967,Kabum BR,"Suporte de Parede para Monitor 10"" a 35"" PIX, Pistao à Gas, Preto - PX-F150P",245.9,245.9,245.9,245.9,2026-08-19,2026-08-19
-43742371979,46967,Kabum BR,"Air Cooler Gamer Husky Alisius 200, ARGB, AMD/ INTEL, 120mm, 220W - HAC200PT",99.99,102.99,99.99,149.99,2026-08-19,2026-11-24
+43742371979,46967,Kabum BR,"Air Cooler Gamer Husky Alisius 200, ARGB, AMD/ INTEL, 120mm, 220W - HAC200PT",149.99,99.99,99.99,149.99,2026-08-19,2026-12-06
 43742371980,46967,Kabum BR,"Air Cooler Gamer Husky Alisius 100, ARGB, AMD, 90mm, 95W - HAC100PT",49.99,27.99,27.99,49.99,2026-08-19,2026-10-03
 43742371981,46967,Kabum BR,"Air Cooler Gamer Husky Alisius 500, ARGB com Display, AMD/ INTEL, 120mm, 220W - HAC500PT",179.99,124.99,109.99,179.99,2026-08-19,2026-10-23
 43742552198,58627,C&A BR,camiseta feminina de algodão i need a day off marrom,19.99,25.99,19.99,25.99,2026-08-18,2026-09-01
@@ -88425,7 +88425,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43744023484,91942,C&A BR,relógio masculino orient analógico calendário mbss1155a s2sx prateado,299.99,299.99,299.99,299.99,2026-08-18,2026-08-18
 43744027994,46967,Kabum BR,"Cadeira Gamer Husky Tempest 700, Até 145kg, Almofadas, Reclinável 150º, PU, Descanso para Pés, Preta e Vermelha - HCG700PTVR",799.99,749.99,749.99,1099.9,2026-08-19,2026-12-02
 43744028031,46967,Kabum BR,"Kit com 2 Ventoinhas Corsair RX MAX RGB Series, iCUE LINK RX140 MAX RGB, 140mm, Preto - CO-9051036-WW",339.99,349.99,339.99,369.99,2026-08-19,2026-11-24
-43744028032,46967,Kabum BR,"Water Cooler Corsair NAUTILUS 360, ARGB, 360mm, AMD e Intel, Preto - CW-9060093-WW",609.99,559.99,559.99,899.99,2026-08-19,2026-12-02
+43744028032,46967,Kabum BR,"Water Cooler Corsair NAUTILUS 360, ARGB, 360mm, AMD e Intel, Preto - CW-9060093-WW",729.99,609.99,559.99,899.99,2026-08-19,2026-12-06
 43744028042,46967,Kabum BR,"Placa Mãe ASUS TUF GAMING B850M-PLUS WIFI7 W, AMD AM5, mATX, DDR5, Wi-fi 7, Bluetooth, Branco - 90MB1MD0-M0EAY0",2058.99,2111.99,1729.99,2111.99,2026-08-19,2026-11-16
 43748378258,97992,Alianças Imperiais BR,Par Alianças de Moedas Antigas 8mm Modelo Estelar com Gravação Lateral,597.9,457.9,457.9,597.9,2026-08-09,2026-09-26
 43748956165,99634,Legale Lover BR,Nova Formação do Advogado Previdenciarista,94.9,94.9,94.9,94.9,2026-08-09,2026-08-09
@@ -92270,7 +92270,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43808772679,58627,C&A BR,kit relógio masculino lince analógico mqgh213l34 kaend2kx dourado,279.99,279.99,279.99,279.99,2026-08-18,2026-08-18
 43809271168,46967,Kabum BR,Nobreak Senoidal SMS 3200VA Power Sinus Bivolt 27872,5099.99,5399.99,5099.99,5399.99,2026-08-19,2026-11-11
 43809271382,46967,Kabum BR,"Suporte de Mesa Articulado para Monitor de 10"" a 30"" FlexiSpot F7, Ajustes com Pistão a Gás, VESA, Preto - F7B",159.99,249.99,159.99,249.99,2026-08-19,2026-09-09
-43809271413,46967,Kabum BR,"Caixa de Som Portátil JBL Go Essential 2, Bluetooth, 3.1W RMS, À Prova d'Água, Bateria de até 5 Horas, Vermelha - JBLGOES2REDBR",189.9,269.99,166.9,269.99,2026-08-19,2026-12-03
+43809271413,46967,Kabum BR,"Caixa de Som Portátil JBL Go Essential 2, Bluetooth, 3.1W RMS, À Prova d'Água, Bateria de até 5 Horas, Vermelha - JBLGOES2REDBR",269.99,189.9,166.9,269.99,2026-08-19,2026-12-06
 43809271414,46967,Kabum BR,"Divisor HDMI Storm Tech, 1x2, 1.4, 4K, Preto - CHSL0004",73.99,44.9,44.9,73.99,2026-08-19,2026-11-11
 43809271421,46967,Kabum BR,"Cabo HDMI Storm Tech, 2.0, 4K, Com Filtro, 15 Metros - CBHM0032",89.9,99.9,64.9,145.9,2026-08-19,2026-11-11
 43809271422,46967,Kabum BR,"Cabo HDMI Storm Tech, 2.0, 4K, Com Filtro, 20 Metros - CBHM0025",129.9,129.9,129.9,129.9,2026-08-19,2026-08-19
@@ -92332,7 +92332,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43809658344,91942,C&A BR,relógio feminino orient analógico fgss0176 s1kx dourado,599.99,599.99,599.99,599.99,2026-08-18,2026-08-18
 43809658345,91942,C&A BR,relógio feminino orient analógico ftsk0006 g1gx dourado,999.99,999.99,999.99,999.99,2026-08-25,2026-08-25
 43809684614,46967,Kabum BR,"Placa Mãe Asus Prime B550M-A, Wi-Fi II - 90MB19X0-M0EAY0",735.99,899.99,599.99,899.99,2026-08-19,2026-12-04
-43809684631,46967,Kabum BR,"Fone de Ouvido Beats Solo 4, Wireless, Bluetooth, Até 50 Horas, Preto Fosco - MUW23BE/A",1089.51,1102.11,1089.51,1499.0,2026-08-19,2026-12-04
+43809684631,46967,Kabum BR,"Fone de Ouvido Beats Solo 4, Wireless, Bluetooth, Até 50 Horas, Preto Fosco - MUW23BE/A",1499.0,1089.51,1089.51,1499.0,2026-08-19,2026-12-06
 43809684632,46967,Kabum BR,"Fone de Ouvido Beats Solo 4, Wireless, Bluetooth Até 50 Horas, Rosa Crepúsculo - MUW33BE/A",1055.99,1123.9,1019.9,1659.99,2026-08-19,2026-11-04
 43809684643,46967,Kabum BR,"Fone de Ouvido Beats Studio Pro, Wirelless, Bluetooth, Até 40hr, USB-C, Preto - MQTP3BE/A",1703.76,1722.89,1703.76,1929.9,2026-08-19,2026-12-04
 43809684644,46967,Kabum BR,"Fone de Ouvido Beats Studio Pro, Wirelless, Bluetooth, Até 40hr, USB-C, Azul Marinho - MQTQ3BE/A",1549.9,1622.89,1549.9,2499.0,2026-08-19,2026-11-16
@@ -98818,7 +98818,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43942818278,46967,Kabum BR,"Water Cooler Montech LightFlow, ARGB, 360mm, AMD e Intel, Preto - LGTF360BK",319.99,329.99,319.99,329.99,2026-08-19,2026-12-03
 43942818279,46967,Kabum BR,"Water Cooler Montech LightFlow, ARGB, 360mm, AMD e Intel, Branco - LGTF360WH",349.99,369.99,349.99,369.99,2026-08-19,2026-11-24
 43942818283,46967,Kabum BR,"Placa-Mãe MSI PRO Z890-S WIFI, Intel, LGA 1851, ATX, DDR5, Wi-Fi - Z890SWIFI",2299.99,1899.99,1729.99,2299.99,2026-08-19,2026-12-03
-43942818285,46967,Kabum BR,"Placa-Mãe MSI PRO B760M-A WIFI, Intel, LGA 1700, Micro-ATX, DDR5, Wi-Fi - PROB760MAWIFI",713.99,799.99,648.99,1399.99,2026-08-19,2026-12-04
+43942818285,46967,Kabum BR,"Placa-Mãe MSI PRO B760M-A WIFI, Intel, LGA 1700, Micro-ATX, DDR5, Wi-Fi - PROB760MAWIFI",1399.99,713.99,648.99,1399.99,2026-08-19,2026-12-06
 43942818286,46967,Kabum BR,"Placa-Mãe MSI PRO B850M-P WIFI, AMD, AM5, Micro-ATX, DDR5, Wi-Fi - PROB850MPWIFI",1276.99,1699.99,899.99,1699.99,2026-08-19,2026-12-04
 43942818287,46967,Kabum BR,"Placa-Mãe MSI PRO B840M-P WIFI6E, AMD, AM5, Micro-ATX, DDR5, Wi-Fi - PROB840M-PWIFI6E",748.99,1049.99,699.99,1299.99,2026-08-19,2026-11-04
 43942818288,46967,Kabum BR,"Placa-Mãe MSI B650 GAMING PLUS WIFI, AMD, AM5, ATX, DDR5, Wi-Fi - B650GPWIFI",1599.99,1195.99,1195.99,2299.99,2026-08-19,2026-12-02
@@ -101749,12 +101749,12 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 43999084829,46967,Kabum BR,"Mouse Gamer Logitech G203 LIGHTSYNC RGB, Efeito de Ondas de Cores, 6 Botões Programáveis e Até 8.000 DPI, Lilás - 910-005852",109.99,199.99,99.99,199.99,2026-08-19,2026-11-18
 43999084851,46967,Kabum BR,"Mousepad Studio Series Logitech Portátil, 200x300mm, Antiderrapante, Resistente a Derramamentos, Rosa - 956-000037",49.99,59.99,47.99,59.99,2026-08-19,2026-10-14
 44001575494,46967,Kabum BR,"Cabo de Rede Patch Cord CAT.6 MD9, 5m, Azul - 7515",19.9,24.9,19.9,24.9,2026-08-19,2026-12-03
-44001575496,46967,Kabum BR,"Headset Gamer Logitech G432 7.1 Dolby Surround para PC, PlayStation, Xbox e Nintendo Switch, Preto/Azul - 981-000769",419.99,699.99,419.99,699.99,2026-08-19,2026-11-11
+44001575496,46967,Kabum BR,"Headset Gamer Logitech G432 7.1 Dolby Surround para PC, PlayStation, Xbox e Nintendo Switch, Preto/Azul - 981-000769",699.99,419.99,419.99,699.99,2026-08-19,2026-12-06
 44001575497,46967,Kabum BR,"Microfone Condensador Streamplify Tripod, RGB, Tripé Ajustável, Preto - 75665",259.98,259.99,259.98,449.99,2026-08-19,2026-11-20
 44001575498,46967,Kabum BR,"Webcam Streamplify FULL HD, 60 FPS, USB, Preto - 75664",534.99,419.99,419.99,534.99,2026-08-19,2026-12-03
 44001575503,46967,Kabum BR,"Memória RAM Kingston Fury Beast, 64GB (4X16GB), 6000MHz, DDR5, CL40,para Intel XMP, Preto - KF560C40BBK4-64",5899.99,7899.9,5899.99,7899.9,2026-08-19,2026-09-03
 44001575505,46967,Kabum BR,"Memória RAM Kingston Fury Beast, RGB, 32GB (2x16GB), 3200MHz, DDR4, CL16, Preto - KF432C16BB12AK2/32",3489.99,3399.99,3079.9,3489.99,2026-08-19,2026-09-25
-44001575506,46967,Kabum BR,"Memória RAM Kingston Fury Beast, RGB, 64GB (4x16GB), 3200MHz, DDR4, CL16, Preto - KF432C16BB2AK4/64",4999.99,5499.99,4689.9,5499.99,2026-08-19,2026-08-31
+44001575506,46967,Kabum BR,"Memória RAM Kingston Fury Beast, RGB, 64GB (4x16GB), 3200MHz, DDR4, CL16, Preto - KF432C16BB2AK4/64",5999.98,4999.99,4689.9,5999.98,2026-08-19,2026-12-06
 44001575509,46967,Kabum BR,"Memória RAM Kingston Fury Renegade RGB, 32GB (4x8GB), DDR4, 3200MHz, CL16, Preto - KF432C16RB2AK4/32",3199.99,3299.99,2899.99,3499.99,2026-08-19,2026-11-06
 44001575512,46967,Kabum BR,"Memória RAM Kingston Fury Renegade, 16GB, 4000MHz, DDR4, CL19, Preto - KF440C19RB12/16",1629.99,1569.9,1409.9,1629.99,2026-08-19,2026-09-26
 44002968408,46967,Kabum BR,"Caixa de Som Torre JBL PartyBox Ultimate, Bluetooth, LED, 1100W, IPX4, Dolby Atmos, Preto - JBLPARTYBOXULTBR",12189.99,7037.9,7037.9,12189.99,2026-08-19,2026-11-06
@@ -101984,7 +101984,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44021806792,46967,Kabum BR,Gift Card Rainbow Six Mobile - 7.500 Platina + Bônus de 3.750,369.9,369.9,369.9,369.9,2026-08-19,2026-08-19
 44021806793,46967,Kabum BR,Placa de Vídeo PcYes Nvidia Geforce Rtx 3050 6Gb Gddr6 96Bits - Pvpcr30506Gb2F,1999.99,1599.99,1299.99,1999.99,2026-08-19,2026-11-14
 44021806794,46967,Kabum BR,Placa de Vídeo PcYes Nvidia Geforce GTX 1660 SUPER GDDR6 6GB Dual 192 BITS - PVX1660S62F,1999.99,1399.99,1359.99,1999.99,2026-08-19,2026-09-24
-44021806796,46967,Kabum BR,"Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",3699.99,3799.99,2499.99,4149.44,2026-08-22,2026-12-03
+44021806796,46967,Kabum BR,"Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",3799.99,3699.99,2499.99,4149.44,2026-08-22,2026-12-06
 44021806797,46967,Kabum BR,"Sistema de Videoconferência Poly Studio V12, 4K Ultra HD, IA Integrada - A9DD8AA#AC3",6999.99,6399.99,5999.9,6999.99,2026-08-19,2026-10-28
 44021806801,46967,Kabum BR,"Jogo Marvel Tokon: Fighting Souls, para PS5 - 1000052661",315.27,212.97,212.97,315.27,2026-08-19,2026-12-05
 44022129171,58627,C&A BR,blusão feminino de moletom com capuz e zíper estampado cinza,119.99,119.99,119.99,119.99,2026-08-26,2026-08-26
@@ -103499,11 +103499,11 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44049258640,58627,C&A BR,camiseta masculina de algodão peruano slim fit vinho,109.99,99.99,99.99,119.99,2026-08-18,2026-09-11
 44049258641,58627,C&A BR,camiseta masculina de algodão peruano slim fit vinho,109.99,99.99,99.99,119.99,2026-08-18,2026-09-11
 44049258642,58627,C&A BR,camiseta masculina de algodão peruano slim fit vinho,109.99,99.99,99.99,119.99,2026-08-18,2026-09-11
-44049258643,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,119.99,109.99,109.99,119.99,2026-08-18,2026-09-11
-44049258644,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,119.99,109.99,109.99,119.99,2026-08-18,2026-09-11
-44049258645,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,119.99,109.99,109.99,119.99,2026-08-18,2026-09-11
-44049258646,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,119.99,109.99,109.99,119.99,2026-08-18,2026-09-11
-44049258647,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,119.99,109.99,109.99,119.99,2026-08-18,2026-09-11
+44049258643,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,99.99,119.99,99.99,119.99,2026-08-18,2026-12-06
+44049258644,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,99.99,119.99,99.99,119.99,2026-08-18,2026-12-06
+44049258645,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,99.99,119.99,99.99,119.99,2026-08-18,2026-12-06
+44049258646,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,99.99,119.99,99.99,119.99,2026-08-18,2026-12-06
+44049258647,58627,C&A BR,camiseta masculina de algodão peruano slim fit cinza,99.99,119.99,99.99,119.99,2026-08-18,2026-12-06
 44049258724,58627,C&A BR,calça wide leg feminina xadrez azul,139.99,159.99,139.99,159.99,2026-08-18,2026-09-01
 44049258725,58627,C&A BR,calça wide leg feminina xadrez azul,139.99,159.99,139.99,159.99,2026-08-18,2026-09-01
 44049258726,58627,C&A BR,calça wide leg feminina xadrez azul,139.99,159.99,139.99,159.99,2026-08-18,2026-09-01
@@ -107925,7 +107925,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44124561566,46967,Kabum BR,"Cadeira Rise Mode Office 08, Até 100Kg, Ajustável, Nylon, Preto - RM-CO-08-BK",579.99,799.99,579.99,799.99,2026-08-19,2026-12-03
 44124561567,46967,Kabum BR,"Cadeira Gamer Rise Mode Z5, Ângulo Ajustável, Braço 4D, Preto, PU - RM-CG-05-BK",999.99,1099.99,999.99,1299.99,2026-08-19,2026-09-23
 44124561571,46967,Kabum BR,"Memória RAM Corsair Vengeance, 32GB (2X16GB), 6000MHz, DDR5, CL36, Preto - CMK32GX5M2E6000C36",3989.9,3989.9,3989.9,3989.9,2026-08-25,2026-08-25
-44124561602,46967,Kabum BR,"Fone de Ouvido On-Ear JBL Tune 520C, Conexão USB-C, Pure Bass, Azul - JBLT520CBLU",178.55,169.9,99.9,249.99,2026-08-19,2026-11-30
+44124561602,46967,Kabum BR,"Fone de Ouvido On-Ear JBL Tune 520C, Conexão USB-C, Pure Bass, Azul - JBLT520CBLU",249.99,178.55,99.9,249.99,2026-08-19,2026-12-06
 44124561603,46967,Kabum BR,"Apple Watch Ultra 3 GPS + Cellular, Caixa Preta de Titânio de 49 mm, Pulseira loop Trail Preta/Carvão, M/G - MF1H4BE/A",10499.0,7399.99,7399.99,10499.0,2026-08-19,2026-11-28
 44124561604,46967,Kabum BR,"Apple Watch Series 11 GPS + Cellular, Caixa Cinza-espacial de Alumínio de 42 mm, Pulseira esportiva Preta, Tamanho P/M - MF8A4AM/A",4699.99,6699.0,4699.99,6699.0,2026-08-19,2026-09-09
 44124561605,46967,Kabum BR,"Apple Watch Series 11 GPS + Cellular, Caixa Prateada de Alumínio de 42 mm, Pulseira Esportiva Roxo-névoa, Tamanho P/M - MF8H4AM/A",4319.99,4999.99,4319.99,6799.0,2026-08-19,2026-10-20
@@ -111934,7 +111934,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44176706372,58627,C&A BR,calça skater feminina jeans cintura média plus size cinza,199.99,199.99,199.99,199.99,2026-08-18,2026-08-18
 44176706373,58627,C&A BR,calça skater feminina jeans cintura média plus size cinza,199.99,199.99,199.99,199.99,2026-08-18,2026-08-18
 44179842065,46967,Kabum BR,"Impressora HP Laser 135A, Laser, Mono, 110V - 4ZB82A",1799.9,1250.0,1239.99,1799.9,2026-08-19,2026-12-05
-44179842066,46967,Kabum BR,"Cadeira de Escritório Ergonômica DT3 Diana V2, Até 136kg, Reclinável, Preto - 11726-7",1229.9,1199.9,1015.99,1299.9,2026-08-19,2026-12-02
+44179842066,46967,Kabum BR,"Cadeira de Escritório Ergonômica DT3 Diana V2, Até 136kg, Reclinável, Preto - 11726-7",1299.9,1229.9,1015.99,1299.9,2026-08-19,2026-12-06
 44179843546,46967,Kabum BR,"Monitor Portátil Gamer Rise Mode Portavision 14"" Full HD 60hz IPS, Mini HDMI, USB-C, Preto - RM-MPV-14-B-60FH",529.99,589.9,509.99,589.9,2026-08-19,2026-11-29
 44179843547,46967,Kabum BR,"Monitor Portátil Gamer Rise Mode Portavision 15.6"", Full HD, 60Hz, IPS, Mini HDMI, USB-C, Preto - RM-MPV-15-B-60FH",749.99,799.99,729.99,799.99,2026-08-19,2026-12-05
 44179843548,46967,Kabum BR,"Monitor Portátil Gamer Rise Mode Portavision 15.6"", Full HD, 144Hz, IPS, Mini HDMI, USB-C, Preto - RM-MPV-15-B-144FH",799.99,989.9,799.99,989.9,2026-08-19,2026-12-05
@@ -111944,7 +111944,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44179843700,46967,Kabum BR,"Air Cooler Gamer MSI MAG COREFROZR AA13 White, ARGB, AMD e Intel, 120mm, Branco - CFAA13W",189.99,109.99,109.99,209.99,2026-08-19,2026-12-03
 44179843704,46967,Kabum BR,"Placa-Mãe ASRock B650 Pro RS, Ryzen AM5 B650, ATX , DDR5 - 90-MXBL10-A0UAYZ",1139.99,1599.99,1139.99,1599.99,2026-08-19,2026-11-25
 44179843720,46967,Kabum BR,"Ventoinha Rise Mode Hex Turbine PWM Reverse, 120mm, ARGB, Branco - RM-H-ARGB-TOR-W-RV",25.99,32.99,25.99,32.99,2026-08-19,2026-11-24
-44179843721,46967,Kabum BR,"Ventoinha Rise Mode Galaxy Turbine PWM, 120mm, ARGB, Preto - RM-G-ARGB-TUR-B",23.59,22.99,18.99,31.99,2026-08-19,2026-11-27
+44179843721,46967,Kabum BR,"Ventoinha Rise Mode Galaxy Turbine PWM, 120mm, ARGB, Preto - RM-G-ARGB-TUR-B",31.99,23.59,18.99,31.99,2026-08-19,2026-12-06
 44179843722,46967,Kabum BR,"Mousepad Reliza, Retangular, Pequeno, 210x175mm, Courino Marrom - 10019",14.99,39.99,14.99,39.99,2026-08-19,2026-11-10
 44179843725,46967,Kabum BR,"Apoio Ergonômico para Digitação Reliza Comfort, Revestimento em Neoprene, Magenta - 010920",15.99,29.99,15.99,29.99,2026-08-19,2026-11-10
 44179843726,46967,Kabum BR,"Apoio Ergonômico para Digitação Reliza Comfort, Revestimento em Neoprene, Marinho - 010921",19.98,18.99,18.99,29.99,2026-08-19,2026-12-04
@@ -113384,7 +113384,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44183837917,91942,C&A BR,suéter básico feminino de tricot canelado bege,69.99,89.99,69.99,89.99,2026-08-18,2026-09-24
 44183837918,91942,C&A BR,suéter básico feminino de tricot canelado bege,69.99,89.99,69.99,89.99,2026-08-18,2026-09-24
 44183846658,46967,Kabum BR,"SSD SanDisk SN850X Gaming Storage, 1TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 7300 MB/s, Gravação: 6300 MB/s, Preto - WDS100T2X0E",2498.99,2499.99,2399.99,2499.99,2026-08-19,2026-11-19
-44183846668,46967,Kabum BR,"Ventoinha Corsair RS120 ARGB, 120mm, PWM, Branco - CO-9050184-WW",69.99,90.99,62.99,90.99,2026-08-19,2026-11-24
+44183846668,46967,Kabum BR,"Ventoinha Corsair RS120 ARGB, 120mm, PWM, Branco - CO-9050184-WW",90.99,69.99,62.99,90.99,2026-08-19,2026-12-06
 44183846669,46967,Kabum BR,"Kit com 3 Ventoinhas Corsair RS120 ARGB, 120mm, PWM, Branco - CO-9050185-WW",229.99,254.99,229.99,254.99,2026-08-19,2026-09-14
 44183846671,46967,Kabum BR,"Pasta térmica Corsair XTM60 High, 3g - CT-9010015-WW",81.99,81.99,81.99,81.99,2026-08-19,2026-08-19
 44183846674,46967,Kabum BR,"SSD SanDisk WD Blue SN5000, 1TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5150 MB/s, Gravação: 4900 MB/s - WDS100T4B0E",1749.99,1799.99,1659.99,1799.99,2026-08-19,2026-09-26
@@ -114376,12 +114376,12 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44206425672,46967,Kabum BR,"Kit com 2 Ventoinhas Corsair RS140 ARGB, 140mm, PWM, Preto - CO-9050183-WW",249.9,159.99,139.99,249.9,2026-08-19,2026-12-05
 44206425673,46967,Kabum BR,"Ventoinha Corsair RS140 ARGB, 140mm, PWM, Branco - CO-9050186-WW",99.99,80.99,80.99,99.99,2026-08-19,2026-12-03
 44206425674,46967,Kabum BR,"Kit com 2 Ventoinhas Corsair RS140 ARGB, 140mm, PWM, Branco - CO-9050187-WW",169.99,143.99,143.99,212.99,2026-08-19,2026-12-03
-44206425675,46967,Kabum BR,"Ventoinha Corsair RS120, 120mm, PWM, Branco - CO-9050192-WW",49.99,63.99,49.99,63.99,2026-08-19,2026-12-02
+44206425675,46967,Kabum BR,"Ventoinha Corsair RS120, 120mm, PWM, Branco - CO-9050192-WW",63.99,49.99,49.99,63.99,2026-08-19,2026-12-06
 44206425676,46967,Kabum BR,"Kit com 3 Ventoinhas Corsair RS120, 120mm, PWM, Branco - CO-9050193-WW",188.99,149.99,149.99,188.99,2026-08-19,2026-08-29
 44206425678,46967,Kabum BR,"Kit com 3 Ventoinhas Corsair LX RGB Series, iCUE LINK LX120, 120mm, Preto - CO-9051026-WW",445.99,435.99,413.99,565.89,2026-08-19,2026-11-12
 44206425679,46967,Kabum BR,"Ventoinha Corsair LX RGB Series, iCUE LINK LX140, 140mm, Branco - CO-9051031-WW",159.99,169.99,159.99,179.99,2026-08-19,2026-11-24
 44206425680,46967,Kabum BR,"Kit com 2 Ventoinhas Corsair LX RGB Series, iCUE LINK LX140, 140mm, Branco - CO-9051032-WW",389.99,369.99,369.99,529.99,2026-08-19,2026-12-03
-44206425681,46967,Kabum BR,"Ventoinha Corsair LX-R RGB Series, iCUE LINK LX120-R RGB, 120mm, Branco - CO-9051053-WW",159.99,194.99,139.99,194.99,2026-08-19,2026-11-19
+44206425681,46967,Kabum BR,"Ventoinha Corsair LX-R RGB Series, iCUE LINK LX120-R RGB, 120mm, Branco - CO-9051053-WW",194.99,159.99,139.99,194.99,2026-08-19,2026-12-06
 44206425693,46967,Kabum BR,"Deskpad Reliza, Estendido, 300x700mm, Courino Preto - 11464",29.99,79.99,29.99,79.99,2026-08-19,2026-11-10
 44206425694,46967,Kabum BR,"Mousepad Reliza, Retangular, Pequeno, 210x175mm, Courino Preto - 11063",15.99,14.99,14.99,39.99,2026-08-19,2026-11-27
 44206526888,58627,C&A BR,kit eudora siàge nutri rosé shampoo 250ml com condicionador 125ml e leave in 30ml,99.99,99.99,99.99,99.99,2026-08-18,2026-08-18
@@ -127380,7 +127380,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44410812427,46967,Kabum BR,"Ventoinha NZXT F280X Performance, 140mm, PWM, RGB, 2x Single-Frame, Preto - RF-U28PN-B1",409.99,425.99,409.99,425.99,2026-08-19,2026-11-24
 44410812428,46967,Kabum BR,"Ventoinha NZXT F280X Performance, 140mm, PWM, RGB, 2x Single-Frame, Branco - RF-U28PN-W1",369.99,369.99,369.99,369.99,2026-08-19,2026-08-19
 44410812429,46967,Kabum BR,"Ventoinha NZXT F140X Performance, 140mm, PWM, RGB, Branco - RF-U14PN-W1",199.99,209.99,199.99,209.99,2026-08-19,2026-11-24
-44410812430,46967,Kabum BR,"Ventoinha NZXT F140X Performance, 140mm, PWM, RGB, Preto - RF-U14PN-B1",189.99,245.99,189.99,245.99,2026-08-19,2026-10-19
+44410812430,46967,Kabum BR,"Ventoinha NZXT F140X Performance, 140mm, PWM, RGB, Preto - RF-U14PN-B1",245.99,189.99,189.99,245.99,2026-08-19,2026-12-06
 44410812431,46967,Kabum BR,"Ventoinha NZXT F120X Performance, 120mm, PWM, RGB, Preto - RF-U12PN-B1",219.99,235.99,219.99,235.99,2026-08-19,2026-09-03
 44410812432,46967,Kabum BR,"Ventoinha NZXT F120X Performance, 120mm, PWM, RGB, Branco - RF-U12PN-W1",219.99,235.99,219.99,235.99,2026-08-19,2026-10-13
 44410812433,46967,Kabum BR,"Multifuncional Pantum Mono BM5100FDW Laser, 40ppm, Impressão Duplex, Rede Gigabit",1949.99,1949.99,1949.99,1949.99,2026-08-19,2026-08-19
@@ -141026,7 +141026,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44643404224,46967,Kabum BR,"Gabinete Gamer Rise Mode Crystal Glass 01, Mid Tower, Lateral e Frontal em vidro, Preto - RM-CA-CY-01-FB",149.99,129.99,129.99,149.99,2026-08-19,2026-10-09
 44643404225,46967,Kabum BR,"Gabinete Gamer Rise Mode Crystal Glass 02, Mid Tower, Lateral e Frontal em vidro, Preto - RM-CA-CY-02-FB",169.99,169.99,169.99,169.99,2026-08-19,2026-08-19
 44643404226,46967,Kabum BR,"Gabinete Gamer Rise Mode Crystal Glass 03, Mid Tower, Lateral e Frontal em vidro, Preto - RM-CA-CY-03-FB",229.99,199.99,189.99,229.99,2026-08-19,2026-10-08
-44643404234,46967,Kabum BR,"Gabinete Gamer Kalkan Midgard Lite, M-ATX, Frontal e Lateral em Vidro Temperado, Sem Fans, Preto - KLK00090",149.99,139.99,129.9,159.99,2026-08-19,2026-11-30
+44643404234,46967,Kabum BR,"Gabinete Gamer Kalkan Midgard Lite, M-ATX, Frontal e Lateral em Vidro Temperado, Sem Fans, Preto - KLK00090",159.99,149.99,129.9,159.99,2026-08-19,2026-12-06
 44643404235,46967,Kabum BR,"Gabinete Gamer Kalkan Midgard Lite Wind, M-ATX, Frontal e Lateral em Vidro Temperado, 3 Ventoinhas RGB, Preto - KLK00091",179.99,169.99,159.99,179.99,2026-08-19,2026-10-09
 44643404237,46967,Kabum BR,"Gabinete Gamer Kalkan Skye, ATX, Mid Tower, Lateral em Vidro Temperado, Sem Fans, Preto - KLK00041",299.99,279.99,264.99,299.99,2026-08-19,2026-09-09
 44643404238,46967,Kabum BR,"Cadeira Gamer Razer Iskur V2 X NewGen, Ergonômica, Até 136Kg, Apoio Lombar, Couro EPU CoolTouch, Reclinável 152º, Braços 2D, Preta e Verde - RZ38-05310700",2699.99,2999.9,2699.99,2999.9,2026-08-19,2026-09-25
@@ -150146,7 +150146,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44735593062,91942,C&A BR,short feminino jeans cintura alta azul,119.99,129.99,119.99,129.99,2026-08-18,2026-09-01
 44735593063,91942,C&A BR,short feminino jeans cintura alta azul,119.99,129.99,119.99,129.99,2026-08-18,2026-09-01
 44735593064,91942,C&A BR,short feminino jeans cintura alta azul,119.99,129.99,119.99,129.99,2026-08-18,2026-09-01
-44735595131,46967,Kabum BR,"Placa-Mãe ASUS ROG Strix Z890-E Gaming, Intel, ATX, DDR5, WiFi, Preto - 90MB1IM0-M0EAY0",3699.99,3199.99,3199.99,4629.9,2026-08-19,2026-12-02
+44735595131,46967,Kabum BR,"Placa-Mãe ASUS ROG Strix Z890-E Gaming, Intel, ATX, DDR5, WiFi, Preto - 90MB1IM0-M0EAY0",4629.9,3699.99,3199.99,4629.9,2026-08-19,2026-12-06
 44735595136,46967,Kabum BR,"Air Cooler MACH1 BOREAL, Digital, AMD e Intel, 100mm, Preto - B40S-DIG-BK-V2",109.99,185.99,109.99,185.99,2026-08-19,2026-11-16
 44735595137,46967,Kabum BR,"Air Cooler MACH1 BOREAL, ARGB, AMD e Intel, 120mm, Preto - B50-ARGB",99.99,119.99,99.99,119.99,2026-08-19,2026-11-01
 44735595138,46967,Kabum BR,"Air Cooler MACH1 BOREAL, Digital, ARGB, AMD e Intel, 100mm, Preto - B40S DIGBK ARGB V2",110.99,119.99,110.99,127.99,2026-08-19,2026-11-01
@@ -150997,7 +150997,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44745526986,46967,Kabum BR,"Water Cooler MACH1 POLAR ARGB, 360mm, AMD e Intel, Branco - IRV360WH",749.99,699.99,699.99,809.99,2026-08-19,2026-11-04
 44745526987,46967,Kabum BR,"Water Cooler MACH1 EXTREME, Digital, ARGB, 360mm, AMD e Intel, Preto - ICEFDIG360BK",402.99,446.99,402.99,446.99,2026-08-19,2026-11-01
 44745526988,46967,Kabum BR,"Air Cooler MACH1 ICED AMD e Intel, 120mm, Preto - P50i-BK V2",94.99,99.99,94.99,104.99,2026-08-19,2026-11-01
-44745526989,46967,Kabum BR,"Air Cooler MACH1 TYPHOON ARGB, AMD e Intel, 120mm, Branco - A60-H-ARGB",132.99,146.99,132.99,146.99,2026-08-19,2026-11-01
+44745526989,46967,Kabum BR,"Air Cooler MACH1 TYPHOON ARGB, AMD e Intel, 120mm, Branco - A60-H-ARGB",263.99,132.99,132.99,263.99,2026-08-19,2026-12-06
 44745526990,46967,Kabum BR,"Air Cooler MACH1 BOREAL, Digital, ARGB, AMD e Intel, 100mm, Branco - B40S DIGWH ARGB V2",112.99,189.99,112.99,189.99,2026-08-19,2026-11-16
 44745526991,46967,Kabum BR,"Air Cooler MACH1 STORM DIGITAL, AMD e Intel, 120mm, Preto - B40 DIG BK V2",189.99,128.99,123.99,189.99,2026-08-19,2026-10-21
 44745526992,46967,Kabum BR,"Air Cooler MACH1 ECHO DIGITAL, AMD e Intel, 120mm, Preto - P50i DIG",118.99,186.99,118.99,186.99,2026-08-19,2026-12-05
@@ -151490,12 +151490,12 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44751051166,46967,Kabum BR,"Placa-Mãe Gigabyte TRX50 AERO D, AMD, E-ATX, DDR5, Wi-Fi, Branco - TRX50 AERO D",4799.99,5499.99,4799.99,5499.99,2026-08-19,2026-08-27
 44751051167,46967,Kabum BR,"Placa-Mãe ASUS PRO WS W790-ACE, Intel, CEB, DDR5, Preto - 90MB1C70-M0EAY0",6599.99,6839.99,6599.99,7720.0,2026-08-19,2026-11-25
 44751051203,46967,Kabum BR,"Water Cooler MACH1 APEX, ARGB, 360mm, com Tela LCD, AMD e Intel, Branco - AV360WH",658.99,731.99,658.99,731.99,2026-08-19,2026-11-26
-44751051204,46967,Kabum BR,"Water Cooler MACH1 CHILL, ARGB, 360mm, AMD e Intel, Preto - IEV360BK",599.99,769.99,577.99,769.99,2026-08-19,2026-11-24
+44751051204,46967,Kabum BR,"Water Cooler MACH1 CHILL, ARGB, 360mm, AMD e Intel, Preto - IEV360BK",769.99,599.99,577.99,769.99,2026-08-19,2026-12-06
 44751051205,46967,Kabum BR,"Water Cooler MACH1 CHILL, ARGB, 360mm, AMD e Intel, Branco - IEV360WH",611.99,699.99,611.99,699.99,2026-08-19,2026-11-29
 44751051206,46967,Kabum BR,"Water Cooler MACH1 EXTREME, Digital, ARGB, 360mm, AMD e Intel, Branco - ICEFDIG360WH",395.99,439.99,395.99,450.99,2026-08-19,2026-11-01
 44751051207,46967,Kabum BR,"Water Cooler MACH1 EXTREME, ARGB, 240mm, Efeito Espelho Infinito, AMD e Intel, Branco - ICEMIRROR240WH",239.99,231.99,231.99,256.99,2026-08-19,2026-12-03
 44751051208,46967,Kabum BR,"Air Cooler MACH1 ASTRO, Digital, AMD e Intel, 120mm, Preto - P60T-DIG",389.99,309.99,281.99,389.99,2026-08-19,2026-12-05
-44751051209,46967,Kabum BR,"Air Cooler MACH1 ARTIC, Digital, ARGB, AMD e Intel, 120mm, Preto - B60-DIG-ARGB V2",169.99,299.99,159.99,299.99,2026-08-19,2026-12-03
+44751051209,46967,Kabum BR,"Air Cooler MACH1 ARTIC, Digital, ARGB, AMD e Intel, 120mm, Preto - B60-DIG-ARGB V2",299.99,169.99,159.99,299.99,2026-08-19,2026-12-06
 44751051210,46967,Kabum BR,"Air Cooler MACH1 ARTIC, Digital, ARGB, AMD e Intel, 120mm, Preto - B60-DIG-BK-ARGB",284.99,179.99,179.99,284.99,2026-08-19,2026-12-05
 44751051211,46967,Kabum BR,"Air Cooler MACH1 ECHO DIGITAL, ARGB, AMD e Intel, 120mm, Branco - P50i WH DIG ARGB",129.99,189.99,115.99,189.99,2026-08-19,2026-10-23
 44752210139,46967,Kabum BR,"Gabinete Gamer TRYX Flova F50, Mid-Tower, ATX, com Fan Cross-Flow e Vidro Temperado, Preto, Sem Fonte - C-F500F-FM1E-G0K",799.99,1029.99,799.99,1029.99,2026-08-19,2026-12-05
@@ -152167,7 +152167,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44753176682,91942,C&A BR,camiseta infantil de algodão minecraft off white,39.99,49.99,39.99,49.99,2026-08-18,2026-10-10
 44753176683,91942,C&A BR,camiseta infantil de algodão minecraft off white,39.99,49.99,39.99,49.99,2026-08-18,2026-10-08
 44753176684,91942,C&A BR,camiseta infantil de algodão minecraft off white,39.99,49.99,39.99,49.99,2026-08-18,2026-10-08
-44753181495,46967,Kabum BR,"Water cooler Tryx Panorama AIO, ARGB, 240mm, Preto - L-P240A-AS2M-G0K",1739.99,1799.99,1739.99,1859.98,2026-08-19,2026-11-24
+44753181495,46967,Kabum BR,"Water cooler Tryx Panorama AIO, ARGB, 240mm, Preto - L-P240A-AS2M-G0K",1945.99,1739.99,1739.99,1945.99,2026-08-19,2026-12-06
 44753181496,46967,Kabum BR,"Water cooler Tryx Panorama AIO, ARGB, 240mm, Branco - L-P240A-AS2M-G0W",1739.99,1759.99,1739.99,1799.99,2026-08-19,2026-11-24
 44753181498,46967,Kabum BR,"Water cooler Tryx Panorama AIO, 360mm, Branco - L-P360N-DS3M-G1W",1999.99,2327.99,1999.99,2327.99,2026-08-19,2026-09-04
 44753181499,46967,Kabum BR,"Water cooler Tryx Panorama AIO, 240mm, Branco - L-P240N-DS2M-G0W",1619.99,1639.99,1619.99,1689.98,2026-08-19,2026-11-24
@@ -161740,7 +161740,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 44904259613,91942,C&A BR,blush stick mboom multifuncional pop stick rosy flush,62.99,69.99,62.99,69.99,2026-08-18,2026-10-08
 44904262732,46967,Kabum BR,"Microfone Dinâmico Profissional AKG, Supercardioide, Redução de Ruído, Preto - AKG P5 S",216.55,299.9,207.9,369.99,2026-08-19,2026-11-26
 44904262733,46967,Kabum BR,"Headset Gamer Sem Fio JBL Quantum 360X, Drivers 40mm, Preto - 28913694 - JBLQ360XWLBLKGRN",499.99,529.99,499.99,899.99,2026-08-19,2026-11-13
-44904262751,46967,Kabum BR,"Elgato Stream Deck +, Tela LCD, 8 Teclas, 4 Dials, 1 tela touch, USB, Preto - 10GBD9901",759.99,899.99,759.99,1499.99,2026-08-19,2026-11-20
+44904262751,46967,Kabum BR,"Elgato Stream Deck +, Tela LCD, 8 Teclas, 4 Dials, 1 tela touch, USB, Preto - 10GBD9901",1499.99,759.99,759.99,1499.99,2026-08-19,2026-12-06
 44905380103,58627,C&A BR,body infantil de algodão peruano estampado manga longa marrom,49.99,49.99,49.99,49.99,2026-08-18,2026-08-18
 44905380104,58627,C&A BR,body infantil de algodão peruano estampado manga longa marrom,49.99,49.99,49.99,49.99,2026-08-18,2026-08-18
 44905380105,58627,C&A BR,body infantil de algodão peruano estampado manga longa marrom,49.99,49.99,49.99,49.99,2026-08-18,2026-08-18
@@ -167153,10 +167153,10 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45015623713,46967,Kabum BR,"Water Cooler para Processador TRYX Stage, ARGB, 360mm, com Tela Dupla IPS 4"", Branco - L-S360A-DM3M-G0W",1099.99,999.99,899.99,1449.99,2026-08-19,2026-12-03
 45015623714,46967,Kabum BR,"Ventoinha Montech GF120 V2, ARGB, 120mm, Preto - GF120V2ARGBB",40.99,36.99,35.99,40.99,2026-08-19,2026-09-10
 45015623715,46967,Kabum BR,"Ventoinha Montech GF120 V2, ARGB, 120mm, Branco - GF120V2ARGBW",33.99,40.99,33.99,40.99,2026-08-19,2026-11-24
-45015623716,46967,Kabum BR,"Kit Ventoinhas Montech GF120 V2, ARGB, 3x 120mm, Preto - GF120V2ARGB3PB",119.99,127.99,119.99,159.99,2026-08-19,2026-11-24
+45015623716,46967,Kabum BR,"Kit Ventoinhas Montech GF120 V2, ARGB, 3x 120mm, Preto - GF120V2ARGB3PB",159.99,119.99,119.99,159.99,2026-08-19,2026-12-06
 45015623717,46967,Kabum BR,"Kit Ventoinhas Montech GF120 V2, ARGB, 3x 120mm, Branco - GF120V2ARGB3PW",119.99,129.99,119.99,129.99,2026-08-19,2026-11-24
 45015623719,46967,Kabum BR,"Ventoinha Montech GF120R V2, ARGB, Reverse, 120mm, Branco - GF120RV2ARGBW",39.99,36.99,36.99,39.99,2026-08-19,2026-08-26
-45015623720,46967,Kabum BR,"Kit Ventoinhas Montech GF120R V2, ARGB, Reverse, 3x 120mm, Preto - GF120RV2ARGB3PB",119.99,139.99,119.99,139.99,2026-08-19,2026-11-24
+45015623720,46967,Kabum BR,"Kit Ventoinhas Montech GF120R V2, ARGB, Reverse, 3x 120mm, Preto - GF120RV2ARGB3PB",139.99,119.99,119.99,139.99,2026-08-19,2026-12-06
 45015623721,46967,Kabum BR,"Kit Ventoinhas Montech GF120R V2, ARGB, Reverse, 3x 120mm, Branco - GF120RV2ARGB3PW",119.99,159.99,119.99,159.99,2026-08-19,2026-11-29
 45015623722,46967,Kabum BR,"Air Cooler Montech NX600, Dual Tower, 120mm, Intel e AMD, Preto - NX600B",168.99,168.99,168.99,168.99,2026-08-23,2026-08-23
 45015623723,46967,Kabum BR,"Air Cooler Montech NX600, Dual Tower, 120mm, Intel e AMD, Branco - NX600W",168.99,142.99,142.99,168.99,2026-08-19,2026-09-17
@@ -169430,7 +169430,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45060608994,46967,Kabum BR,"Teclado Magnético Gamer Attack Shark R82HE, Rapid Trigger, 8000Hz, 0.08ms, 75%, White Contour, Branco - AS-R82HE-WCL",499.99,399.99,324.99,499.99,2026-08-19,2026-10-14
 45060608995,46967,Kabum BR,"Teclado Magnético Gamer Attack Shark R82HE, Rapid Trigger, 8000Hz, 0.08ms, 75%, Berry Red Contour, Vermelho e Branco - AS-R82HE-BRCL",499.99,499.99,499.99,499.99,2026-08-19,2026-08-19
 45060608996,46967,Kabum BR,"Fone de Ouvido TWS AIWA AWS-EB-05-B, Bluetooth, Estojo de Recarga, Microfone, Preto - AWS-EB-05-B",129.99,119.99,119.9,159.99,2026-08-19,2026-09-22
-45060608997,46967,Kabum BR,"Fone de Ouvido TWS AIWA AWS-EB-05-W, Bluetooth, Estojo de Recarga, Microfone, Branco - AWS-EB-05-W",111.09,121.45,91.9,159.99,2026-08-19,2026-12-03
+45060608997,46967,Kabum BR,"Fone de Ouvido TWS AIWA AWS-EB-05-W, Bluetooth, Estojo de Recarga, Microfone, Branco - AWS-EB-05-W",159.99,111.09,91.9,159.99,2026-08-19,2026-12-06
 45060608998,46967,Kabum BR,"Headphone Bluetooth AIWA AWS-HP-03-B, Design Dobrável, Confortável com Microfone, Preto - AWS-HP-03-B",148.98,157.65,128.0,239.99,2026-08-19,2026-12-04
 45060608999,46967,Kabum BR,"Headphone Bluetooth AIWA AWS-HP-03-P, Design Dobrável, Confortável com Microfone, Roxo - AWS-HP-03-P",167.34,239.99,137.9,239.99,2026-08-19,2026-11-30
 45060609000,46967,Kabum BR,"Headphone Bluetooth AIWA AWS-HP-03-W, Design Dobrável, Confortável com Microfone, Branco - AWS-HP-03-W",158.21,159.9,158.21,239.99,2026-08-19,2026-11-30
@@ -177001,7 +177001,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45182444190,46967,Kabum BR,"Mouse Gamer Sem Fio Attack Shark V8, 42000 DPI, Tri-Mode Wireless Bluetooth USB-C, Branco - V8",249.99,299.99,249.99,549.99,2026-08-19,2026-11-11
 45182444191,46967,Kabum BR,"Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Preto - X8SE",109.99,149.99,109.99,299.99,2026-08-19,2026-11-11
 45182444192,46967,Kabum BR,"Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Branco - X8SE",109.99,149.99,109.99,299.99,2026-08-19,2026-11-11
-45182444193,46967,Kabum BR,"Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Berry Red - X8SE",109.99,149.99,109.99,299.99,2026-08-19,2026-11-11
+45182444193,46967,Kabum BR,"Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Berry Red - X8SE",299.99,109.99,109.99,299.99,2026-08-19,2026-12-06
 45182444194,46967,Kabum BR,"Mouse Gamer Sem Fio Attack Shark X8PLUS, 40000 DPI, Sensor PAW3395, Switch Mecânico Omron, 1000Hz, Wireless, Black - X8 PLUS Black",179.99,209.99,179.99,429.99,2026-08-19,2026-11-11
 45182444195,46967,Kabum BR,"Mouse Gamer Sem Fio Attack Shark X8PLUS, 40000 DPI, Sensor PAW3395, Switch Mecânico Omron, 1000Hz, Wireless, White - X8 PLUS White",179.99,229.99,179.99,429.99,2026-08-19,2026-11-11
 45182444196,46967,Kabum BR,"Mouse Gamer Sem Fio Attack Shark X8PLUS, 40000 DPI, Sensor PAW3395, Switch Mecânico Omron, 1000Hz, Wireless, Berry Red - X8 PLUS Berry Red",179.99,222.99,179.99,429.99,2026-08-19,2026-11-11
@@ -177675,7 +177675,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45190023341,58627,C&A BR,calça baggy cargo feminina jeans cintura média azul,179.99,179.99,179.99,179.99,2026-08-18,2026-08-18
 45190023342,58627,C&A BR,calça baggy cargo feminina jeans cintura média azul,179.99,179.99,179.99,179.99,2026-08-18,2026-08-18
 45191230025,46967,Kabum BR,"SSD Husky ThunderBoost, 256GB, M.2 2280, PCIe 3.0 x4, NVMe, Leitura: 1800 MB/s, Gravação: 1100 MB/s - HSSD002256",424.99,449.99,389.99,449.99,2026-08-19,2026-12-03
-45191230144,46967,Kabum BR,"Water Cooler ASUS Prime LC 360 ARGB, 360mm, AMD e Intel, Branco - 90RC0102-B0UAY0",529.99,542.99,529.99,542.99,2026-08-19,2026-11-24
+45191230144,46967,Kabum BR,"Water Cooler ASUS Prime LC 360 ARGB, 360mm, AMD e Intel, Branco - 90RC0102-B0UAY0",659.99,529.99,529.99,659.99,2026-08-19,2026-12-06
 45191230199,46967,Kabum BR,"Headset Gamer Rise Mode Nova 01, Surround 7.1, Drivers de 40mm, Microfone Removível, USB, RGB, Preto - RM-HS-NV-01-FB",59.99,299.99,59.99,299.99,2026-08-19,2026-12-04
 45191230393,46967,Kabum BR,"Suporte de Mesa Articulado para 2 Monitores de 17"" a 32"" Ergofirst, Ajuste com Pistão a Gás, Branco - G16-C024-W",139.99,134.99,134.99,159.99,2026-08-19,2026-11-28
 45191231225,46967,Kabum BR,"Console Nintendo Switch 2 Bundle Escolha Seu Jogo, 256GB, Preto Azul e Vermelho - NSHA10000003FGR",4463.07,4463.07,4463.07,4463.07,2026-08-19,2026-08-19
@@ -180578,7 +180578,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45250178736,46967,Kabum BR,"iPhone 17 Pro Max Apple 1TB, Câmera Tripla Fusion de 48MP, Tela 6.9"" Super Retina XDR, Azul-intenso",15499.0,11999.99,10999.99,15499.0,2026-08-19,2026-11-06
 45253069712,97939,Leveros BR,Ar-Condicionado Split Teto Inverter LG WI-FI Conect 30.000 BTUs Quente/Frio 220V Monofásico,7884.05,8999.0,7884.05,8999.0,2026-08-09,2026-08-11
 45255295604,46967,Kabum BR,"Notebook Acer Aspire Go 15 AG15-71P-76A7 intel core I7 13º Geração 32GB RAM, 512GB SSD, FULL HD LED TN UHD, Linux - NX.JH6AL.009",6990.0,6499.99,5099.0,6990.0,2026-08-19,2026-11-21
-45255295605,46967,Kabum BR,"Notebook Acer Nitro V15 ANV15-52-77BG intel core I7 13º Geração, RTX 4050, 16GB RAM, 512GB SSD, FULL HD LED IPS, Windows 11 - NH.U0CAL.004",7199.99,7599.99,6799.0,10641.6,2026-08-19,2026-11-24
+45255295605,46967,Kabum BR,"Notebook Acer Nitro V15 ANV15-52-77BG intel core I7 13º Geração, RTX 4050, 16GB RAM, 512GB SSD, FULL HD LED IPS, Windows 11 - NH.U0CAL.004",10641.6,7199.99,6799.0,10641.6,2026-08-19,2026-12-06
 45255399554,91942,C&A BR,kit relógio feminino mondaine 32712l0mkne2k1 analógico prateado,183.99,183.99,183.99,183.99,2026-08-18,2026-08-18
 45255399556,91942,C&A BR,kit relógio feminino mondaine analógico 32520l0mvne2k prateado,259.99,259.99,259.99,259.99,2026-08-18,2026-08-18
 45255399557,91942,C&A BR,relógio masculino seculus 23706gpsvda1 analógico calendário dourado,479.99,479.99,479.99,479.99,2026-08-18,2026-08-18
@@ -183100,7 +183100,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45290009961,46967,Kabum BR,"Teclado Mecânico Gamer Redragon Ashe, RGB, Switch Brown, Branco - K626-KB-W (BROWN)",199.9,199.9,199.9,199.9,2026-08-22,2026-08-22
 45290009972,46967,Kabum BR,"Teclado Mecânico Gamer Redragon Lakshmi, Rainbow, Switch Black, ABNT2, Preto - K606R (PT-BLACK)",149.99,149.99,149.99,149.99,2026-08-19,2026-08-19
 45290009995,46967,Kabum BR,"Pen Drive 256GB Kingston DataTraveler 70, USB-C 3.2, Preto - DT70/256GB",219.99,209.99,179.99,219.99,2026-08-19,2026-12-05
-45290009996,46967,Kabum BR,"MacBook Pro Apple 16"", M4 Pro, CPU 14 Núcleos, GPU 20 Núcleos, Neural Engine de 16 Núcleos, 24GB RAM, SSD 512GB, Preto-espacial - MX2X3BZ/A",20499.0,29999.99,17999.99,29999.99,2026-08-19,2026-12-05
+45290009996,46967,Kabum BR,"MacBook Pro Apple 16"", M4 Pro, CPU 14 Núcleos, GPU 20 Núcleos, Neural Engine de 16 Núcleos, 24GB RAM, SSD 512GB, Preto-espacial - MX2X3BZ/A",29999.99,20499.0,17999.99,29999.99,2026-08-19,2026-12-06
 45290010014,46967,Kabum BR,Switch Não Gerenciável Grandstream 5 portas Gigabit - GWN7700,74.9,82.99,74.9,89.99,2026-08-19,2026-12-04
 45290010061,46967,Kabum BR,"Kit com 3 Ventoinhas Lian Li UNI FAN SL LCD, 120mm, ARGB, Branco - 12SLLCD1W3W",899.99,1239.9,899.99,1239.9,2026-08-19,2026-09-04
 45290717104,58627,C&A BR,kit relógio masculino lince mrgm019l46ka7jp1kx analógico dourado,299.99,299.99,299.99,299.99,2026-08-18,2026-08-18
@@ -192991,7 +192991,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45409039228,46967,Kabum BR,"Fonte CORSAIR RMe Series RM850e 2025, 850W, Full Modular, Cybenetics Gold, ATX, Branco - CP-9020293-BR",831.99,759.99,759.99,831.99,2026-08-19,2026-09-06
 45409039229,46967,Kabum BR,"Placa de Vídeo Gigabyte RTX 5070 Ti GAMING OC 16G NVIDIA GeForce, 16GB GDDR7, 256bits, RGB, DLSS, Ray Tracing - 9VN507TGO-00-G10",9999.99,8599.99,8599.99,9999.99,2026-08-19,2026-08-20
 45409039230,46967,Kabum BR,"Placa de Vídeo Gigabyte RTX 5070 EAGLE OC ICE SFF 12G NVIDIA GeForce, 12GB GDDR7, 192bits, RGB, DLSS, Ray Tracing - GV-N5070EAGLEOC ICE-12GD",6999.99,6499.99,5199.99,6999.99,2026-08-19,2026-11-29
-45409039231,46967,Kabum BR,"Placa de Vídeo Gigabyte RTX 5070 WINDFORCE OC SFF 12G NVIDIA GeForce, 12GB GDDR7, 192bits, DLSS, Ray Tracing - 9VN5070WO-00-G10",6999.99,6399.99,4899.99,6999.99,2026-08-19,2026-11-26
+45409039231,46967,Kabum BR,"Placa de Vídeo Gigabyte RTX 5070 WINDFORCE OC SFF 12G NVIDIA GeForce, 12GB GDDR7, 192bits, DLSS, Ray Tracing - 9VN5070WO-00-G10",7109.99,6999.99,4899.99,7109.99,2026-08-19,2026-12-06
 45409039301,46967,Kabum BR,"Placa de Vídeo Gigabyte RTX 5060 AERO OC 8G NVIDIA GeForce, 8GB GDDR7, 128bits, DLSS, Triple Fan, Ray Tracing - GV-N5060AERO OC-8GD",3195.99,3099.99,2599.99,3599.99,2026-08-19,2026-11-04
 45409039302,46967,Kabum BR,"Jogo Donkey Kong Bananza, Nintendo Switch 2 - NT000049NSW",435.9,435.9,435.9,435.9,2026-08-19,2026-08-19
 45409039376,46967,Kabum BR,"Placa de Vídeo Gigabyte RTX 5060 EAGLE MAX OC 8GB NVIDIA GeForce, 8GB GDDR7, 128bit, Triple Fan, Ray Tracing - GV-N5060EAGLEMAX OC-8GD",3899.99,4499.99,2799.99,6678.23,2026-08-19,2026-12-03
@@ -194940,7 +194940,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45444737589,46967,Kabum BR,"Mouse Sem Fio Dell, Bluetooth, 1600 DPI, 7 Botões, Cinza Titã - MS5320W",209.99,209.99,209.99,209.99,2026-08-19,2026-08-19
 45444738420,46967,Kabum BR,"Placa de Vídeo MSI RTX 5060 8G SHADOW 2X OC Geforce NVIDIA, 8GB GDDR7, 128 bits, 2535 MHz, DLSS 4, Ray Tracing - G5060-8S2C",3402.99,3099.99,2599.99,3402.99,2026-08-19,2026-11-20
 45444742768,46967,Kabum BR,"Monitor Gamer Gigabyte 27"", QHD, 200Hz, 0.5ms, IPS, Adaptive-Sync, G-Sync, FreeSync Premium, HDR 10, USB-C, Altura Ajustável - G27Q2",1299.99,1349.99,1199.99,1499.99,2026-08-19,2026-11-27
-45444742769,46967,Kabum BR,"Monitor Gamer Gigabyte 27"", QHD, 200Hz, 1ms, IPS, Adaptive-Sync, G-Sync, HDR 400, USB-C, Altura Ajustável, Preto - M27Q2 QD",1799.99,1699.99,1499.99,1999.99,2026-08-19,2026-12-04
+45444742769,46967,Kabum BR,"Monitor Gamer Gigabyte 27"", QHD, 200Hz, 1ms, IPS, Adaptive-Sync, G-Sync, HDR 400, USB-C, Altura Ajustável, Preto - M27Q2 QD",1999.99,1799.99,1499.99,1999.99,2026-08-19,2026-12-06
 45444742771,46967,Kabum BR,"Monitor Gamer Gigabyte AORUS QD-OLED 27"", QHD, 500Hz, 0.03ms, IA, G-Sync, FreeSync Premium Pro, USB-C, Som Integrado, Preto - FO27Q5P",6599.99,8000.0,6499.99,8000.0,2026-08-19,2026-11-08
 45444742772,46967,Kabum BR,"Monitor Gamer Gigabyte QD-OLED 32"", 4K, 240Hz, 0.03ms, IA, G-Sync, FreeSync Premium Pro, HDR 400, USB-C, Som Integrado, Preto - MO32U2",7999.99,6999.99,6999.99,7999.99,2026-08-19,2026-10-15
 45444742774,46967,Kabum BR,"Fonte MSI MAG A850GN PCIE5, 850W, 80 Plus Gold, Non-Modular, PFC Ativo, Com Cabo, Preto - MAG850GNPCIE5",549.99,499.99,499.99,599.99,2026-08-19,2026-12-05
@@ -195947,12 +195947,12 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45462093047,58627,C&A BR,blusa esportiva feminina manga longa com recorte preta,119.99,119.99,119.99,119.99,2026-08-18,2026-08-18
 45462093048,58627,C&A BR,blusa esportiva feminina manga longa com recorte preta,119.99,119.99,119.99,119.99,2026-08-18,2026-08-18
 45472120838,46967,Kabum BR,"Pen Drive 32GB SanDisk Cruzer Blade, USB 2.0, Preto - SDCZ50-032G-B35",49.99,89.99,49.99,89.99,2026-08-19,2026-11-30
-45472120839,46967,Kabum BR,"Cadeira Gamer Ergonômica DT3 Rhino, Até 200kg, Com Almofadas, Reclinável, Descanso de Braço 4D, Preto - 11229-5",2899.9,2999.99,2899.9,3299.99,2026-08-19,2026-11-28
+45472120839,46967,Kabum BR,"Cadeira Gamer Ergonômica DT3 Rhino, Até 200kg, Com Almofadas, Reclinável, Descanso de Braço 4D, Preto - 11229-5",2999.99,2899.9,2899.9,3299.99,2026-08-19,2026-12-06
 45472120840,46967,Kabum BR,"Cadeira de Escritório Ergonômica DT3 Maya, Até 135kg, Descanso de Braço 3D, Cilindro Classe 4, Preto - 11732-4",1179.99,1169.9,979.9,1299.99,2026-08-19,2026-12-02
 45472120848,46967,Kabum BR,"Pen Drive 64GB SanDisk Ultra Dual Drive Go, USB-A/C 3.2, Leitura de 300MB/s, Preto - SDDDC3-064G-G46",109.99,119.99,109.99,189.99,2026-08-19,2026-11-01
 45472120875,46967,Kabum BR,"Cadeira Gamer Ergonômica DT3 Nero XL, Até 140Kg, Com Almofada, Descanso de Braço 4D, Preto - 13634-7",2099.99,2199.99,2099.9,2199.99,2026-08-19,2026-11-03
 45472120886,46967,Kabum BR,"Pen Drive 32GB SanDisk Ultra Shift, USB 3.2, Roxo - SDCZ410-032G-G46CO",89.99,98.99,89.99,129.99,2026-08-19,2026-09-26
-45472120887,46967,Kabum BR,"Cadeira Gamer Ergonômica DT3 GX, Reclinável, Nylon, Preto - 14151-2",1299.99,999.99,849.9,1299.99,2026-08-19,2026-12-05
+45472120887,46967,Kabum BR,"Cadeira Gamer Ergonômica DT3 GX, Reclinável, Nylon, Preto - 14151-2",999.99,1299.99,849.9,1299.99,2026-08-19,2026-12-06
 45472124511,46967,Kabum BR,"Headset Gamer Sem Fio Professional Fuxi-H7, RGB, Tri Mode, Bluetooth, Recarregável, USB-C, Branco - Fuxi-H7 White",329.99,599.99,325.9,599.99,2026-08-19,2026-10-26
 45472125046,46967,Kabum BR,"Cadeira de Escritório Ergonômica DT3 Diana+, Reclinável, Cilindro de Gás Classe 4, Malha, Cinza - 14561-7",1599.9,1549.9,1439.9,1599.9,2026-08-19,2026-11-28
 45476310317,91942,C&A BR,suéter de tricot infantil listrado off white,69.99,79.99,69.99,79.99,2026-08-18,2026-09-15
@@ -199618,7 +199618,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45547904572,46967,Kabum BR,"Fonte Gamer Aerocool VX-350 Stealth, 350W, ATX, Bivolt, Preto - 86367",135.9,109.99,109.99,135.9,2026-08-19,2026-11-19
 45547904625,46967,Kabum BR,"Impressora 3D Bambu Lab A1 Mini - A1M, Velocidade de até 500mm/s, Auto-nivelamento, Silenciosa - PF002-M-BRA",2199.99,2299.99,1999.99,2499.99,2026-08-19,2026-12-02
 45547904626,46967,Kabum BR,"Impressora 3D Bambu Lab A1, Volume de Construção 256x256x256mm, Auto-nivelamento, Calibração Ativa - PF002-A-BRA",3199.99,2999.99,2999.99,4199.99,2026-08-19,2026-12-02
-45547904650,46967,Kabum BR,"Roteador Wireless Tenda TX2 Pro, Gigabit, Dual Band, Wi-Fi 6, Quatro Antenas de 6dBi, AX1500, Preto - 60019734",149.9,139.9,139.9,149.9,2026-08-19,2026-10-30
+45547904650,46967,Kabum BR,"Roteador Wireless Tenda TX2 Pro, Gigabit, Dual Band, Wi-Fi 6, Quatro Antenas de 6dBi, AX1500, Preto - 60019734",189.9,149.9,139.9,189.9,2026-08-19,2026-12-06
 45547904651,46967,Kabum BR,"Roteador Wireless Tenda TX12L Pro, Gigabit, Dual Band, Wi-Fi 6, AX3000, Quatro Antenas, Preto - 60024210",169.9,179.9,159.9,179.9,2026-08-19,2026-10-07
 45547904652,46967,Kabum BR,"Roteador Mesh Tenda Nova MW6 (3-Pack), Gigabit, Dual Band, AC1200, Tecnologia Wave2 MU-MIMO, Branco - 60026794",519.9,649.9,519.9,649.9,2026-08-19,2026-11-13
 45547904653,46967,Kabum BR,"Switch Tenda SG105, 5 Portas, Gigabit 10/100/1000Mbps, Desktop, Plug and Play, Black - 60024886",74.9,79.9,69.9,79.9,2026-08-19,2026-10-30
@@ -204016,7 +204016,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45589772516,46967,Kabum BR,"Air Cooler Redragon Tyr, LED Vermelho, AMD/Intel, 120mm, Preto - CC-9104R",105.9,89.99,89.99,105.9,2026-08-19,2026-09-02
 45589772517,46967,Kabum BR,"Processador Intel Core i7-12700K, 3.6GHz (5.0GHz Max Turbo), Cache 25MB, 12 Núcleos, 20 Threads, LGA 1700, Com Vídeo Integrado - BX8071512700K",1659.99,1699.99,1659.99,2399.99,2026-08-19,2026-11-04
 45589772518,46967,Kabum BR,"Air Cooler Gamer Rise Mode X5, LED Azul, AMD/Intel, 120mm, Preto - RM-ACX-05-BB",63.99,63.99,63.99,63.99,2026-08-19,2026-08-19
-45589772520,46967,Kabum BR,"Adaptador Displayport para HDMI MD9, 4K, Preto - 9334",19.9,29.9,19.9,52.99,2026-08-19,2026-12-04
+45589772520,46967,Kabum BR,"Adaptador Displayport para HDMI MD9, 4K, Preto - 9334",29.9,19.9,19.9,52.99,2026-08-19,2026-12-06
 45589772521,46967,Kabum BR,"Cabo Displayport 1.4 8K MD9, 3 Metros, Preto - 9327",99.9,39.9,34.9,99.9,2026-08-19,2026-09-03
 45589772541,46967,Kabum BR,Adaptador Wireless TP-Link Archer T3U Nano Wireless MU-MIMO AC1300 - TPN0318,139.9,139.9,139.9,139.9,2026-08-19,2026-08-19
 45589772562,46967,Kabum BR,"Placa-Mãe Colorful BATTLE-AX H610M-E, Intel LGA1700, H610, DDR4, WIFI V20, Preto - BAX-H610MEW-DDR4-WW",649.99,669.9,649.99,669.9,2026-08-19,2026-08-27
@@ -208122,7 +208122,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45688864753,58627,C&A BR,vestido midi sem alça feminino franzido mindset azul,99.99,259.99,99.99,259.99,2026-08-20,2026-11-20
 45688864754,58627,C&A BR,vestido midi sem alça feminino franzido mindset azul,99.99,259.99,99.99,259.99,2026-08-20,2026-11-20
 45689758916,46967,Kabum BR,"Cabo Extensor de Fonte Sleeved Rise Mode, 4 em 1, 1x 24p ATX, 1x 4+4p CPU, 2x 6+2p PCIe, Preto - RM-SL-FB",137.9,137.9,137.9,137.9,2026-08-20,2026-08-20
-45689759315,46967,Kabum BR,"Luminária Led para Monitor Rise Mode Lumina 33cm, monitores 24"" a 27"" polegadas, Plano, Preto - RM-LMF-33-B",69.9,64.9,64.9,79.99,2026-08-20,2026-11-17
+45689759315,46967,Kabum BR,"Luminária Led para Monitor Rise Mode Lumina 33cm, monitores 24"" a 27"" polegadas, Plano, Preto - RM-LMF-33-B",99.99,69.9,64.9,99.99,2026-08-20,2026-12-06
 45689759316,46967,Kabum BR,"Luminária Led para Monitor Rise Mode Lumina 39cm, monitores 27"" a 31,5"" polegadas, Curvo, Preto - RM-LMC-39-B",149.99,99.9,94.9,149.99,2026-08-20,2026-12-05
 45689759317,46967,Kabum BR,"Luminária Led para Monitor Rise Mode Lumina 39cm RGB, monitores 27"" a 31,5"" polegadas, Curvo, Preto - RM-LMC-39-B-RGB",139.9,129.9,129.9,189.99,2026-08-20,2026-11-30
 45689759318,46967,Kabum BR,"Luminária Led para Monitor Rise Mode Lumina 40cm, monitores 27"" a 31,5"" polegadas, Plano, Preto - RM-LMF-40-B",79.99,74.9,74.9,119.99,2026-08-20,2026-11-17
@@ -210068,7 +210068,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45715289837,46967,Kabum BR,"Placa-Mãe ASRock H810M-H Intel LGA1851 H810, mATX, DDR5 - 90-MXBSZ",699.99,699.99,699.99,699.99,2026-08-22,2026-08-22
 45715289996,46967,Kabum BR,"Fone de Ouvido Sem Fio Philco PFO09P, Bluetooth 5.4, Over-Ear, Preto - PFO09P",149.9,159.9,139.99,209.99,2026-08-22,2026-11-12
 45715290000,46967,Kabum BR,"SSD SanDisk 320, 250GB, 2.5"", SATA III, Leitura: 545 MB/s, Preto - SDSS31250GBB-000G0",649.99,699.99,649.99,699.99,2026-08-22,2026-09-26
-45715290001,46967,Kabum BR,"Placa de Vídeo ASUS RTX 5070 ATS OC V2 NVIDIA, Sem RGB, 12GB GDDR7 - 90YV0M1E-M0NA00",7999.99,6799.99,5399.99,7999.99,2026-08-22,2026-11-26
+45715290001,46967,Kabum BR,"Placa de Vídeo ASUS RTX 5070 ATS OC V2 NVIDIA, Sem RGB, 12GB GDDR7 - 90YV0M1E-M0NA00",7018.83,7999.99,5399.99,7999.99,2026-08-22,2026-12-06
 45715290002,46967,Kabum BR,"Controle Sem Fio Nintendo Switch 2 Joy-Con 2, Azul e Amarelo - NSAA10000004FGR",649.0,649.0,649.0,649.0,2026-08-22,2026-08-22
 45715290003,46967,Kabum BR,"Caixa de Som Wi-Fi Samsung Music Studio 5 LS50H, 2.0 Canais, Dolby Atmos, Sincronia Sonora, Preto - HW-LS50H",1589.99,2109.99,1589.99,2109.99,2026-08-22,2026-11-03
 45715290004,46967,Kabum BR,"Caixa de Som Wi-Fi Samsung Music Studio 7 LS70H, 3.1.1 Canais, Dolby Atmos, Alexa Integrada, Preto - HW-LS70H",2499.9,2299.9,2229.99,3159.99,2026-08-22,2026-10-13
@@ -213529,7 +213529,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45786925867,46967,Kabum BR,"Cadeira Gamer Rise Mode Z11, Ângulo Ajustável, Tecido, Preto e Cinza - RM-CG-Z11-BG",649.99,599.99,499.99,799.99,2026-08-27,2026-12-05
 45786930117,46967,Kabum BR,"Suporte de Mesa Articulado para 2 Monitores de 17"" a 32"" North Bayou, com Pistão a Gás, VESA, Preto - A5C NB",299.99,199.99,134.99,299.99,2026-08-27,2026-12-02
 45786930118,46967,Kabum BR,"Suporte de Mesa Articulado Gamer para Monitor de 32"" a 60"" North Bayou, com Pistão a Gás, RGB, Preto - F5 NB",599.99,449.99,424.99,599.99,2026-08-27,2026-12-05
-45786930379,46967,Kabum BR,"Placa de Vídeo Gigabyte RX 9050 GAMING OC 8GB AMD Radeon, 8GB GDDR6, 128bit - GV-R9050GAMING OC-8GD",2099.99,2049.99,1799.99,9999.99,2026-08-27,2026-12-04
+45786930379,46967,Kabum BR,"Placa de Vídeo Gigabyte RX 9050 GAMING OC 8GB AMD Radeon, 8GB GDDR6, 128bit - GV-R9050GAMING OC-8GD",2599.99,2099.99,1799.99,9999.99,2026-08-27,2026-12-06
 45787622332,91942,C&A BR,body infantil de algodão manga curta canelado rosa,49.99,49.99,49.99,49.99,2026-08-27,2026-08-27
 45787622333,91942,C&A BR,body infantil de algodão manga curta canelado rosa,49.99,49.99,49.99,49.99,2026-08-27,2026-08-27
 45787622334,91942,C&A BR,body infantil de algodão manga curta canelado rosa,49.99,49.99,49.99,49.99,2026-08-27,2026-08-27
@@ -213643,7 +213643,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45787623696,91942,C&A BR,camiseta raglan feminina de algodão manga longa mindset branca,99.99,99.99,99.99,99.99,2026-08-27,2026-08-27
 45787623697,91942,C&A BR,camiseta raglan feminina de algodão manga longa mindset branca,99.99,99.99,99.99,99.99,2026-08-27,2026-08-27
 45787623698,91942,C&A BR,camiseta raglan feminina de algodão manga longa mindset branca,99.99,99.99,99.99,99.99,2026-08-27,2026-08-27
-45787623699,91942,C&A BR,sérum facial beauty of joseon glow serum 30ml,179.99,249.99,179.99,249.99,2026-08-27,2026-11-08
+45787623699,91942,C&A BR,sérum facial beauty of joseon glow serum 30ml,249.99,179.99,179.99,249.99,2026-08-27,2026-12-06
 45787623700,91942,C&A BR,sérum facial medicube pdrn pink peptide serum 30ml,179.99,249.99,179.99,249.99,2026-08-27,2026-11-07
 45787623701,91942,C&A BR,sérum facial medicube one day exosome shot 2000 30ml,179.99,249.99,179.99,249.99,2026-08-27,2026-11-08
 45787623702,91942,C&A BR,sérum facial medicube triple collagen serum 4 0 55ml,249.99,179.99,179.99,249.99,2026-08-27,2026-12-04
@@ -213841,7 +213841,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45787973640,58627,C&A BR,camiseta raglan feminina de algodão manga longa mindset branca,99.99,99.99,99.99,99.99,2026-08-27,2026-08-27
 45787973641,58627,C&A BR,camiseta raglan feminina de algodão manga longa mindset branca,99.99,99.99,99.99,99.99,2026-08-27,2026-08-27
 45787973642,58627,C&A BR,camiseta raglan feminina de algodão manga longa mindset branca,99.99,99.99,99.99,99.99,2026-08-27,2026-08-27
-45787973643,58627,C&A BR,sérum facial beauty of joseon glow serum 30ml,179.99,249.99,179.99,249.99,2026-08-27,2026-11-08
+45787973643,58627,C&A BR,sérum facial beauty of joseon glow serum 30ml,249.99,179.99,179.99,249.99,2026-08-27,2026-12-06
 45787973644,58627,C&A BR,sérum facial beauty of joseon revive serum 30ml,249.99,179.99,179.99,249.99,2026-08-27,2026-12-04
 45787973645,58627,C&A BR,sérum facial medicube pdrn pink peptide serum 30ml,249.99,179.99,179.99,249.99,2026-08-27,2026-12-04
 45787973646,58627,C&A BR,sérum facial medicube one day exosome shot 2000 30ml,179.99,249.99,179.99,249.99,2026-08-27,2026-11-08
@@ -219931,7 +219931,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45853065863,46967,Kabum BR,"Estabilizador Coletek ES-300VA, Entrada Bivolt Manual, Saída 115V, 4 Tomadas, Preto - ES-300VA-BM",99.99,113.9,99.99,113.9,2026-09-02,2026-11-07
 45853065864,46967,Kabum BR,"Estabilizador Coletek ES-500VA, Entrada Bivolt Manual, Saída 115V, 4 Tomadas, Preto - ES-500VA-BM",107.99,104.99,104.99,107.99,2026-09-02,2026-09-30
 45853065865,46967,Kabum BR,"Teclado Rise Mode Office OF 01, USB, ABNT, com Teclado Numérico, Preto - RM-TC-01-FB",24.99,24.99,24.99,24.99,2026-09-02,2026-09-02
-45853066846,46967,Kabum BR,"Estabilizador Coletek Energia ES-1500VA, Bivolt Automático 115V, 5 Tomadas - ES-1500VA",239.99,275.9,239.99,275.9,2026-09-02,2026-09-09
+45853066846,46967,Kabum BR,"Estabilizador Coletek Energia ES-1500VA, Bivolt Automático 115V, 5 Tomadas - ES-1500VA-BA",275.9,239.99,239.99,275.9,2026-09-02,2026-12-06
 45853066847,46967,Kabum BR,"Fonte F3 FT-500, 500W, 80 Plus White, Com Cabo, Preto - FT-500",159.99,185.9,159.99,185.9,2026-09-02,2026-09-10
 45853066848,46967,Kabum BR,"Nobreak Coletek UPS PG II, 2500VA, Bivolt, 4 Baterias, 10 Tomadas, Preto - PGII-2500BA-4B10T",1599.99,1499.99,1499.99,1599.99,2026-09-02,2026-10-20
 45853067816,46967,Kabum BR,"Placa-Mãe Gigabyte B760M D2H Rev.1.0, Intel LGA1700, Micro ATX, DDR4, Preto - B760M D2H",983.9,983.9,983.9,983.9,2026-09-02,2026-09-02
@@ -220577,7 +220577,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45854391336,46967,Kabum BR,"Kit Teclado + Mouse Redragon Sem Fio BS-8772, RGB, ABNT2, USB, 2400 DPI, Pixar PAW3212, Azul e Creme - BS-8772 CB",209.99,255.9,209.99,255.9,2026-09-02,2026-09-26
 45854391337,46967,Kabum BR,"Kit Teclado + Mouse Redragon BS-8772, RGB, ABNT2, USB, 2400 DPI, Pixar PAW3212, Cinza e Branco - BS-8772 GW",228.99,209.99,209.99,279.99,2026-09-02,2026-12-03
 45854391449,46967,Kabum BR,"Kit Teclado e Mouse Sem Fio Redragon Office, Mecânico, LED Azul, ABNT2, Preto - BS-8772 BK",239.99,179.99,179.99,239.99,2026-09-02,2026-10-16
-45854391471,46967,Kabum BR,"iPad Pro de 13"""" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Convencional, Preto-espacial - MDYT4BZ/A",25999.99,27999.0,20999.99,27999.0,2026-09-02,2026-12-04
+45854391471,46967,Kabum BR,"iPad Pro de 13"""" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Convencional, Preto-espacial - MDYT4BZ/A",27999.0,25999.99,20999.99,27999.0,2026-09-02,2026-12-06
 45854391472,46967,Kabum BR,"iPad Pro de 13"" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Nano-Texture, Preto-espacial - MDYV4BZ/A",25999.99,27999.0,21499.99,27999.0,2026-09-02,2026-12-04
 45854655625,58627,C&A BR,meia sapatilha esportiva branco,9.99,9.99,9.99,9.99,2026-09-02,2026-09-02
 45854655675,58627,C&A BR,vestido midi básico de viscose decote v verde militar,65.99,65.99,65.99,65.99,2026-09-02,2026-09-02
@@ -221217,7 +221217,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45864242703,46967,Kabum BR,"Teclado Maxprint OFFICEEASY , Multimidia por FN, USB 2.0, ABNT2, Preto - 60000153",21.9,21.9,21.9,21.9,2026-09-03,2026-09-03
 45864250729,46967,Kabum BR,"Monitor Gamer ASUS ROG Swift OLED PG27AQWP-G Edition 20, 27"", QHD, 540Hz, 0.02ms - ROG-SWIFT-OLED-PG27AQWP-G-EDITION-20",9999.99,9299.99,8799.99,9999.99,2026-09-03,2026-09-19
 45864250730,46967,Kabum BR,"Monitor Gamer ASUS ROG Swift OLED, 27"", QHD, 540Hz, 0.02ms - PG27AQWP-GR-EDITION-20",10599.99,10399.99,8499.99,10599.99,2026-09-03,2026-09-30
-45864252739,46967,Kabum BR,"Notebook Gamer Acer Nitro V15 ANV15-52-57MC, Intel Core i5-13420H, 8GB RAM, SSD 512GB, 15.6"" FHD, RTX 4050, Linux, Preto - NH.U1TAL.004",5699.0,5999.99,5199.99,7999.0,2026-09-03,2026-12-04
+45864252739,46967,Kabum BR,"Notebook Gamer Acer Nitro V15 ANV15-52-57MC, Intel Core i5-13420H, 8GB RAM, SSD 512GB, 15.6"" FHD, RTX 4050, Linux, Preto - NH.U1TAL.004",7999.0,5699.0,5199.99,7999.0,2026-09-03,2026-12-06
 45864252740,46967,Kabum BR,"Notebook Acer Aspire Go 15 AG15-51P-564V, Intel Core i5-1334U, 16GB RAM, Intel Iris Xe, SSD 512GB, 15.6"" FHD, Win 11, Azul - NX.JGFAL.006",4599.0,4499.0,4199.99,5999.0,2026-09-03,2026-11-27
 45864357599,58627,C&A BR,tênis infantil com velcro branco,119.99,119.99,119.99,119.99,2026-09-03,2026-09-03
 45864357600,58627,C&A BR,tênis infantil com velcro branco,119.99,119.99,119.99,119.99,2026-09-03,2026-09-03
@@ -227506,7 +227506,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45934192003,58627,C&A BR,blusa feminina de algodão manga longa com franzido canelada vermelha,49.99,69.99,49.99,79.99,2026-09-09,2026-09-25
 45934192004,58627,C&A BR,blusa feminina de algodão manga longa com franzido canelada vermelha,49.99,69.99,49.99,79.99,2026-09-09,2026-09-25
 45934843829,46967,Kabum BR,"Controladora DJ Pioneer DDJ-GRV6, 4 Canais, Groove Circuit, Compatível com Rekordbox e Serato DJ Pro - DDJ-GRV6",7099.9,7599.9,7099.9,8999.99,2026-09-09,2026-11-16
-45934843830,46967,Kabum BR,"Monitor Gamer ASUS TUF 23.8"", Full HD, 260Hz, 0.3ms, Fast IPS, VRR, G-Sync Comp, FreeSync Premium, HDR10, Som Integrado, Preto - VG249QM5F",799.99,849.99,699.99,1199.99,2026-09-09,2026-12-04
+45934843830,46967,Kabum BR,"Monitor Gamer ASUS TUF 23.8"", Full HD, 260Hz, 0.3ms, Fast IPS, VRR, G-Sync Comp, FreeSync Premium, HDR10, Som Integrado, Preto - VG249QM5F",999.99,799.99,699.99,1199.99,2026-09-09,2026-12-06
 45934843831,46967,Kabum BR,"Monitor Gamer ASUS TUF Gaming Series 5, 27"", Full HD, Fast IPS, 260Hz, 0.3ms, HDR10, FreeSync, Preto - VG279QM5F",999.99,949.99,849.99,1500.0,2026-09-09,2026-12-04
 45934843832,46967,Kabum BR,"Headset Gamer Sem Fio Attack Shark L30 Pro, Bluetooth, Som Surround, Preto - L30PRO",199.99,229.99,199.99,399.99,2026-09-09,2026-11-11
 45934843833,46967,Kabum BR,"Headset Gamer Sem Fio Attack Shark L30 Pro, Bluetooth, Som Surround, Preto e Vermelho - L30PRO",229.99,249.99,229.99,399.99,2026-09-09,2026-11-01
@@ -234897,7 +234897,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 45989541975,46967,Kabum BR,"Monitor Gamer ASUS TUF 27"", QHD, 320Hz, 0.3ms, Fast IPS, FreeSync, Altura Ajustável, Som Integrado - VG27AQML5F",1999.99,1689.99,1689.99,2499.99,2026-09-15,2026-11-28
 45989541976,46967,Kabum BR,"Monitor Gamer Curvo ASUS ROG Swift OLED UltraWide 34"", WQHD, 280Hz, 0.03ms, G-Sync Comp., FreeSync Premium, HDR 400, Preto - XG34WCDMS",6999.99,7399.99,6499.99,7399.99,2026-09-15,2026-11-28
 45989541977,46967,Kabum BR,"Ventoinha Lian Li Uni Fan CL Wireless, 120mm, ARGB, Reverse Blade, 2000 RPM, FDB, Preto - 12RCL1W1B",129.99,129.99,129.99,129.99,2026-09-15,2026-09-15
-45989541978,46967,Kabum BR,"Monitor Gamer ASUS TUF Gaming, 27"", IPS, Full HD, 146Hz, 1ms, FreeSync, HDR10, HDMI, DisplayPort, Preto - VG279QE5A",899.99,849.99,749.99,1099.99,2026-09-15,2026-12-04
+45989541978,46967,Kabum BR,"Monitor Gamer ASUS TUF Gaming, 27"", IPS, Full HD, 146Hz, 1ms, FreeSync, HDR10, HDMI, DisplayPort, Preto - VG279QE5A",1099.99,899.99,749.99,1099.99,2026-09-15,2026-12-06
 45989541979,46967,Kabum BR,"Monitor Gamer Dell Alienware 27"" AW2726DL, Quad HD, 280Hz, G-Sync, Preto - 210-BWQM",1749.99,1999.99,1749.99,2599.99,2026-09-15,2026-11-27
 45989541980,46967,Kabum BR,Kit Streamer HyperX - Quadcast + Cloud Stinger 2 Preto,1299.6,1299.6,1299.6,1299.6,2026-09-15,2026-09-15
 45989757656,58627,C&A BR,bermuda infantil boardshort cargo preta,69.99,69.99,69.99,69.99,2026-09-15,2026-09-15
@@ -308097,7 +308097,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46251032452,46967,Kabum BR,"Gabinete Gamer Redragon Aeroglass, Mid Tower, E-ATX, Lateral em Vidro Temperado, Preto - CA-602B",379.9,379.9,379.9,379.9,2026-10-07,2026-10-07
 46251032534,46967,Kabum BR,"Gabinete Gamer NZXT H6 Flow, Flow Edition, ATX, Mid Tower, Lateral em Vidro Temperado, Preto - CC-H61FB-01",949.99,855.9,855.9,949.99,2026-10-07,2026-12-04
 46251032535,46967,Kabum BR,"Gabinete Gamer NZXT H6 Flow Edition, Mid Tower, RGB, ATX, Lateral em Vidro, Com Fans , Preto - CC-H61FB-R1",999.99,999.99,999.99,999.99,2026-10-07,2026-10-07
-46251032536,46967,Kabum BR,"Gabinete Gamer Gamdias Neso P1 BR, Full Tower, ATX, Lateral em Vidro Temperado, Preto e Vermelho - NESO P1 BR",899.99,1039.9,899.99,1039.9,2026-10-07,2026-11-17
+46251032536,46967,Kabum BR,"Gabinete Gamer Gamdias Neso P1 BR, Full Tower, ATX, Lateral em Vidro Temperado, Preto e Vermelho - NESO P1 BR",1039.9,899.99,899.99,1039.9,2026-10-07,2026-12-06
 46251032537,46967,Kabum BR,"Gabinete Gamer Gamdias Neso P1 B, Full Tower, ATX, Lateral em Vidro Temperado, Sem FANs, Preto - NESO P1 B",799.99,949.99,799.99,949.99,2026-10-07,2026-11-04
 46251032538,46967,Kabum BR,"Gabinete Gamer Corsair 480T Airflow, Mid-Tower, ATX, Lateral em Vidro Temperado, Sem FANs, Preto - CC-9011271-WW",349.99,349.99,349.99,349.99,2026-10-07,2026-10-07
 46251033029,46967,Kabum BR,"Gabinete Gamer Cougar MX610, Mid Tower, E-ATX, Lateral em Vidro Temperado, com 3 Fans, Preto - 385VA40.0001",475.9,475.9,475.9,475.9,2026-10-07,2026-10-07
@@ -309432,7 +309432,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46264134530,46967,Kabum BR,"Placa de Vídeo ASUS ROG NVIDIA GeForce RTX 5090 Edition 20, 32GB, GDDR7, PCI Express 5.0, Tela AMOLED, AURA SYNC ARGB - 90YV0NF3-M0NA00",59999.99,55999.99,49999.99,59999.99,2026-10-09,2026-11-12
 46264134531,46967,Kabum BR,"Caixa de Som Amplificada Philco PCX26000, Bluetooth, LED, Flash Light, Bivolt, Preta - 56603814",1499.9,2099.99,1499.9,2099.99,2026-10-09,2026-11-03
 46264134532,46967,Kabum BR,"Cartão de Memória Sandisk Extreme Go MicroSD 32GB, UHS-I, Classe 10, com Adaptador - SDSQXGN-032G-GN6MN",141.9,149.9,141.9,249.99,2026-10-09,2026-11-28
-46264134533,46967,Kabum BR,"Cartão de Memória Sandisk Extreme Pro MicroSD 256GB, UHS-I, Classe 10, com Adaptador - SDSQXCJ-256G-GS6MA",502.9,502.09,502.09,599.9,2026-10-09,2026-12-05
+46264134533,46967,Kabum BR,"Cartão de Memória Sandisk Extreme Pro MicroSD 256GB, UHS-I, Classe 10, com Adaptador - SDSQXCJ-256G-GS6MA",599.9,502.9,502.09,599.9,2026-10-09,2026-12-06
 46264134534,46967,Kabum BR,"Switch TP-Link TL-SF1005D 10/100Mbps, Fast Ethernet, 5 Portas - 1700000475*00038",54.9,59.9,47.9,79.9,2026-10-09,2026-12-05
 46264134535,46967,Kabum BR,"Mouse Sem Fio Logitech Signature M850 L Comfort Plus, Bluetooth, Com Acolchoamento, Cliques Silenciosos, Botões Personalizáveis - 910-007733",254.9,299.9,254.9,299.9,2026-10-09,2026-10-17
 46264134536,46967,Kabum BR,"Monitor Gamer AOC Agon 27"", Quad HD, OLED, 240Hz, 0.03ms, G-Sync, Preto - Q27G4ZDR",3799.99,3699.99,3459.99,4199.99,2026-10-09,2026-12-05
@@ -309519,7 +309519,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46270428266,46967,Kabum BR,"iPhone 18 Pro Apple 512GB, Câmera de 48MP, A20 Pro, Tela 6.3"" Super Retina XDR, Prateado",11499.99,12299.0,10499.99,13499.0,2026-10-09,2026-12-04
 46270428267,46967,Kabum BR,"iPhone 18 Pro Apple 1TB, Câmera de 48MP, A20 Pro, Tela 6.3"" Super Retina XDR, Preto",13999.99,12999.99,12999.99,16499.0,2026-10-09,2026-12-04
 46270428268,46967,Kabum BR,"iPhone 18 Pro Apple 1TB, Câmera de 48MP, A20 Pro, Tela 6.3"" Super Retina XDR, Bordô",16499.0,12999.99,12999.99,16499.0,2026-10-09,2026-12-03
-46270428269,46967,Kabum BR,"iPhone 18 Pro Max Apple 1TB, Câmera de 48MP, A20 Pro, Tela 6.9"" Super Retina XDR, Preto",14799.99,17499.0,13999.99,17499.0,2026-10-09,2026-12-04
+46270428269,46967,Kabum BR,"iPhone 18 Pro Max Apple 1TB, Câmera de 48MP, A20 Pro, Tela 6.9"" Super Retina XDR, Preto",17499.0,14799.99,13999.99,17499.0,2026-10-09,2026-12-06
 46270428270,46967,Kabum BR,"iPhone 18 Pro Max Apple 1TB, Câmera de 48MP, A20 Pro, Tela 6.9"" Super Retina XDR, Prateado",14799.99,17499.0,13999.99,17499.0,2026-10-09,2026-12-04
 46270428271,46967,Kabum BR,"iPhone 18 Pro Max Apple 1TB, Câmera de 48MP, A20 Pro, Tela 6.9"" Super Retina XDR, Bordô",17499.0,15749.1,14999.99,17499.0,2026-10-09,2026-11-20
 46270428272,46967,Kabum BR,"iPhone 18 Pro Max Apple 2TB, Câmera de 48MP, A20 Pro, Tela 6.9"" Super Retina XDR, Glacial",18599.99,17999.99,17999.99,21999.0,2026-10-09,2026-12-04
@@ -311131,7 +311131,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46308007044,46967,Kabum BR,"Cabo Patch Cord Sohoplus Cat6, UUTP, CMX, T568AB, 1.5 Metros, Vermelho - 35123008",27.9,29.9,27.9,39.9,2026-10-14,2026-10-16
 46308007045,46967,Kabum BR,"Roteador VPN Grandstream GWN7001, Multi-WAN, 6 Portas Gigabit, Preto - GWN7001",379.9,359.9,349.9,399.9,2026-10-14,2026-12-04
 46308007046,46967,Kabum BR,"Ventoinha C3Tech F9-L330WHRGB, 120mm, ARGB, 4 Pinos, Branco - F9L330WHRGB",24.99,31.99,24.99,36.99,2026-10-14,2026-11-19
-46308007047,46967,Kabum BR,"Kit com 3 Ventoinhas C3Tech F9 120mm, ARGB, Com Controladora, 4 Pinos, Branco - F9L660WHRGB",99.99,179.99,99.99,179.99,2026-10-14,2026-11-16
+46308007047,46967,Kabum BR,"Kit com 3 Ventoinhas C3Tech F9 120mm, ARGB, Com Controladora, 4 Pinos, Branco - F9L660WHRGB",179.99,99.99,99.99,179.99,2026-10-14,2026-12-06
 46308007048,46967,Kabum BR,"Ventoinha C3Tech F9-L330BKRGB, 120mm, ARGB, 4 Pinos, Preto - F9L330BKRGB",24.99,55.99,24.99,55.99,2026-10-14,2026-12-03
 46308007049,46967,Kabum BR,"Impressora Laser HP LaserJet Pro 335dw, Monocromática, Duplex, Wi-Fi, Ethernet, 33 PPM, 110V, Cinza - A58WMA_696",1299.99,1439.99,1299.99,1599.99,2026-10-14,2026-11-27
 46308007050,46967,Kabum BR,Placa-Mãe ASUS TUF Gaming B550M-Plus + Processador AMD Ryzen 7 5700X + Water Cooler MACH1 Logic,1712.99,1799.99,1712.99,1949.99,2026-10-14,2026-11-26
@@ -312084,7 +312084,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46326908870,46967,Kabum BR,"HD WD Purple Pro 12TB para Vídeo Inteligente, 7200 RPM, Cache 512MB, SATA - WD122PURP",4199.99,4099.99,4099.99,4199.99,2026-10-16,2026-11-18
 46326909571,46967,Kabum BR,"Microfone Dinâmico Gamer Fifine AmpliGame AM8PROT, XLR/USB-C, RGB, Touch Mute, com Braço Articulado - AM8PROT",429.99,479.99,429.99,479.99,2026-10-16,2026-11-06
 46326909572,46967,Kabum BR,Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online - NT000054NSW,2138.07,2138.07,2138.07,2138.07,2026-10-16,2026-10-16
-46326910677,46967,Kabum BR,Placa De Vídeo MSI Geforce Rtx5060 8gb Gdrr7 Ventus Oc Edition 2x 128 Bits - 912-V537-054,3599.99,3799.99,3099.99,4672.95,2026-10-16,2026-12-03
+46326910677,46967,Kabum BR,Placa De Vídeo MSI Geforce Rtx5060 8gb Gdrr7 Ventus Oc Edition 2x 128 Bits - 912-V537-054,3799.99,3599.99,3099.99,4672.95,2026-10-16,2026-12-06
 46326910678,46967,Kabum BR,"Nobreak NHS Nsys Série K Online, 3kVA, 6x9Ah, 220V, RS232, EPO, USB (Slot), Preto - 92.O1.K03310",3699.99,3699.99,3699.99,3699.99,2026-10-16,2026-10-16
 46326911409,46967,Kabum BR,"Fonte MSI MAG BN65A, 650W, 80 Plus Bronze, PFC Ativo, Com Cabo, Preto - MAG BN65A",299.99,279.99,249.99,299.99,2026-10-16,2026-12-05
 46326911410,46967,Kabum BR,"Impressora Multifuncional HP Laser 355sdnw, Monocromática, Wi-Fi, Ethernet, USB 2.0, Duplex Automático - A58WPA",1919.99,1999.99,1919.99,2199.99,2026-10-16,2026-11-27
@@ -315858,7 +315858,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46410861418,91942,C&A BR,regata masculina esportiva running texturizada cinza,89.99,89.99,89.99,89.99,2026-10-23,2026-10-23
 46410861419,91942,C&A BR,regata masculina esportiva running texturizada cinza,89.99,89.99,89.99,89.99,2026-10-23,2026-10-23
 46410861420,91942,C&A BR,regata masculina esportiva running texturizada cinza,89.99,89.99,89.99,89.99,2026-10-23,2026-10-23
-46410865908,46967,Kabum BR,"Mouse Sem Fio Dell, Bluetooth, 1600 DPI, 4 Botões, Preto - MS3320W",149.99,159.99,149.99,159.99,2026-10-23,2026-10-26
+46410865908,46967,Kabum BR,"Mouse Sem Fio Dell, Bluetooth, 1600 DPI, 4 Botões, Preto - MS3320W",159.99,149.99,149.99,159.99,2026-10-23,2026-12-06
 46410865909,46967,Kabum BR,"Mouse Sem Fio Dell, Wirelles, 1000 DPI, 3 Botões, Preto - WM126",89.99,89.99,89.99,89.99,2026-10-23,2026-10-23
 46410865912,46967,Kabum BR,"Headset Gamer Razer KRAKEN V3 X, Chroma RGB, Som Surround 7.1, Drivers 50mm - RZ0403750300",369.99,399.99,369.99,799.99,2026-10-23,2026-11-25
 46411237041,58627,C&A BR,kit perfume masculino carolina herrera 212 vip black eau de parfum 100ml e gel de banho 100ml,759.99,759.99,759.99,759.99,2026-10-23,2026-10-23
@@ -316100,7 +316100,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46418473730,46967,Kabum BR,"Teclado e Mouse Sem fio Logitech MK470, USB, US, com Teclado Numérico, Rose - 920-011313",299.99,299.99,299.99,299.99,2026-10-24,2026-10-24
 46418473731,46967,Kabum BR,"Teclado Gamer Razer Blackwidow V4 PRO, com Fio, Chroma RGB, Switch Green, Layout US - RZ03-04680200",1709.9,1709.9,1709.9,1709.9,2026-10-24,2026-10-24
 46418473768,46967,Kabum BR,"Mouse Gamer Razer DeathAdder Essential, Branco - RZ0103850200",169.99,189.99,169.99,189.99,2026-10-24,2026-11-11
-46418473769,46967,Kabum BR,"Mouse Gamer sem Fio Razer Viper V3 Pro, Wireless, Ergonômico para Esports, Preto - RZ0105120100",799.99,2599.99,699.99,2599.99,2026-10-24,2026-12-05
+46418473769,46967,Kabum BR,"Mouse Gamer sem Fio Razer Viper V3 Pro, Wireless, Ergonômico para Esports, Preto - RZ0105120100",2599.99,799.99,699.99,2599.99,2026-10-24,2026-12-06
 46418473770,46967,Kabum BR,"Headset Gamer Sem Fio Razer BlackShark V2 HyperSpeed, Ultraleve, Cancelamento de Ruído, Bluetooth, NASA Packaging, Branco - RZ0404960200R3",749.99,899.99,749.99,899.99,2026-10-24,2026-11-01
 46418473776,46967,Kabum BR,"Mouse Gamer Razer Cobra, RGB, DPI 8500, Preto - RZ0104650100",279.99,339.99,279.99,339.99,2026-10-24,2026-11-11
 46418473777,46967,Kabum BR,"Headset Gamer Razer Kraken V4 X, 7.1 Surround, Microfone Cardioide, Preto - RZ0405180100R",649.99,649.99,649.99,649.99,2026-10-24,2026-10-24
@@ -316975,7 +316975,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46433359187,46967,Kabum BR,"Teclado Mecânico Gamer Attack Shark X98, Layout 98 Teclas, RGB, Moonlight, Cinza/Branco - AS-X98-MN-LG",189.99,209.99,189.99,209.99,2026-10-26,2026-11-04
 46433359188,46967,Kabum BR,"Teclado Mecânico Gamer Attack Shark M86, 75% Compacto, RGB, Cheese White, Branco - AS-M86-CH-WT",159.99,189.99,159.99,199.99,2026-10-26,2026-11-24
 46433359189,46967,Kabum BR,"Teclado Mecânico Gamer Attack Shark M86, 75% Compacto, RGB, Star Black, Preto - AS-M86-STAR-BK",189.99,159.99,159.99,199.99,2026-10-26,2026-12-03
-46433359190,46967,Kabum BR,"Teclado Magnético Gamer Attack Shark X98 HE, Rapid Trigger, 98 Teclas, Star Black, Preto - AS-X98HE-SB",289.99,249.99,249.99,469.99,2026-10-26,2026-12-03
+46433359190,46967,Kabum BR,"Teclado Magnético Gamer Attack Shark X98 HE, Rapid Trigger, 98 Teclas, Star Black, Preto - AS-X98HE-SB",469.99,289.99,249.99,469.99,2026-10-26,2026-12-06
 46433359191,46967,Kabum BR,"Teclado Magnético Gamer Attack Shark X98 HE, Rapid Trigger, 8000Hz, 0.01ms, 98 Teclas, Starlight White, Branco - AS-X98HE-SL",299.99,379.99,299.99,379.99,2026-10-26,2026-11-27
 46433359196,46967,Kabum BR,"Gabinete Gamer Bluecase Pure BG-064, Micro-ATX, Mini-ITX, Lateral em Vidro, USB 3.0, Sem Fonte, Branco - BG-064WBX",139.99,139.99,139.99,139.99,2026-10-26,2026-10-26
 46433606022,91942,C&A BR,conjunto curto infantil de algodão texturizado - off white,149.99,149.99,149.99,149.99,2026-10-27,2026-10-27
@@ -317489,7 +317489,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46455452652,46967,Kabum BR,"SSD SanDisk Optimus GX PRO 8100 com Dissipador, 1TB, M.2 NVMe, PCIe 5.0 - SDSP82100TAH-000E0",2499.99,2499.99,2499.99,2499.99,2026-10-28,2026-10-28
 46455452653,46967,Kabum BR,"Fone de Ouvido Esportivo TWS JBL Endurance Peak 4, Bluetooth, À Prova D'água, Branco - JBLENDUPEAK4WHTBR2",627.68,619.9,579.9,939.99,2026-10-28,2026-12-02
 46455452654,46967,Kabum BR,"Caixa de Som Premium Harman Kardon Aura Studio 5, Bluetooth, Som 360° e Luz, Preto - HKAURAS5BLKBR",2099.98,1449.9,1449.9,2099.99,2026-10-28,2026-12-04
-46455452669,46967,Kabum BR,"Placa de Vídeo Gainward Ghost RTX 5060 NVIDIA GeForce, 8GB GDDR7, 128-bit - NE75060019P1-GB2063B",3599.99,3799.99,2899.99,3999.99,2026-10-28,2026-12-03
+46455452669,46967,Kabum BR,"Placa de Vídeo Gainward Ghost RTX 5060 NVIDIA GeForce, 8GB GDDR7, 128-bit - NE75060019P1-GB2063B",3799.99,3599.99,2899.99,3999.99,2026-10-28,2026-12-06
 46455452670,46967,Kabum BR,"Combo Teclado e Mouse Sem Fio Logitech Signature MK880 Comfort Plus, Apoio Acolchoado, Cliques Silenciosos, Bluetooth, Grafite - 920-014179",509.9,509.9,509.9,509.9,2026-10-28,2026-10-28
 46455452671,46967,Kabum BR,"Nobreak Gamer JBR Zeus 1000VA, Monofásico, Entrada e Saída 220V, Preto - JBR-NG1000220",1199.99,1299.99,1199.99,1299.99,2026-10-28,2026-11-26
 46455452672,46967,Kabum BR,"Nobreak Gamer JBR Zeus 1500VA, Monofásico, Entrada e Saída 220V, Preto - JBR-NG1500220",1449.99,1569.99,1449.99,1569.99,2026-10-28,2026-11-26
@@ -318617,7 +318617,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46493045981,46967,Kabum BR,"Mouse Gamer Sem Fio Havit Houyi-M4 Pro, Bluetooth e 2.4GHz, Sensor PAW3311, 22000 DPI, Branco",79.99,99.99,79.99,99.99,2026-10-29,2026-11-21
 46493045982,46967,Kabum BR,"Mouse Gamer Sem Fio Havit Houyi-M4 Pro X, Sensor PAW3311, 22000 DPI, Com Dock de Carregamento, Branco",99.99,149.99,99.99,149.99,2026-10-29,2026-11-11
 46493045983,46967,Kabum BR,"Microfone Gamer de Mesa Havit GK67, Podcast, Condensador, Cardioide, RGB, Conexão USB, Preto - GK67",279.99,119.99,119.99,279.99,2026-10-29,2026-12-05
-46493045984,46967,Kabum BR,"Microfone Gamer de Mesa Havit GK66, Podcast, Condensador, Cardioide, RGB, Conexão USB, Preto - GK66",119.99,159.99,119.99,259.99,2026-10-29,2026-11-25
+46493045984,46967,Kabum BR,"Microfone Gamer de Mesa Havit GK66, Podcast, Condensador, Cardioide, RGB, Conexão USB, Preto - GK66",259.99,119.99,119.99,259.99,2026-10-29,2026-12-06
 46493045985,46967,Kabum BR,"Microfone Gamer de Mesa Havit GK66, Podcast, Condensador, Cardioide, RGB, Conexão USB, Branco - GK66",119.99,259.99,119.99,259.99,2026-10-29,2026-11-12
 46493045986,46967,Kabum BR,"Suporte Articulado para Microfone Havit LS006, Braço de Mesa, Rotação 360, Preto - LS006",44.99,44.9,39.99,99.99,2026-10-29,2026-11-29
 46493045987,46967,Kabum BR,"Caixa de Som Gamer Havit SK218 para PC, RGB, USB e P2, 6W RMS, Branco e Preto - SK218",199.9,249.9,199.9,299.99,2026-10-29,2026-11-12
@@ -319866,7 +319866,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46532397602,58627,C&A BR,calça de alfaiataria masculina slim texturizada com cós elástico cinza,259.99,259.99,259.99,259.99,2026-11-01,2026-11-01
 46532397603,58627,C&A BR,calça de alfaiataria masculina slim texturizada com cós elástico cinza,259.99,259.99,259.99,259.99,2026-11-01,2026-11-01
 46534120508,46967,Kabum BR,"Ventoinha Corsair iCUE LINK QX140, 140mm, RGB, Preto - CO-9051003-WW",133.99,199.99,133.99,199.99,2026-11-01,2026-11-24
-46534120511,46967,Kabum BR,"Kit com 3 Ventoinhas Corsair iCUE LINK RX120, 120mm, Preto - CO-9051010-WW",299.99,269.99,269.99,415.99,2026-11-01,2026-11-19
+46534120511,46967,Kabum BR,"Kit com 3 Ventoinhas Corsair iCUE LINK RX120, 120mm, Preto - CO-9051010-WW",415.99,299.99,269.99,415.99,2026-11-01,2026-12-06
 46534120514,46967,Kabum BR,"Ventoinha Corsair RS120 ARGB, 120mm, PWM, Preto - CO-9050180-WW",63.99,79.99,59.99,79.99,2026-11-01,2026-11-28
 46534120515,46967,Kabum BR,"Ventoinha Corsair LX RGB Series, iCUE LINK LX120, 120mm, Preto - CO-9051025-WW",138.99,139.99,138.99,169.9,2026-11-01,2026-11-27
 46534120516,46967,Kabum BR,"Water Cooler Corsair iCUE LINK TITAN 360 RX LCD AIO, 360mm, AMD e Intel, Branco - CW-9061026-WW",1219.99,1199.99,1199.99,1369.99,2026-11-01,2026-11-19
@@ -326114,7 +326114,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46588232221,46967,Kabum BR,"Headset Gamer Havit H2002D, Drivers 53mm, P3, XBOX ONE e PS4, Branco e Vermelho - HV-H2002WR",169.99,299.99,169.99,299.99,2026-11-05,2026-11-06
 46588232241,46967,Kabum BR,"Multifuncional Laser Monocromática Canon LBP6030, Wi-Fi, 110V - 8468B040AA",1699.99,1099.99,1099.99,1699.99,2026-11-05,2026-11-24
 46588232330,46967,Kabum BR,"Microfone Condensador Elgato Wave:3 MK.2, USB-C, Cardioide, DSP Integrado, Clipguard 2.0, Preto - 10MAO9901",1029.99,1099.99,1029.99,1099.99,2026-11-05,2026-11-12
-46588232331,46967,Kabum BR,"Microfone Gamer Condensador Corsair VOXARA, RGB, USB-C, Cardioide, Preto - CA-9011406-WW",1049.99,1059.99,1049.99,1289.99,2026-11-05,2026-11-17
+46588232331,46967,Kabum BR,"Microfone Gamer Condensador Corsair VOXARA, RGB, USB-C, Cardioide, Preto - CA-9011406-WW",2999.99,1049.99,1049.99,2999.99,2026-11-05,2026-12-06
 46588232332,46967,Kabum BR,"Placa de Vídeo Gigabyte GeForce RTX 5060 Ti Eagle Max OC, 8GB, GDDR7, 128-Bits, Triple Fan - GV-N506TEAGLEMAX OC-8GD",3999.99,3899.99,3399.99,3999.99,2026-11-05,2026-11-20
 46590421322,58627,C&A BR,conjunto infantil estampa aviãozinhos off white,149.99,149.99,149.99,149.99,2026-11-05,2026-11-05
 46590421323,58627,C&A BR,conjunto infantil estampa aviãozinhos off white,149.99,149.99,149.99,149.99,2026-11-05,2026-11-05
@@ -327986,7 +327986,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46647609450,46967,Kabum BR,"Gabinete Gamer Montech King 95 Pro, Mid-Tower, Vidro Duplo Temperado, Com 6X Fans, Preto - KING95PBK",1099.99,999.99,899.99,1099.99,2026-11-07,2026-12-04
 46647609451,46967,Kabum BR,"Gabinete Gamer Montech X5, Mid-Tower, Vidro Temperado, Com 4X Fans, Preto - X5BK",399.99,349.99,349.99,399.99,2026-11-07,2026-12-03
 46647609487,46967,Kabum BR,"Gabinete Gamer Montech SKY TWO GX, Mid Tower, Lateral em Vidro Temperado, 3x FANs ARGB, Preto - SKYTWOGXB",599.99,649.99,599.99,649.99,2026-11-07,2026-11-25
-46647609488,46967,Kabum BR,"Projetor Portátil Epson Lifestudio Pop Plus EF-62B, Full HD, Preto Metálico - V11HB73121",4694.76,4559.57,4498.28,7099.99,2026-11-07,2026-12-02
+46647609488,46967,Kabum BR,"Projetor Portátil Epson Lifestudio Pop Plus EF-62B, Full HD, Preto Metálico - V11HB73121",7099.99,4694.76,4498.28,7099.99,2026-11-07,2026-12-06
 46648753152,58627,C&A BR,jardineira infantil de sarja bege,139.99,139.99,139.99,139.99,2026-11-07,2026-11-07
 46648753153,58627,C&A BR,jardineira infantil de sarja bege,139.99,139.99,139.99,139.99,2026-11-07,2026-11-07
 46648753154,58627,C&A BR,jardineira infantil de sarja bege,139.99,139.99,139.99,139.99,2026-11-07,2026-11-07
@@ -328926,7 +328926,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46670695047,46967,Kabum BR,"Ventoinha Riddle, 120mm, LED - LF-COOLER-R-RIDDLE",32.99,39.99,32.99,39.99,2026-11-09,2026-11-10
 46670695048,46967,Kabum BR,"Ventoinha Liketec Riddle, 120mm, ARGB, Reverse, PWM, Preto - LF-COOLER-R2-RIDDLE",32.99,39.99,32.99,39.99,2026-11-09,2026-11-10
 46670695049,46967,Kabum BR,"Kit Ventoinha Enigma Dark, ARGB, PWM, Regular - LF-COOLER-R-ENIGMAD",49.99,49.99,49.99,49.99,2026-11-09,2026-11-09
-46670695050,46967,Kabum BR,"Ventoinha Liketec Enigma, 120MM, LED, Preto - LF-UNARGB-ENIGM",32.99,39.99,32.99,39.99,2026-11-09,2026-11-10
+46670695050,46967,Kabum BR,"Ventoinha Liketec Enigma, 120MM, LED, Preto - LF-UNARGB-ENIGM",39.99,32.99,32.99,39.99,2026-11-09,2026-12-06
 46670695051,46967,Kabum BR,"Ventoinha Liketec Enigma, 120mm, ARGB, PWM - ENIGMA",32.99,39.99,32.99,39.99,2026-11-09,2026-12-03
 46671438203,91942,C&A BR,pijama de algodão infantil simba manga curta bege,55.99,55.99,55.99,55.99,2026-11-09,2026-11-09
 46671438204,91942,C&A BR,pijama de algodão infantil simba manga curta bege,55.99,55.99,55.99,55.99,2026-11-09,2026-11-09
@@ -329218,7 +329218,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46674386117,46967,Kabum BR,"Placa-Mãe Gigabyte H610M H V3, Intel LGA 1700, M-ATX, DDR4, M.2, Preto - H610M H V3",529.99,580.0,529.99,580.0,2026-11-10,2026-12-04
 46674386118,46967,Kabum BR,"Roteador Wireless TP-Link Mercusys MR60X, Gigabit-Ethernet, AX 1500, Quad Band, 4 Antenas - MR60X(BR)",189.9,239.99,189.9,239.99,2026-11-10,2026-11-11
 46674386386,46967,Kabum BR,"Placa-Mãe Gigabyte X870 AORUS ELITE WIFI7 ICE, AMD AM5, ATX, DDR5, LED RGB, Bluetooth, Wi-Fi 7, Branco - X870 A ELITE WF7 ICE",3944.99,2199.99,2199.99,3944.99,2026-11-10,2026-12-03
-46674386387,46967,Kabum BR,"Placa Mãe Gigabyte B550M Aorus Elite AX, Wi-Fi, Bluetooth, AM4, Micro ATX, DDR4 - 9MB55MAEX-00-10",979.99,1068.99,799.99,1068.99,2026-11-10,2026-11-29
+46674386387,46967,Kabum BR,"Placa Mãe Gigabyte B550M Aorus Elite AX, Wi-Fi, Bluetooth, AM4, Micro ATX, DDR4 - 9MB55MAEX-00-10",1068.99,979.99,799.99,1068.99,2026-11-10,2026-12-06
 46674386388,46967,Kabum BR,"Placa de Vídeo Gigabyte RTX 3050 Windforce OC NVIDIA GeForce, 6GB, GDDR6, DLSS, Ray Tracing - GV-N3050WF2OCV2-6GD",1925.08,1619.99,1619.99,1925.08,2026-11-10,2026-12-05
 46674386389,46967,Kabum BR,"Placa de Vídeo Inno3D RTX 5080 X3 OC NVIDIA GeForce, 16GB, GDDR7, G-Sync, Ray Tracing, DLSS 4, HDR - N50803-16D7X-17603930",15999.99,12999.99,11663.4,15999.99,2026-11-10,2026-11-26
 46674386390,46967,Kabum BR,"Placa de Vídeo Inno3D RTX 5070 Twin X2 OC NVIDIA GeForce, 12GB, GDDR7, 2542MHz, Blackwell, Ray Tracing, DLSS 4 - N50702-12D7X-195064N",6999.99,6299.99,6059.99,6999.99,2026-11-10,2026-11-26
@@ -337451,7 +337451,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46794621787,58627,C&A BR,vestido curto feminino em laise de algodão com alças finas vermelho,199.99,199.99,199.99,199.99,2026-11-15,2026-11-15
 46795291129,46967,Kabum BR,"Headset Gamer Redragon Diomedes, Som Surround 7.1, Drivers 53mm, Preto - H388",179.99,264.99,179.99,264.99,2026-11-15,2026-11-17
 46795291130,46967,Kabum BR,"Caixa Acústica LG Xboom RNC5, Bluetooth, LED, Entrada de Microfone e Guitarra, USB, Preto - RNC5",1249.9,1699.99,1249.9,1699.99,2026-11-15,2026-11-16
-46795291131,46967,Kabum BR,"Caixa Acústica LG Xboom RNC9, Bluetooth, LED, Entrada de Microfone e Guitarra, USB, Preto - RNC9",1598.0,1607.33,1518.05,2499.99,2026-11-15,2026-12-04
+46795291131,46967,Kabum BR,"Caixa Acústica LG Xboom RNC9, Bluetooth, LED, Entrada de Microfone e Guitarra, USB, Preto - RNC9",2499.99,1598.0,1518.05,2499.99,2026-11-15,2026-12-06
 46795291132,46967,Kabum BR,"Headset Gamer Redragon Nireus, RGB, Som Surround 7.1, Drivers 50mm, USB, Preto - H399-RGB",158.99,299.99,158.99,299.99,2026-11-15,2026-11-17
 46795291133,46967,Kabum BR,"Memória RAM para Notebook Husky, 16GB, 3200MHz, DDR4, CL22 - HRMN001163222PT",949.99,949.99,949.99,949.99,2026-11-15,2026-11-15
 46795291140,46967,Kabum BR,"Hub USB-C HP Universal Multiport, 7 em 1, HDMI, DisplayPort, Ethernet, Suporte 2x 4K, Cinza Espacial - 50H98AA#ABL",629.99,629.99,629.99,629.99,2026-11-15,2026-11-15
@@ -345215,6 +345215,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46919525785,91942,C&A BR,base líquida 2 in 1 bruna tavares air skin m50,152.9,155.99,152.9,155.99,2026-11-24,2026-11-25
 46919525786,91942,C&A BR,base líquida 2 in 1 bruna tavares air skin m20,152.9,152.9,152.9,152.9,2026-12-02,2026-12-02
 46919525787,91942,C&A BR,base líquida 2 in 1 bruna tavares air skin d30,152.9,155.99,152.9,155.99,2026-11-24,2026-11-25
+46919525788,91942,C&A BR,base líquida 2 in 1 bruna tavares air skin l30,152.9,152.9,152.9,152.9,2026-12-06,2026-12-06
 46919525789,91942,C&A BR,base líquida 2 in 1 bruna tavares air skin f10,152.9,155.99,152.9,155.99,2026-11-24,2026-11-25
 46919525791,91942,C&A BR,base líquida 2 in 1 bruna tavares air skin m10,152.9,152.9,152.9,152.9,2026-12-04,2026-12-04
 46919525792,91942,C&A BR,base líquida 2 in 1 bruna tavares air skin t40,152.9,155.99,152.9,155.99,2026-11-24,2026-11-25
@@ -346198,7 +346199,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46923225200,46967,Kabum BR,"Placa-Mãe ASUS Prime Z890-P WIFI, Intel, ATX, DDR5, Wi-Fi, Preto - 90MB1I70-M0EAY0",2199.99,2359.9,2199.99,2359.9,2026-11-24,2026-11-27
 46923225201,46967,Kabum BR,"Placa Mãe ASUS ROG STRIX B860-I GAMING WIFI, Intel LGA 1851, mini-ITX - ROG STRIX B860-I GAMING WIFI",1899.99,2299.9,1899.99,2299.9,2026-11-24,2026-11-27
 46923225237,46967,Kabum BR,"Cadeira Gamer Husky Saucer, Até 150Kg, Braço 4D, Almofadas de Apoio, Massageador de Lombar, Reclinável 135º, Tecido, Cinza - HCG800CZT",1299.99,1199.99,1199.99,1299.99,2026-11-24,2026-12-02
-46923225238,46967,Kabum BR,"Placa-Mãe ASUS TUF GAMING B850-BTF WIFI W, AMD AM5, ATX, DDR5, Wi-fi 7, Branco - 90MB1KW0-M0EAY0",1999.99,2409.9,1999.99,2409.9,2026-11-24,2026-11-27
+46923225238,46967,Kabum BR,"Placa-Mãe ASUS TUF GAMING B850-BTF WIFI W, AMD AM5, ATX, DDR5, Wi-fi 7, Branco - 90MB1KW0-M0EAY0",2409.9,1999.99,1999.99,2409.9,2026-11-24,2026-12-06
 46923225245,46967,Kabum BR,"Cadeira Gamer Husky Storm 100, Até 120kg, Almofadas, Reclinável 135º, Tecido, Cinza - HCG100CZT",499.99,499.99,499.99,499.99,2026-11-24,2026-11-24
 46923225246,46967,Kabum BR,"Teclado Mecânico Gamer Attack Shark X66, 65% Compacto, RGB, Cheese White, Branco - AS-X66-CH-WT",159.99,279.99,159.99,279.99,2026-11-24,2026-11-25
 46923225247,46967,Kabum BR,"Teclado Magnético Gamer Attack Shark X65 HE, Rapid Trigger, 8000Hz, 0.01mm, Star Black, Preto - AS-X65HE-SB",239.99,289.99,239.99,289.99,2026-11-24,2026-11-27
@@ -347572,14 +347573,14 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 46938301584,46967,Kabum BR,"Gabinete Gamer SQUAD QG500, Mid Tower, M-ATX, Lateral em Vidro, 2 FANs Rainbow, Preto - SGN500",159.99,179.99,159.99,179.99,2026-11-25,2026-12-04
 46938301585,46967,Kabum BR,"Placa de Vídeo Palit RTX 5080 Infinity 3 NVIDIA GeForce, 16GB, GDDR7, 256-bits, Triple Fan, DLSS 4, Preto - NE75080U19T2-GB2035S",14799.99,15943.14,14799.99,15943.14,2026-11-25,2026-12-02
 46938301586,46967,Kabum BR,"Placa de Vídeo Palit Infinity 2 OC NVIDIA GeForce RTX 5060, 8GB, GDDR7 - NE75060V19P1-GB2051L",3699.99,3799.99,3599.99,3799.99,2026-11-25,2026-12-03
-46938301587,46967,Kabum BR,"Kindle Amazon Paperwhite, 16GB, Tela 7"", Wi-Fi, À Prova D'Água, Preto - B0GV5VHTL6",1149.9,2099.99,1149.9,2099.99,2026-11-25,2026-12-05
+46938301587,46967,Kabum BR,"Kindle Amazon Paperwhite, 16GB, Tela 7"", Wi-Fi, À Prova D'Água, Preto - B0GV5VHTL6",2099.99,1149.9,1149.9,2099.99,2026-11-25,2026-12-06
 46938301588,46967,Kabum BR,"Kindle Amazon Paperwhite Signature Edition, 32GB, Tela 7"", Carregamento Sem Fio, Grafite - B0GV61RZK8",1599.9,1349.9,1349.9,2399.99,2026-11-25,2026-12-05
-46938301589,46967,Kabum BR,"Kindle Amazon Paperwhite Signature Edition, 32GB, Tela 7"", Carregamento Sem Fio, Verde Água - B0GV62TPDH",1349.9,2399.99,1349.9,2399.99,2026-11-25,2026-11-26
+46938301589,46967,Kabum BR,"Kindle Amazon Paperwhite Signature Edition, 32GB, Tela 7"", Carregamento Sem Fio, Verde Água - B0GV62TPDH",2399.99,1349.9,1349.9,2399.99,2026-11-25,2026-12-06
 46938301590,46967,Kabum BR,"Placa de Vídeo Gigabyte RTX 5060 Ti WINDFORCE MAX OC NVIDIA GeForce , 16GB, GDDR7 - GV-N506TWF2MAX OC-16GD",5499.99,5299.99,5299.99,5499.99,2026-11-25,2026-11-28
 46938301591,46967,Kabum BR,"Placa de Vídeo Gigabyte GeForce RTX 5060 GAMING OC V2, 8GB, GDDR7 - GV-N5060GAMING OCV2-8GD",3999.99,4299.99,3239.99,5068.07,2026-11-25,2026-12-03
 46938301592,46967,Kabum BR,"Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5060 ARI, 8GB, GDDR7 - GV-N5060AORUS ARI-8GD",4099.99,4399.99,3999.99,4399.99,2026-11-25,2026-12-03
 46938301593,46967,Kabum BR,"Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5070 INFINITY, 12GB, GDDR7 - GV-N5070AORUS IF-12GD",7899.99,9222.6,7899.99,9222.6,2026-11-25,2026-12-02
-46938301594,46967,Kabum BR,"Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5070 Ti INFINITY, 16GB, GDDR7 - GV-N507TAORUS IF-16GD",10999.99,12999.99,10999.99,12999.99,2026-11-25,2026-11-26
+46938301594,46967,Kabum BR,"Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5070 Ti INFINITY, 16GB, GDDR7 - GV-N507TAORUS IF-16GD",19999.99,10999.99,10999.99,19999.99,2026-11-25,2026-12-06
 46938301595,46967,Kabum BR,"Placa de Vídeo ASUS Prime RX 9070 EVO OC Edition AMD Radeon, 16GB, GDDR6 - 90YV0MQ0-M0AA00",6999.99,5549.99,5549.99,6999.99,2026-11-25,2026-11-28
 46938301596,46967,Kabum BR,"Placa de Vídeo ASUS Prime RX 9060 XT OC Edition AMD Radeon, 16GB, GDDR6 - 90YV0LF1-M0AA00",4999.99,4999.99,4999.99,4999.99,2026-11-25,2026-11-25
 46938301597,46967,Kabum BR,"Cadeira Gamer ThunderX3 Solo 360 Loft, Até 120Kg, Reclinável, Cilindro de Gás Classe 4, Tecido, Cinza - 88002",1599.99,1599.99,1599.99,1599.99,2026-11-25,2026-11-25
@@ -356577,6 +356578,7 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 47021540948,58627,C&A BR,camiseta infantil de algodão manha curta hot wheels com brinde preta,89.99,89.99,89.99,89.99,2026-12-03,2026-12-03
 47021540949,58627,C&A BR,camiseta infantil de algodão manha curta hot wheels com brinde preta,89.99,89.99,89.99,89.99,2026-12-03,2026-12-03
 47021540950,58627,C&A BR,camiseta infantil de algodão manha curta hot wheels com brinde preta,89.99,89.99,89.99,89.99,2026-12-03,2026-12-03
+47021540960,58627,C&A BR,relógio unissex casio analógico digital aq 230ga 9bmq dourado,419.99,419.99,419.99,419.99,2026-12-06,2026-12-06
 47021540992,58627,C&A BR,kit de 3 calcinhas fio dental femininas animal print colorido,59.99,59.99,59.99,59.99,2026-12-03,2026-12-03
 47021540993,58627,C&A BR,kit de 3 calcinhas fio dental femininas animal print colorido,59.99,59.99,59.99,59.99,2026-12-03,2026-12-03
 47021540994,58627,C&A BR,kit de 3 calcinhas fio dental femininas animal print colorido,59.99,59.99,59.99,59.99,2026-12-03,2026-12-03
@@ -358244,3 +358246,252 @@ produto_id,feed_id,loja,nome,preco_atual,preco_anterior,preco_min,preco_max,prim
 47056042163,58627,C&A BR,regata feminina de algodão básica vermelha,59.99,59.99,59.99,59.99,2026-12-05,2026-12-05
 47056042164,58627,C&A BR,regata feminina de algodão básica vermelha,59.99,59.99,59.99,59.99,2026-12-05,2026-12-05
 47056042165,58627,C&A BR,regata feminina de algodão básica vermelha,59.99,59.99,59.99,59.99,2026-12-05,2026-12-05
+47056486502,46967,Kabum BR,"Placa de Vídeo GeForce RTX 5060 Ti Infinity 3 O, 16GB GDDR7, 128bit, FP4 e DLSS 4, Ray Tracing - NE7506TS19T1-GB2061S",6399.99,6399.99,6399.99,6399.99,2026-12-06,2026-12-06
+47056550326,58627,C&A BR,blusa básica feminina baby look marrom,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47056550327,58627,C&A BR,blusa básica feminina baby look marrom,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47056550328,58627,C&A BR,blusa básica feminina baby look marrom,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47056550329,58627,C&A BR,blusa básica feminina baby look marrom,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47056550330,58627,C&A BR,blusa básica feminina baby look marrom,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47056550331,58627,C&A BR,camiseta de algodão leoa tatto manga curta decote redondo verde claro,19.99,19.99,19.99,19.99,2026-12-06,2026-12-06
+47056550332,58627,C&A BR,camiseta de algodão leoa tatto manga curta decote redondo verde claro,19.99,19.99,19.99,19.99,2026-12-06,2026-12-06
+47056550333,58627,C&A BR,camiseta de algodão leoa tatto manga curta decote redondo verde claro,19.99,19.99,19.99,19.99,2026-12-06,2026-12-06
+47056550334,58627,C&A BR,camiseta de algodão leoa tatto manga curta decote redondo verde claro,19.99,19.99,19.99,19.99,2026-12-06,2026-12-06
+47056550335,58627,C&A BR,camiseta de algodão leoa tatto manga curta decote redondo verde claro,19.99,19.99,19.99,19.99,2026-12-06,2026-12-06
+47056550340,58627,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056550341,58627,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056550342,58627,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056550343,58627,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056550344,58627,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056550346,58627,C&A BR,blusa gola alta manga longa botões - vermelho,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47056550347,58627,C&A BR,blusa gola alta manga longa botões - vermelho,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47056550348,58627,C&A BR,blusa gola alta manga longa botões - vermelho,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47056550349,58627,C&A BR,blusa gola alta manga longa botões - vermelho,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47056550350,58627,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056550351,58627,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056550352,58627,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056550353,58627,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056550354,58627,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056550356,58627,C&A BR,relógio casio feminino vintage digital lw-203-4av cinza,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056550357,58627,C&A BR,pijama curto regata preto,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056550358,58627,C&A BR,pijama curto regata preto,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056550359,58627,C&A BR,pijama curto regata preto,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056550360,58627,C&A BR,pijama curto regata preto,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056550361,58627,C&A BR,pijama curto regata preto,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056550368,58627,C&A BR,camiseta esportiva masculina manga curta laranja,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056550369,58627,C&A BR,camiseta esportiva masculina manga curta laranja,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056550370,58627,C&A BR,camiseta esportiva masculina manga curta laranja,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056550371,58627,C&A BR,camiseta esportiva masculina manga curta laranja,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056619468,58627,C&A BR,calça jeans slim juvenil azul claro,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056619469,58627,C&A BR,calça jeans slim juvenil azul claro,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056619470,58627,C&A BR,calça jeans slim juvenil azul claro,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056619471,58627,C&A BR,calça jeans slim juvenil azul claro,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47056619474,58627,C&A BR,relógio mondaine analógico 99746g0mvne1k prateado,279.99,279.99,279.99,279.99,2026-12-06,2026-12-06
+47056619487,58627,C&A BR,kit relógio feminino mondaine analógico 99614lpmvdm1ka dourado,299.99,299.99,299.99,299.99,2026-12-06,2026-12-06
+47056750403,91942,C&A BR,kit relógio feminino lince lqg4767l34ka9ic2kx analógico dourado,259.99,259.99,259.99,259.99,2026-12-06,2026-12-06
+47056750407,91942,C&A BR,Base Matte Fran By Franciny Ehlke M-01 Único,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056750408,91942,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056750409,91942,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056750410,91942,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056750411,91942,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056750412,91942,C&A BR,bermuda infantil de sarja com cinto azul,89.99,89.99,89.99,89.99,2026-12-06,2026-12-06
+47056750413,91942,C&A BR,relogio unissex digital casio la670wga-1df dourado,399.99,399.99,399.99,399.99,2026-12-06,2026-12-06
+47056750414,91942,C&A BR,calça de sarja infantil com cinto azul,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47056750415,91942,C&A BR,calça de sarja infantil com cinto azul,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47056750416,91942,C&A BR,calça de sarja infantil com cinto azul,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47056750417,91942,C&A BR,calça de sarja infantil com cinto azul,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47056750418,91942,C&A BR,calça de sarja infantil com cinto azul,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47056750420,91942,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750421,91942,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750422,91942,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750423,91942,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750424,91942,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750426,91942,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056750427,91942,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056750428,91942,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056750429,91942,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056750430,91942,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47056750431,91942,C&A BR,blusa gola alta manga longa botões - vermelho,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47056750432,91942,C&A BR,blusa gola alta manga longa botões - vermelho,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47056750433,91942,C&A BR,blusa gola alta manga longa botões - vermelho,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47056750434,91942,C&A BR,blusa gola alta manga longa botões - vermelho,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47056750440,91942,C&A BR,calça de sarja infantil jogger cargo verde,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750441,91942,C&A BR,calça de sarja infantil jogger cargo verde,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750442,91942,C&A BR,calça de sarja infantil jogger cargo verde,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750443,91942,C&A BR,calça de sarja infantil jogger cargo verde,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750444,91942,C&A BR,calça de sarja infantil jogger cargo verde,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750445,91942,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056750446,91942,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056750447,91942,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056750448,91942,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056750449,91942,C&A BR,blusa de tule gola alta manga longa marrom,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47056750455,91942,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47056750456,91942,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47056750457,91942,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47056750458,91942,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47056750459,91942,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47056750460,91942,C&A BR,relógio mondaine analógico 99746g0mvne1k prateado,279.99,279.99,279.99,279.99,2026-12-06,2026-12-06
+47056750461,91942,C&A BR,relógio mondaine analógico 32605gpmvde1kb dourado,299.99,299.99,299.99,299.99,2026-12-06,2026-12-06
+47056750462,91942,C&A BR,relógio mondaine analógico 32418l0mvne2kb prateado,259.99,259.99,259.99,259.99,2026-12-06,2026-12-06
+47056750463,91942,C&A BR,relógio casio feminino vintage digital lw-203-4av cinza,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750465,91942,C&A BR,relógio masculino orient solartech analógico calendário mbss1490 s2sx prateado,599.99,599.99,599.99,599.99,2026-12-06,2026-12-06
+47056750493,91942,C&A BR,kit relógio feminino mondaine analógico 99730l0mvne4ka prateado,259.99,259.99,259.99,259.99,2026-12-06,2026-12-06
+47056750558,91942,C&A BR,kit relógio masculino mondaine analógico 99807gpmvde4kc dourado,299.99,299.99,299.99,299.99,2026-12-06,2026-12-06
+47056750559,91942,C&A BR,calça infantil jeans moletom azul,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750560,91942,C&A BR,calça infantil jeans moletom azul,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750561,91942,C&A BR,calça infantil jeans moletom azul,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750562,91942,C&A BR,calça infantil jeans moletom azul,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750563,91942,C&A BR,calça infantil jeans moletom azul,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47056750577,91942,C&A BR,kit relógio feminino mondaine analógico 99614lpmvdm1ka dourado,299.99,299.99,299.99,299.99,2026-12-06,2026-12-06
+47056750580,91942,C&A BR,paleta de sombras mari maria matte nude,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47056750586,91942,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750587,91942,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750588,91942,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750589,91942,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750590,91942,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47056750593,91942,C&A BR,kit relógio feminino lince analógico lrgh009l30 kafuc2kx dourado,199.99,199.99,199.99,199.99,2026-12-06,2026-12-06
+47056750597,91942,C&A BR,regata feminina de algodão decote v off white,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750598,91942,C&A BR,regata feminina de algodão decote v off white,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750599,91942,C&A BR,regata feminina de algodão decote v off white,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750600,91942,C&A BR,regata feminina de algodão decote v off white,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750601,91942,C&A BR,regata feminina de algodão decote v off white,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750620,91942,C&A BR,relógio masculino casio digital ws 1700h 1avdf preto,329.99,329.99,329.99,329.99,2026-12-06,2026-12-06
+47056750625,91942,C&A BR,kit relógio feminino lince analógico lqc4887l22 kaicw3wx prateado,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750631,91942,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750632,91942,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750633,91942,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750634,91942,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750635,91942,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750636,91942,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750637,91942,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47056750653,91942,C&A BR,regata feminina de algodão básica vermelha,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750654,91942,C&A BR,regata feminina de algodão básica vermelha,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750655,91942,C&A BR,regata feminina de algodão básica vermelha,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750656,91942,C&A BR,regata feminina de algodão básica vermelha,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47056750657,91942,C&A BR,regata feminina de algodão básica vermelha,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47057213028,58627,C&A BR,relógio mondaine analógico 32690lpmvde1kb dourado,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47057213166,58627,C&A BR,camiseta de algodão peruano bold manga curta bege,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47057213167,58627,C&A BR,camiseta de algodão peruano bold manga curta bege,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47057213168,58627,C&A BR,camiseta de algodão peruano bold manga curta bege,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47057213169,58627,C&A BR,camiseta de algodão peruano bold manga curta bege,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47057213170,58627,C&A BR,camiseta de algodão peruano bold manga curta bege,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47057213287,58627,C&A BR,relógio masculino mondaine analógico 32548gpmvde2kt dourado,299.99,299.99,299.99,299.99,2026-12-06,2026-12-06
+47057213340,58627,C&A BR,camiseta comfort de algodão ocean passion verde,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47057213341,58627,C&A BR,camiseta comfort de algodão ocean passion verde,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47057213342,58627,C&A BR,camiseta comfort de algodão ocean passion verde,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47057213343,58627,C&A BR,camiseta comfort de algodão ocean passion verde,49.99,49.99,49.99,49.99,2026-12-06,2026-12-06
+47057213344,58627,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47057213345,58627,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47057213346,58627,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47057213347,58627,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47057213348,58627,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47057213349,58627,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47057213533,58627,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057213534,58627,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057213535,58627,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057213536,58627,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057213537,58627,C&A BR,camiseta de algodão copacabana manga curta off white,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057214026,58627,C&A BR,regata básica de algodão branca,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47057214027,58627,C&A BR,regata básica de algodão branca,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47057214028,58627,C&A BR,regata básica de algodão branca,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47057214029,58627,C&A BR,regata básica de algodão branca,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47057214030,58627,C&A BR,regata básica de algodão branca,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47057214113,58627,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47057214114,58627,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47057214115,58627,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47057214116,58627,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47057214117,58627,C&A BR,camiseta de algodão astronauta manga curta preta,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47057214173,58627,C&A BR,blusão de moletom tricolor com capuz marrom,159.99,159.99,159.99,159.99,2026-12-06,2026-12-06
+47057214174,58627,C&A BR,blusão de moletom tricolor com capuz marrom,159.99,159.99,159.99,159.99,2026-12-06,2026-12-06
+47057214175,58627,C&A BR,blusão de moletom tricolor com capuz marrom,159.99,159.99,159.99,159.99,2026-12-06,2026-12-06
+47057214176,58627,C&A BR,blusão de moletom tricolor com capuz marrom,159.99,159.99,159.99,159.99,2026-12-06,2026-12-06
+47057214800,58627,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47057214801,58627,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47057214802,58627,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47057214803,58627,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47057214804,58627,C&A BR,jaqueta masculina de moletom com capuz bicolor preta,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47057214805,58627,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47057214806,58627,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47057214807,58627,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47057214808,58627,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47057214809,58627,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47057215466,58627,C&A BR,blusão masculino de moletom com capuz estampado verde,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47057215467,58627,C&A BR,blusão masculino de moletom com capuz estampado verde,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47057215468,58627,C&A BR,blusão masculino de moletom com capuz estampado verde,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47057215469,58627,C&A BR,blusão masculino de moletom com capuz estampado verde,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47057216152,58627,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057216153,58627,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057216154,58627,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057216155,58627,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057216156,58627,C&A BR,camiseta feminina de algodão peruano manga curta azul,29.99,29.99,29.99,29.99,2026-12-06,2026-12-06
+47057217292,58627,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47057217293,58627,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47057217294,58627,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47057217295,58627,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47057217296,58627,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47057217297,58627,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47057217298,58627,C&A BR,calça boyfriend lisboa feminina jeans cintura alta mindset azul,229.99,229.99,229.99,229.99,2026-12-06,2026-12-06
+47060938334,91942,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47060938335,91942,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47060938336,91942,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47060938337,91942,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47060938338,91942,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47060938456,91942,C&A BR,kit relógio masculino mondaine analógico 99551g0mvne2kt prateado,279.99,279.99,279.99,279.99,2026-12-06,2026-12-06
+47060938474,91942,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47060938475,91942,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47060938476,91942,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47060938477,91942,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47060938478,91942,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47060938479,91942,C&A BR,short feminino de alfaiataria com pregas plus size marrom,55.99,55.99,55.99,55.99,2026-12-06,2026-12-06
+47060938509,91942,C&A BR,saia midi godê de algodão off white,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47060938510,91942,C&A BR,saia midi godê de algodão off white,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47060938511,91942,C&A BR,saia midi godê de algodão off white,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47060938512,91942,C&A BR,saia midi godê de algodão off white,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47060938513,91942,C&A BR,saia midi godê de algodão off white,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47060938514,91942,C&A BR,saia midi godê de algodão off white,149.99,149.99,149.99,149.99,2026-12-06,2026-12-06
+47060938548,91942,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47060938549,91942,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47060938550,91942,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47060938551,91942,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47060938552,91942,C&A BR,blusão masculino de moletom felpado wellness club preto,129.99,129.99,129.99,129.99,2026-12-06,2026-12-06
+47060938553,91942,C&A BR,camiseta básica feminina de algodão peruano interlock off white,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47060938554,91942,C&A BR,camiseta básica feminina de algodão peruano interlock off white,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47060938555,91942,C&A BR,camiseta básica feminina de algodão peruano interlock off white,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47060938556,91942,C&A BR,camiseta básica feminina de algodão peruano interlock off white,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47060938557,91942,C&A BR,camiseta básica feminina de algodão peruano interlock off white,69.99,69.99,69.99,69.99,2026-12-06,2026-12-06
+47060938934,91942,C&A BR,bermuda infantil de moletom recortes azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47060938935,91942,C&A BR,bermuda infantil de moletom recortes azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47060938936,91942,C&A BR,bermuda infantil de moletom recortes azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47060938937,91942,C&A BR,bermuda infantil de moletom recortes azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47060938938,91942,C&A BR,bermuda infantil de moletom recortes azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47060940354,91942,C&A BR,short esportivo feminino de poliamida com bermuda interna vermelho,119.99,119.99,119.99,119.99,2026-12-06,2026-12-06
+47060940355,91942,C&A BR,short esportivo feminino de poliamida com bermuda interna vermelho,119.99,119.99,119.99,119.99,2026-12-06,2026-12-06
+47060940356,91942,C&A BR,short esportivo feminino de poliamida com bermuda interna vermelho,119.99,119.99,119.99,119.99,2026-12-06,2026-12-06
+47060940357,91942,C&A BR,short esportivo feminino de poliamida com bermuda interna vermelho,119.99,119.99,119.99,119.99,2026-12-06,2026-12-06
+47060941445,91942,C&A BR,relógio unissex casio analógico digital aq 230ga 9bmq dourado,419.99,419.99,419.99,419.99,2026-12-06,2026-12-06
+47060941487,91942,C&A BR,camiseta masculina esportiva com recorte - azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47060941488,91942,C&A BR,camiseta masculina esportiva com recorte - azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47060941489,91942,C&A BR,camiseta masculina esportiva com recorte - azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47060941490,91942,C&A BR,camiseta masculina esportiva com recorte - azul,59.99,59.99,59.99,59.99,2026-12-06,2026-12-06
+47061037529,58627,C&A BR,camiseta manga curta capitão américa cinza mescla escuro,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47061037530,58627,C&A BR,camiseta manga curta capitão américa cinza mescla escuro,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47061037531,58627,C&A BR,camiseta manga curta capitão américa cinza mescla escuro,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47061037532,58627,C&A BR,camiseta manga curta capitão américa cinza mescla escuro,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47061037533,58627,C&A BR,camiseta manga curta capitão américa cinza mescla escuro,35.99,35.99,35.99,35.99,2026-12-06,2026-12-06
+47061037536,58627,C&A BR,blusão de moletom básico com capuz cinza,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47061037537,58627,C&A BR,blusão de moletom básico com capuz cinza,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47061037538,58627,C&A BR,blusão de moletom básico com capuz cinza,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47061037539,58627,C&A BR,blusão de moletom básico com capuz cinza,99.99,99.99,99.99,99.99,2026-12-06,2026-12-06
+47061037642,58627,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47061037643,58627,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47061037644,58627,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47061037645,58627,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47061037646,58627,C&A BR,camiseta coqueiros manga curta gola redonda bege,25.99,25.99,25.99,25.99,2026-12-06,2026-12-06
+47061037742,58627,C&A BR,blusa básica masculina manga longa texturizada marrom,79.99,79.99,79.99,79.99,2026-12-06,2026-12-06
+47061037743,58627,C&A BR,blusa básica masculina manga longa texturizada marrom,79.99,79.99,79.99,79.99,2026-12-06,2026-12-06
+47061037744,58627,C&A BR,blusa básica masculina manga longa texturizada marrom,79.99,79.99,79.99,79.99,2026-12-06,2026-12-06
+47061037745,58627,C&A BR,blusa básica masculina manga longa texturizada marrom,79.99,79.99,79.99,79.99,2026-12-06,2026-12-06
+47061037746,58627,C&A BR,blusa básica masculina manga longa texturizada marrom,79.99,79.99,79.99,79.99,2026-12-06,2026-12-06
+47061037995,58627,C&A BR,camiseta masculina com algodão surf club bege,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47061037996,58627,C&A BR,camiseta masculina com algodão surf club bege,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47061037997,58627,C&A BR,camiseta masculina com algodão surf club bege,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
+47061037998,58627,C&A BR,camiseta masculina com algodão surf club bege,39.99,39.99,39.99,39.99,2026-12-06,2026-12-06
