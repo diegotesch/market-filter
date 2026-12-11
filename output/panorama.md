@@ -1,19 +1,19 @@
 # Panorama do catalogo
 
-- **176,187** produtos coletados
+- **176,374** produtos coletados
 - **10** feed(s)
 
-- **176,187** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **176,374** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 159,916 | 90.8% |
-| Clovis Calçados BR | 8,198 | 4.7% |
-| Kabum BR | 4,359 | 2.5% |
-| Lauri Esporte | 2,193 | 1.2% |
-| Alianças Imperiais BR | 559 | 0.3% |
+| C&A BR | 160,174 | 90.8% |
+| Clovis Calçados BR | 8,198 | 4.6% |
+| Kabum BR | 4,306 | 2.4% |
+| Lauri Esporte | 2,174 | 1.2% |
+| Alianças Imperiais BR | 560 | 0.3% |
 | Legale Lover BR | 471 | 0.3% |
 | Afiliados Galícia Educação | 471 | 0.3% |
 | Shark-Ninja BR | 15 | 0.0% |
@@ -23,56 +23,56 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 69,845 | 39.6% |
-| R$ 100 a 250 | 67,738 | 38.4% |
-| ate R$ 50 | 29,180 | 16.6% |
-| R$ 250 a 500 | 4,964 | 2.8% |
-| R$ 500 a 1.000 | 2,501 | 1.4% |
-| acima de R$ 1.000 | 1,959 | 1.1% |
+| R$ 50 a 100 | 70,060 | 39.7% |
+| R$ 100 a 250 | 67,804 | 38.4% |
+| ate R$ 50 | 29,097 | 16.5% |
+| R$ 250 a 500 | 4,939 | 2.8% |
+| R$ 500 a 1.000 | 2,539 | 1.4% |
+| acima de R$ 1.000 | 1,935 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 84,236 | 47.8% |
+| C&A | 84,640 | 48.0% |
 | Moleca | 551 | 0.3% |
-| ASICS | 525 | 0.3% |
+| ASICS | 523 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
-| ON Running | 493 | 0.3% |
+| ON Running | 484 | 0.3% |
 | Legale Educacional | 471 | 0.3% |
 | Galícia Educação | 471 | 0.3% |
 | Modare | 425 | 0.2% |
 | Melissa | 425 | 0.2% |
-| Columbia | 370 | 0.2% |
-| New Balance | 355 | 0.2% |
+| Columbia | 367 | 0.2% |
+| New Balance | 353 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 35,783 | 20.3% |
-| Moda Masculina > Roupas > Blusas | 15,107 | 8.6% |
-| Moda Feminina > Roupas > Calças | 13,591 | 7.7% |
-| Infantil > Roupas > Blusas | 12,203 | 6.9% |
-| Moda Feminina > Roupas > Shorts | 12,091 | 6.9% |
-| Moda Feminina > Roupas > Vestidos | 7,735 | 4.4% |
-| Moda Masculina > Roupas > Bermudas | 6,452 | 3.7% |
-| Moda Feminina > Roupas > Saias | 4,799 | 2.7% |
-| Infantil > Roupas > Bermudas | 4,601 | 2.6% |
-| Moda Masculina > Roupas > Calças | 4,588 | 2.6% |
-| Infantil > Roupas > Calças | 3,469 | 2.0% |
-| Moda Feminina > Moda Íntima > Sutiãs | 2,723 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 35,853 | 20.3% |
+| Moda Masculina > Roupas > Blusas | 14,937 | 8.5% |
+| Moda Feminina > Roupas > Calças | 13,629 | 7.7% |
+| Infantil > Roupas > Blusas | 12,182 | 6.9% |
+| Moda Feminina > Roupas > Shorts | 12,155 | 6.9% |
+| Moda Feminina > Roupas > Vestidos | 7,795 | 4.4% |
+| Moda Masculina > Roupas > Bermudas | 6,446 | 3.7% |
+| Moda Feminina > Roupas > Saias | 4,797 | 2.7% |
+| Infantil > Roupas > Bermudas | 4,591 | 2.6% |
+| Moda Masculina > Roupas > Calças | 4,584 | 2.6% |
+| Infantil > Roupas > Calças | 3,457 | 2.0% |
+| Moda Feminina > Moda Íntima > Sutiãs | 2,735 | 1.6% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
-- body infantil de algodão floral bege — R$ 39.99
-- camiseta infantil de algodão com recortes patriots nfl off white — R$ 39.99
+- conjunto longo infantil jeans com bordado azul — R$ 139.99
 - kit de 2 blocos de notas you can do this — R$ 25.99
 - body infantil de algodão floral bege — R$ 39.99
-- camiseta infantil de algodão com recortes patriots nfl off white — R$ 39.99
+- body infantil de algodão floral bege — R$ 39.99
+- body infantil de algodão floral bege — R$ 39.99
 
 **Clovis Calçados BR**
 
@@ -100,11 +100,11 @@
 
 **Alianças Imperiais BR**
 
-- (COMBO) Par de alianças 6mm abaulada+ anel mod. Madrid — R$ 427.90
-- (COMBO) Par de alianças 6mm mod. A4 abaulada+ anel Rainha — R$ 427.90
-- (COMBO) Par de alianças 6mm mod. A6 abaulada+ anel Princesa — R$ 427.90
-- (COMBO) Par de alianças 6mm Mod. R5+ Anel Princesa — R$ 427.90
-- (COMBO) Par de alianças 8mm mod R8 + anel Rainha — R$ 457.90
+- (COMBO) Par de alianças 6mm abaulada+ anel mod. Madrid — R$ 457.90
+- (COMBO) Par de alianças 6mm mod. A4 abaulada+ anel Rainha — R$ 457.90
+- (COMBO) Par de alianças 6mm mod. A6 abaulada+ anel Princesa — R$ 457.90
+- (COMBO) Par de alianças 6mm Mod. R5+ Anel Princesa — R$ 457.90
+- (COMBO) Par de alianças 8mm mod R8 + anel Rainha — R$ 475.90
 
 **Legale Lover BR**
 
