@@ -1,18 +1,18 @@
 # Panorama do catalogo
 
-- **175,481** produtos coletados
+- **174,029** produtos coletados
 - **10** feed(s)
 
-- **175,481** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **174,029** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 159,361 | 90.8% |
+| C&A BR | 157,964 | 90.8% |
 | Clovis Calçados BR | 8,198 | 4.7% |
-| Kabum BR | 4,249 | 2.4% |
-| Lauri Esporte | 2,149 | 1.2% |
+| Kabum BR | 4,206 | 2.4% |
+| Lauri Esporte | 2,137 | 1.2% |
 | Alianças Imperiais BR | 560 | 0.3% |
 | Legale Lover BR | 472 | 0.3% |
 | Afiliados Galícia Educação | 471 | 0.3% |
@@ -23,56 +23,56 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 69,846 | 39.8% |
-| R$ 100 a 250 | 67,633 | 38.5% |
-| ate R$ 50 | 28,654 | 16.3% |
-| R$ 250 a 500 | 4,916 | 2.8% |
-| R$ 500 a 1.000 | 2,521 | 1.4% |
-| acima de R$ 1.000 | 1,911 | 1.1% |
+| R$ 50 a 100 | 69,183 | 39.8% |
+| R$ 100 a 250 | 67,206 | 38.6% |
+| ate R$ 50 | 28,350 | 16.3% |
+| R$ 250 a 500 | 4,887 | 2.8% |
+| R$ 500 a 1.000 | 2,507 | 1.4% |
+| acima de R$ 1.000 | 1,896 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 83,959 | 47.8% |
+| C&A | 83,131 | 47.8% |
 | Moleca | 551 | 0.3% |
-| ASICS | 518 | 0.3% |
+| ASICS | 515 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
 | Legale Educacional | 472 | 0.3% |
-| ON Running | 472 | 0.3% |
 | Galícia Educação | 471 | 0.3% |
+| ON Running | 467 | 0.3% |
 | Modare | 425 | 0.2% |
 | Melissa | 425 | 0.2% |
 | Columbia | 367 | 0.2% |
-| New Balance | 348 | 0.2% |
+| New Balance | 346 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 35,929 | 20.5% |
-| Moda Masculina > Roupas > Blusas | 14,675 | 8.4% |
-| Moda Feminina > Roupas > Calças | 13,647 | 7.8% |
-| Infantil > Roupas > Blusas | 12,124 | 6.9% |
-| Moda Feminina > Roupas > Shorts | 11,989 | 6.8% |
-| Moda Feminina > Roupas > Vestidos | 7,751 | 4.4% |
-| Moda Masculina > Roupas > Bermudas | 6,381 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,826 | 2.8% |
-| Moda Masculina > Roupas > Calças | 4,590 | 2.6% |
-| Infantil > Roupas > Bermudas | 4,524 | 2.6% |
-| Infantil > Roupas > Calças | 3,424 | 2.0% |
-| Moda Feminina > Moda Íntima > Sutiãs | 2,717 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 35,669 | 20.5% |
+| Moda Masculina > Roupas > Blusas | 14,494 | 8.3% |
+| Moda Feminina > Roupas > Calças | 13,555 | 7.8% |
+| Infantil > Roupas > Blusas | 12,130 | 7.0% |
+| Moda Feminina > Roupas > Shorts | 11,914 | 6.8% |
+| Moda Feminina > Roupas > Vestidos | 7,656 | 4.4% |
+| Moda Masculina > Roupas > Bermudas | 6,316 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,782 | 2.7% |
+| Moda Masculina > Roupas > Calças | 4,547 | 2.6% |
+| Infantil > Roupas > Bermudas | 4,470 | 2.6% |
+| Infantil > Roupas > Calças | 3,364 | 1.9% |
+| Moda Feminina > Moda Íntima > Sutiãs | 2,700 | 1.6% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
-- casaco infantil de tricot com gola boneca e bordado floral bege — R$ 79.99
-- casaco infantil de tricot com gola boneca e bordado floral bege — R$ 79.99
-- casaco infantil de tricot com gola boneca e bordado floral bege — R$ 79.99
-- casaco infantil de tricot com gola boneca e bordado floral bege — R$ 79.99
-- calça balloon infantil jeans cós elástico azul — R$ 99.99
+- calça reta de algodão infantil off white — R$ 29.99
+- conjunto curto infantil de algodão laranja — R$ 149.99
+- conjunto curto infantil de algodão laranja — R$ 149.99
+- conjunto curto infantil de algodão laranja — R$ 149.99
+- conjunto curto infantil de algodão laranja — R$ 149.99
 
 **Clovis Calçados BR**
 
