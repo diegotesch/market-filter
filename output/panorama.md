@@ -1,78 +1,78 @@
 # Panorama do catalogo
 
-- **174,029** produtos coletados
+- **172,225** produtos coletados
 - **10** feed(s)
 
-- **174,029** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **172,225** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 157,964 | 90.8% |
-| Clovis Calçados BR | 8,198 | 4.7% |
-| Kabum BR | 4,206 | 2.4% |
-| Lauri Esporte | 2,137 | 1.2% |
+| C&A BR | 156,187 | 90.7% |
+| Clovis Calçados BR | 8,198 | 4.8% |
+| Kabum BR | 4,192 | 2.4% |
+| Lauri Esporte | 2,116 | 1.2% |
 | Alianças Imperiais BR | 560 | 0.3% |
 | Legale Lover BR | 472 | 0.3% |
 | Afiliados Galícia Educação | 471 | 0.3% |
-| Shark-Ninja BR | 16 | 0.0% |
+| Shark-Ninja BR | 24 | 0.0% |
 | Exypna | 5 | 0.0% |
 
 ## Faixas de preco
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 69,183 | 39.8% |
-| R$ 100 a 250 | 67,206 | 38.6% |
-| ate R$ 50 | 28,350 | 16.3% |
-| R$ 250 a 500 | 4,887 | 2.8% |
-| R$ 500 a 1.000 | 2,507 | 1.4% |
-| acima de R$ 1.000 | 1,896 | 1.1% |
+| R$ 50 a 100 | 68,173 | 39.6% |
+| R$ 100 a 250 | 66,974 | 38.9% |
+| ate R$ 50 | 27,837 | 16.2% |
+| R$ 250 a 500 | 4,885 | 2.8% |
+| R$ 500 a 1.000 | 2,499 | 1.5% |
+| acima de R$ 1.000 | 1,857 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 83,131 | 47.8% |
+| C&A | 82,374 | 47.8% |
 | Moleca | 551 | 0.3% |
-| ASICS | 515 | 0.3% |
+| ASICS | 512 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
 | Legale Educacional | 472 | 0.3% |
 | Galícia Educação | 471 | 0.3% |
-| ON Running | 467 | 0.3% |
+| ON Running | 463 | 0.3% |
 | Modare | 425 | 0.2% |
 | Melissa | 425 | 0.2% |
-| Columbia | 367 | 0.2% |
-| New Balance | 346 | 0.2% |
+| Columbia | 365 | 0.2% |
+| New Balance | 338 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 35,669 | 20.5% |
-| Moda Masculina > Roupas > Blusas | 14,494 | 8.3% |
-| Moda Feminina > Roupas > Calças | 13,555 | 7.8% |
-| Infantil > Roupas > Blusas | 12,130 | 7.0% |
-| Moda Feminina > Roupas > Shorts | 11,914 | 6.8% |
-| Moda Feminina > Roupas > Vestidos | 7,656 | 4.4% |
-| Moda Masculina > Roupas > Bermudas | 6,316 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,782 | 2.7% |
-| Moda Masculina > Roupas > Calças | 4,547 | 2.6% |
-| Infantil > Roupas > Bermudas | 4,470 | 2.6% |
-| Infantil > Roupas > Calças | 3,364 | 1.9% |
-| Moda Feminina > Moda Íntima > Sutiãs | 2,700 | 1.6% |
+| Moda Feminina > Roupas > Blusas | 35,303 | 20.5% |
+| Moda Masculina > Roupas > Blusas | 14,300 | 8.3% |
+| Moda Feminina > Roupas > Calças | 13,429 | 7.8% |
+| Infantil > Roupas > Blusas | 11,956 | 6.9% |
+| Moda Feminina > Roupas > Shorts | 11,816 | 6.9% |
+| Moda Feminina > Roupas > Vestidos | 7,491 | 4.3% |
+| Moda Masculina > Roupas > Bermudas | 6,260 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,753 | 2.8% |
+| Moda Masculina > Roupas > Calças | 4,480 | 2.6% |
+| Infantil > Roupas > Bermudas | 4,422 | 2.6% |
+| Infantil > Roupas > Calças | 3,315 | 1.9% |
+| Moda Feminina > Moda Íntima > Calcinhas | 2,668 | 1.5% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
-- calça reta de algodão infantil off white — R$ 29.99
-- conjunto curto infantil de algodão laranja — R$ 149.99
-- conjunto curto infantil de algodão laranja — R$ 149.99
-- conjunto curto infantil de algodão laranja — R$ 149.99
-- conjunto curto infantil de algodão laranja — R$ 149.99
+- vestido infantil de algodão manga longa floral azul — R$ 59.99
+- kit de 2 blocos de notas you can do this — R$ 25.99
+- vestido infantil de algodão manga longa floral azul — R$ 59.99
+- Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
+- vestido infantil de algodão manga longa floral azul — R$ 59.99
 
 **Clovis Calçados BR**
 
@@ -87,7 +87,7 @@
 - Switch 16 Portas TP-Link 10/100 Mbps TL-SF1016D — R$ 219.90
 - Cabo Extensor USB 2.0 A Macho x USB 2.0 A Fêmea, PlusCable, 3 metros - — R$ 14.99
 - Cabo USB A para USB B Plus Cable, para Impressora, 1.8 Metros - PC-USB — R$ 10.90
-- Cabo USB A para USB B Plus Cable, para Impressora, 5 Metros - PC-USB50 — R$ 14.90
+- Cabo USB A para USB B Plus Cable, para Impressora, 5 Metros - PC-USB50 — R$ 23.99
 - Adaptador Wireless TP-Link TL-WN821N, USB, 300M — R$ 69.90
 
 **Lauri Esporte**
