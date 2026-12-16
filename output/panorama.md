@@ -1,21 +1,21 @@
 # Panorama do catalogo
 
-- **172,225** produtos coletados
+- **171,517** produtos coletados
 - **10** feed(s)
 
-- **172,225** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **171,517** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 156,187 | 90.7% |
+| C&A BR | 155,434 | 90.6% |
 | Clovis Calçados BR | 8,198 | 4.8% |
-| Kabum BR | 4,192 | 2.4% |
+| Kabum BR | 4,164 | 2.4% |
 | Lauri Esporte | 2,116 | 1.2% |
 | Alianças Imperiais BR | 560 | 0.3% |
-| Legale Lover BR | 472 | 0.3% |
-| Afiliados Galícia Educação | 471 | 0.3% |
+| Afiliados Galícia Educação | 543 | 0.3% |
+| Legale Lover BR | 473 | 0.3% |
 | Shark-Ninja BR | 24 | 0.0% |
 | Exypna | 5 | 0.0% |
 
@@ -23,24 +23,24 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 68,173 | 39.6% |
-| R$ 100 a 250 | 66,974 | 38.9% |
-| ate R$ 50 | 27,837 | 16.2% |
-| R$ 250 a 500 | 4,885 | 2.8% |
-| R$ 500 a 1.000 | 2,499 | 1.5% |
-| acima de R$ 1.000 | 1,857 | 1.1% |
+| R$ 50 a 100 | 67,765 | 39.5% |
+| R$ 100 a 250 | 66,900 | 39.0% |
+| ate R$ 50 | 27,554 | 16.1% |
+| R$ 250 a 500 | 4,957 | 2.9% |
+| R$ 500 a 1.000 | 2,476 | 1.4% |
+| acima de R$ 1.000 | 1,865 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 82,374 | 47.8% |
+| C&A | 81,955 | 47.8% |
 | Moleca | 551 | 0.3% |
+| Galícia Educação | 543 | 0.3% |
 | ASICS | 512 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
-| Legale Educacional | 472 | 0.3% |
-| Galícia Educação | 471 | 0.3% |
+| Legale Educacional | 473 | 0.3% |
 | ON Running | 463 | 0.3% |
 | Modare | 425 | 0.2% |
 | Melissa | 425 | 0.2% |
@@ -51,28 +51,28 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 35,303 | 20.5% |
-| Moda Masculina > Roupas > Blusas | 14,300 | 8.3% |
-| Moda Feminina > Roupas > Calças | 13,429 | 7.8% |
-| Infantil > Roupas > Blusas | 11,956 | 6.9% |
-| Moda Feminina > Roupas > Shorts | 11,816 | 6.9% |
-| Moda Feminina > Roupas > Vestidos | 7,491 | 4.3% |
-| Moda Masculina > Roupas > Bermudas | 6,260 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,753 | 2.8% |
-| Moda Masculina > Roupas > Calças | 4,480 | 2.6% |
-| Infantil > Roupas > Bermudas | 4,422 | 2.6% |
-| Infantil > Roupas > Calças | 3,315 | 1.9% |
-| Moda Feminina > Moda Íntima > Calcinhas | 2,668 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 35,150 | 20.5% |
+| Moda Masculina > Roupas > Blusas | 14,210 | 8.3% |
+| Moda Feminina > Roupas > Calças | 13,471 | 7.9% |
+| Infantil > Roupas > Blusas | 11,958 | 7.0% |
+| Moda Feminina > Roupas > Shorts | 11,776 | 6.9% |
+| Moda Feminina > Roupas > Vestidos | 7,367 | 4.3% |
+| Moda Masculina > Roupas > Bermudas | 6,212 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,719 | 2.8% |
+| Moda Masculina > Roupas > Calças | 4,458 | 2.6% |
+| Infantil > Roupas > Bermudas | 4,408 | 2.6% |
+| Infantil > Roupas > Calças | 3,270 | 1.9% |
+| Moda Feminina > Moda Íntima > Sutiãs | 2,638 | 1.5% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
-- vestido infantil de algodão manga longa floral azul — R$ 59.99
 - kit de 2 blocos de notas you can do this — R$ 25.99
-- vestido infantil de algodão manga longa floral azul — R$ 59.99
 - Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
-- vestido infantil de algodão manga longa floral azul — R$ 59.99
+- calça jeans slim plus size - black jeans — R$ 179.99
+- calça jeans slim plus size - black jeans — R$ 179.99
+- calça jeans slim plus size - black jeans — R$ 179.99
 
 **Clovis Calçados BR**
 
@@ -85,9 +85,9 @@
 **Kabum BR**
 
 - Switch 16 Portas TP-Link 10/100 Mbps TL-SF1016D — R$ 219.90
-- Cabo Extensor USB 2.0 A Macho x USB 2.0 A Fêmea, PlusCable, 3 metros - — R$ 14.99
-- Cabo USB A para USB B Plus Cable, para Impressora, 1.8 Metros - PC-USB — R$ 10.90
-- Cabo USB A para USB B Plus Cable, para Impressora, 5 Metros - PC-USB50 — R$ 23.99
+- Cabo Extensor USB 2.0 A Macho x USB 2.0 A Fêmea, PlusCable, 3 metros - — R$ 9.90
+- Cabo USB A para USB B Plus Cable, para Impressora, 1.8 Metros - PC-USB — R$ 8.90
+- Cabo USB A para USB B Plus Cable, para Impressora, 5 Metros - PC-USB50 — R$ 16.90
 - Adaptador Wireless TP-Link TL-WN821N, USB, 300M — R$ 69.90
 
 **Lauri Esporte**
@@ -106,10 +106,10 @@
 - (COMBO) Par de alianças 6mm Mod. R5+ Anel Princesa — R$ 457.90
 - (COMBO) Par de alianças 8mm mod R8 + anel Rainha — R$ 475.90
 
-**Legale Lover BR**
+**Afiliados Galícia Educação**
 
-- Formação do Advogado Trabalhista — R$ 94.90
-- Redação Jurídica — R$ 94.90
-- Visual Law — R$ 94.90
-- Formação do Advogado Criminalista — R$ 94.90
-- Audiência Trabalhista — R$ 94.90
+- WhatsApp com IA para Vendas — R$ 59.90
+- WhatsApp com IA para Atendimento — R$ 59.90
+- Uso Seguro de IA no Trabalho — R$ 59.90
+- Power BI com Copilot — R$ 59.90
+- NotebookLM no Trabalho — R$ 59.90
