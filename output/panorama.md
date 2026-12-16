@@ -1,18 +1,18 @@
 # Panorama do catalogo
 
-- **171,517** produtos coletados
+- **171,623** produtos coletados
 - **10** feed(s)
 
-- **171,517** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **171,623** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 155,434 | 90.6% |
+| C&A BR | 155,555 | 90.6% |
 | Clovis Calçados BR | 8,198 | 4.8% |
-| Kabum BR | 4,164 | 2.4% |
-| Lauri Esporte | 2,116 | 1.2% |
+| Kabum BR | 4,165 | 2.4% |
+| Lauri Esporte | 2,100 | 1.2% |
 | Alianças Imperiais BR | 560 | 0.3% |
 | Afiliados Galícia Educação | 543 | 0.3% |
 | Legale Lover BR | 473 | 0.3% |
@@ -23,56 +23,56 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 67,765 | 39.5% |
-| R$ 100 a 250 | 66,900 | 39.0% |
-| ate R$ 50 | 27,554 | 16.1% |
-| R$ 250 a 500 | 4,957 | 2.9% |
-| R$ 500 a 1.000 | 2,476 | 1.4% |
-| acima de R$ 1.000 | 1,865 | 1.1% |
+| R$ 50 a 100 | 67,688 | 39.4% |
+| R$ 100 a 250 | 67,124 | 39.1% |
+| ate R$ 50 | 27,465 | 16.0% |
+| R$ 250 a 500 | 5,005 | 2.9% |
+| R$ 500 a 1.000 | 2,483 | 1.4% |
+| acima de R$ 1.000 | 1,858 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 81,955 | 47.8% |
+| C&A | 81,913 | 47.7% |
 | Moleca | 551 | 0.3% |
 | Galícia Educação | 543 | 0.3% |
-| ASICS | 512 | 0.3% |
+| ASICS | 511 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
 | Legale Educacional | 473 | 0.3% |
-| ON Running | 463 | 0.3% |
+| ON Running | 458 | 0.3% |
 | Modare | 425 | 0.2% |
 | Melissa | 425 | 0.2% |
-| Columbia | 365 | 0.2% |
-| New Balance | 338 | 0.2% |
+| Columbia | 360 | 0.2% |
+| New Balance | 335 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 35,150 | 20.5% |
-| Moda Masculina > Roupas > Blusas | 14,210 | 8.3% |
-| Moda Feminina > Roupas > Calças | 13,471 | 7.9% |
-| Infantil > Roupas > Blusas | 11,958 | 7.0% |
-| Moda Feminina > Roupas > Shorts | 11,776 | 6.9% |
-| Moda Feminina > Roupas > Vestidos | 7,367 | 4.3% |
-| Moda Masculina > Roupas > Bermudas | 6,212 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,719 | 2.8% |
-| Moda Masculina > Roupas > Calças | 4,458 | 2.6% |
-| Infantil > Roupas > Bermudas | 4,408 | 2.6% |
-| Infantil > Roupas > Calças | 3,270 | 1.9% |
-| Moda Feminina > Moda Íntima > Sutiãs | 2,638 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 35,181 | 20.5% |
+| Moda Masculina > Roupas > Blusas | 14,193 | 8.3% |
+| Moda Feminina > Roupas > Calças | 13,544 | 7.9% |
+| Infantil > Roupas > Blusas | 11,936 | 7.0% |
+| Moda Feminina > Roupas > Shorts | 11,808 | 6.9% |
+| Moda Feminina > Roupas > Vestidos | 7,453 | 4.3% |
+| Moda Masculina > Roupas > Bermudas | 6,205 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,710 | 2.7% |
+| Moda Masculina > Roupas > Calças | 4,434 | 2.6% |
+| Infantil > Roupas > Bermudas | 4,384 | 2.6% |
+| Infantil > Roupas > Calças | 3,253 | 1.9% |
+| Moda Feminina > Moda Íntima > Calcinhas | 2,631 | 1.5% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
-- kit de 2 blocos de notas you can do this — R$ 25.99
-- Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
-- calça jeans slim plus size - black jeans — R$ 179.99
-- calça jeans slim plus size - black jeans — R$ 179.99
-- calça jeans slim plus size - black jeans — R$ 179.99
+- conjunto longo infantil jeans com bordado azul — R$ 139.99
+- conjunto longo infantil jeans com bordado azul — R$ 139.99
+- conjunto longo infantil jeans com bordado azul — R$ 139.99
+- conjunto longo infantil jeans com bordado azul — R$ 139.99
+- conjunto infantil de moletom liberty marrom — R$ 79.99
 
 **Clovis Calçados BR**
 
