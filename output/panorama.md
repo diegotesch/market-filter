@@ -1,18 +1,18 @@
 # Panorama do catalogo
 
-- **171,785** produtos coletados
+- **169,191** produtos coletados
 - **10** feed(s)
 
-- **171,785** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **169,191** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 155,739 | 90.7% |
+| C&A BR | 153,146 | 90.5% |
 | Clovis Calçados BR | 8,198 | 4.8% |
-| Kabum BR | 4,153 | 2.4% |
-| Lauri Esporte | 2,090 | 1.2% |
+| Kabum BR | 4,167 | 2.5% |
+| Lauri Esporte | 2,075 | 1.2% |
 | Alianças Imperiais BR | 560 | 0.3% |
 | Afiliados Galícia Educação | 543 | 0.3% |
 | Legale Lover BR | 473 | 0.3% |
@@ -23,56 +23,56 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 67,624 | 39.4% |
-| R$ 100 a 250 | 67,181 | 39.1% |
-| ate R$ 50 | 27,674 | 16.1% |
-| R$ 250 a 500 | 4,984 | 2.9% |
-| R$ 500 a 1.000 | 2,496 | 1.5% |
-| acima de R$ 1.000 | 1,826 | 1.1% |
+| R$ 100 a 250 | 66,724 | 39.4% |
+| R$ 50 a 100 | 66,365 | 39.2% |
+| ate R$ 50 | 26,819 | 15.9% |
+| R$ 250 a 500 | 4,966 | 2.9% |
+| R$ 500 a 1.000 | 2,482 | 1.5% |
+| acima de R$ 1.000 | 1,835 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 82,353 | 47.9% |
+| C&A | 79,926 | 47.2% |
 | Moleca | 551 | 0.3% |
 | Galícia Educação | 543 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
-| ASICS | 503 | 0.3% |
+| ASICS | 502 | 0.3% |
 | Legale Educacional | 473 | 0.3% |
-| ON Running | 461 | 0.3% |
-| Modare | 425 | 0.2% |
-| Melissa | 425 | 0.2% |
+| ON Running | 454 | 0.3% |
+| Modare | 425 | 0.3% |
+| Melissa | 425 | 0.3% |
 | Columbia | 356 | 0.2% |
-| New Balance | 335 | 0.2% |
+| New Balance | 330 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 35,140 | 20.5% |
-| Moda Masculina > Roupas > Blusas | 14,144 | 8.2% |
-| Moda Feminina > Roupas > Calças | 13,517 | 7.9% |
-| Infantil > Roupas > Blusas | 12,049 | 7.0% |
-| Moda Feminina > Roupas > Shorts | 11,715 | 6.8% |
-| Moda Feminina > Roupas > Vestidos | 7,473 | 4.4% |
-| Moda Masculina > Roupas > Bermudas | 6,252 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,762 | 2.8% |
-| Moda Masculina > Roupas > Calças | 4,404 | 2.6% |
-| Infantil > Roupas > Bermudas | 4,379 | 2.5% |
-| Infantil > Roupas > Calças | 3,327 | 1.9% |
-| Moda Feminina > Moda Íntima > Calcinhas | 2,631 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 34,386 | 20.3% |
+| Moda Masculina > Roupas > Blusas | 13,917 | 8.2% |
+| Moda Feminina > Roupas > Calças | 13,439 | 7.9% |
+| Infantil > Roupas > Blusas | 11,686 | 6.9% |
+| Moda Feminina > Roupas > Shorts | 11,630 | 6.9% |
+| Moda Feminina > Roupas > Vestidos | 7,289 | 4.3% |
+| Moda Masculina > Roupas > Bermudas | 6,180 | 3.7% |
+| Moda Feminina > Roupas > Saias | 4,647 | 2.7% |
+| Moda Masculina > Roupas > Calças | 4,363 | 2.6% |
+| Infantil > Roupas > Bermudas | 4,307 | 2.5% |
+| Infantil > Roupas > Calças | 3,280 | 1.9% |
+| Moda Feminina > Moda Íntima > Calcinhas | 2,607 | 1.5% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
-- body infantil de algodão manga longa estampado amarelo — R$ 39.99
-- kit de 2 blocos de notas you can do this — R$ 25.99
-- body infantil de algodão manga longa estampado amarelo — R$ 39.99
-- Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
-- body infantil de algodão manga curta estampado rosa — R$ 39.99
+- camiseta infantil futebol americano verde — R$ 39.99
+- body infantil de algodão manga curta básico off white — R$ 25.99
+- vestido infantil hello kitty - azul claro — R$ 69.99
+- body infantil de algodão manga curta básico off white — R$ 25.99
+- vestido infantil hello kitty - azul claro — R$ 69.99
 
 **Clovis Calçados BR**
 
