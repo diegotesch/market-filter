@@ -1,18 +1,18 @@
 # Panorama do catalogo
 
-- **168,143** produtos coletados
+- **166,762** produtos coletados
 - **10** feed(s)
 
-- **168,143** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **166,762** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 152,120 | 90.5% |
+| C&A BR | 150,744 | 90.4% |
 | Clovis Calçados BR | 8,198 | 4.9% |
-| Kabum BR | 4,162 | 2.5% |
-| Lauri Esporte | 2,058 | 1.2% |
+| Kabum BR | 4,163 | 2.5% |
+| Lauri Esporte | 2,052 | 1.2% |
 | Alianças Imperiais BR | 560 | 0.3% |
 | Afiliados Galícia Educação | 543 | 0.3% |
 | Legale Lover BR | 473 | 0.3% |
@@ -23,55 +23,55 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 100 a 250 | 66,536 | 39.6% |
-| R$ 50 a 100 | 65,849 | 39.2% |
-| ate R$ 50 | 26,457 | 15.7% |
-| R$ 250 a 500 | 4,978 | 3.0% |
+| R$ 100 a 250 | 66,299 | 39.8% |
+| R$ 50 a 100 | 65,125 | 39.1% |
+| ate R$ 50 | 26,079 | 15.6% |
+| R$ 250 a 500 | 4,938 | 3.0% |
 | R$ 500 a 1.000 | 2,484 | 1.5% |
-| acima de R$ 1.000 | 1,839 | 1.1% |
+| acima de R$ 1.000 | 1,837 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 79,329 | 47.2% |
+| C&A | 78,520 | 47.1% |
 | Moleca | 551 | 0.3% |
 | Galícia Educação | 543 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
-| ASICS | 497 | 0.3% |
+| ASICS | 496 | 0.3% |
 | Legale Educacional | 473 | 0.3% |
-| ON Running | 448 | 0.3% |
+| ON Running | 444 | 0.3% |
 | Modare | 425 | 0.3% |
 | Melissa | 425 | 0.3% |
 | Columbia | 355 | 0.2% |
-| New Balance | 329 | 0.2% |
+| Molekinha | 328 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 34,157 | 20.3% |
-| Moda Masculina > Roupas > Blusas | 13,807 | 8.2% |
-| Moda Feminina > Roupas > Calças | 13,451 | 8.0% |
-| Moda Feminina > Roupas > Shorts | 11,601 | 6.9% |
-| Infantil > Roupas > Blusas | 11,575 | 6.9% |
-| Moda Feminina > Roupas > Vestidos | 7,193 | 4.3% |
-| Moda Masculina > Roupas > Bermudas | 6,077 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,580 | 2.7% |
-| Moda Masculina > Roupas > Calças | 4,315 | 2.6% |
-| Infantil > Roupas > Bermudas | 4,280 | 2.5% |
-| Infantil > Roupas > Calças | 3,206 | 1.9% |
-| Moda Feminina > Moda Íntima > Sutiãs | 2,571 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 33,968 | 20.4% |
+| Moda Masculina > Roupas > Blusas | 13,742 | 8.2% |
+| Moda Feminina > Roupas > Calças | 13,360 | 8.0% |
+| Moda Feminina > Roupas > Shorts | 11,446 | 6.9% |
+| Infantil > Roupas > Blusas | 11,334 | 6.8% |
+| Moda Feminina > Roupas > Vestidos | 7,114 | 4.3% |
+| Moda Masculina > Roupas > Bermudas | 6,005 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,544 | 2.7% |
+| Moda Masculina > Roupas > Calças | 4,273 | 2.6% |
+| Infantil > Roupas > Bermudas | 4,256 | 2.6% |
+| Infantil > Roupas > Calças | 3,185 | 1.9% |
+| Moda Feminina > Moda Íntima > Calcinhas | 2,567 | 1.5% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
 - kit de 2 blocos de notas you can do this — R$ 25.99
-- body infantil de algodão manga curta básico off white — R$ 25.99
 - Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
-- body infantil de algodão manga curta básico off white — R$ 25.99
+- calça jeans slim plus size - black jeans — R$ 179.99
+- calça jeans slim plus size - black jeans — R$ 179.99
 - calça jeans slim plus size - black jeans — R$ 179.99
 
 **Clovis Calçados BR**
