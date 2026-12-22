@@ -1,77 +1,77 @@
 # Panorama do catalogo
 
-- **166,762** produtos coletados
+- **166,639** produtos coletados
 - **10** feed(s)
 
-- **166,762** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **166,639** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 150,744 | 90.4% |
+| C&A BR | 150,569 | 90.4% |
 | Clovis Calçados BR | 8,198 | 4.9% |
-| Kabum BR | 4,163 | 2.5% |
-| Lauri Esporte | 2,052 | 1.2% |
+| Kabum BR | 4,209 | 2.5% |
+| Lauri Esporte | 2,059 | 1.2% |
 | Alianças Imperiais BR | 560 | 0.3% |
 | Afiliados Galícia Educação | 543 | 0.3% |
 | Legale Lover BR | 473 | 0.3% |
-| Shark-Ninja BR | 24 | 0.0% |
+| Shark-Ninja BR | 23 | 0.0% |
 | Exypna | 5 | 0.0% |
 
 ## Faixas de preco
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 100 a 250 | 66,299 | 39.8% |
-| R$ 50 a 100 | 65,125 | 39.1% |
-| ate R$ 50 | 26,079 | 15.6% |
-| R$ 250 a 500 | 4,938 | 3.0% |
-| R$ 500 a 1.000 | 2,484 | 1.5% |
-| acima de R$ 1.000 | 1,837 | 1.1% |
+| R$ 100 a 250 | 66,300 | 39.8% |
+| R$ 50 a 100 | 65,015 | 39.0% |
+| ate R$ 50 | 26,046 | 15.6% |
+| R$ 250 a 500 | 4,929 | 3.0% |
+| R$ 500 a 1.000 | 2,494 | 1.5% |
+| acima de R$ 1.000 | 1,855 | 1.1% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 78,520 | 47.1% |
+| C&A | 78,609 | 47.2% |
 | Moleca | 551 | 0.3% |
 | Galícia Educação | 543 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
-| ASICS | 496 | 0.3% |
+| ASICS | 491 | 0.3% |
 | Legale Educacional | 473 | 0.3% |
-| ON Running | 444 | 0.3% |
+| ON Running | 459 | 0.3% |
 | Modare | 425 | 0.3% |
 | Melissa | 425 | 0.3% |
-| Columbia | 355 | 0.2% |
+| Columbia | 356 | 0.2% |
 | Molekinha | 328 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 33,968 | 20.4% |
-| Moda Masculina > Roupas > Blusas | 13,742 | 8.2% |
-| Moda Feminina > Roupas > Calças | 13,360 | 8.0% |
-| Moda Feminina > Roupas > Shorts | 11,446 | 6.9% |
-| Infantil > Roupas > Blusas | 11,334 | 6.8% |
-| Moda Feminina > Roupas > Vestidos | 7,114 | 4.3% |
-| Moda Masculina > Roupas > Bermudas | 6,005 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,544 | 2.7% |
-| Moda Masculina > Roupas > Calças | 4,273 | 2.6% |
-| Infantil > Roupas > Bermudas | 4,256 | 2.6% |
-| Infantil > Roupas > Calças | 3,185 | 1.9% |
+| Moda Feminina > Roupas > Blusas | 34,004 | 20.4% |
+| Moda Masculina > Roupas > Blusas | 13,771 | 8.3% |
+| Moda Feminina > Roupas > Calças | 13,374 | 8.0% |
+| Moda Feminina > Roupas > Shorts | 11,341 | 6.8% |
+| Infantil > Roupas > Blusas | 11,304 | 6.8% |
+| Moda Feminina > Roupas > Vestidos | 7,139 | 4.3% |
+| Moda Masculina > Roupas > Bermudas | 5,980 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,558 | 2.7% |
+| Moda Masculina > Roupas > Calças | 4,262 | 2.6% |
+| Infantil > Roupas > Bermudas | 4,222 | 2.5% |
+| Infantil > Roupas > Calças | 3,169 | 1.9% |
 | Moda Feminina > Moda Íntima > Calcinhas | 2,567 | 1.5% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
+- body infantil de algodão simba bege — R$ 39.99
 - kit de 2 blocos de notas you can do this — R$ 25.99
+- kit de 2 calças infantil de algodão colorido — R$ 89.99
 - Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
-- calça jeans slim plus size - black jeans — R$ 179.99
-- calça jeans slim plus size - black jeans — R$ 179.99
 - calça jeans slim plus size - black jeans — R$ 179.99
 
 **Clovis Calçados BR**
@@ -86,7 +86,7 @@
 
 - Switch 16 Portas TP-Link 10/100 Mbps TL-SF1016D — R$ 219.90
 - Cabo Extensor USB 2.0 A Macho x USB 2.0 A Fêmea, PlusCable, 3 metros - — R$ 9.90
-- Cabo USB A para USB B Plus Cable, para Impressora, 1.8 Metros - PC-USB — R$ 8.90
+- Cabo USB A para USB B Plus Cable, para Impressora, 1.8 Metros - PC-USB — R$ 10.90
 - Cabo USB A para USB B Plus Cable, para Impressora, 5 Metros - PC-USB50 — R$ 16.90
 - Adaptador Wireless TP-Link TL-WN821N, USB, 300M — R$ 69.90
 
