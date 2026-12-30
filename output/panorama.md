@@ -1,18 +1,18 @@
 # Panorama do catalogo
 
-- **165,065** produtos coletados
+- **164,712** produtos coletados
 - **10** feed(s)
 
-- **165,065** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **164,712** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 148,806 | 90.1% |
+| C&A BR | 148,458 | 90.1% |
 | Clovis Calçados BR | 8,198 | 5.0% |
-| Kabum BR | 4,443 | 2.7% |
-| Lauri Esporte | 2,014 | 1.2% |
+| Kabum BR | 4,452 | 2.7% |
+| Lauri Esporte | 2,000 | 1.2% |
 | Alianças Imperiais BR | 560 | 0.3% |
 | Afiliados Galícia Educação | 543 | 0.3% |
 | Legale Lover BR | 473 | 0.3% |
@@ -23,56 +23,56 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 66,401 | 40.2% |
-| R$ 100 a 250 | 62,312 | 37.7% |
-| ate R$ 50 | 27,175 | 16.5% |
-| R$ 250 a 500 | 4,698 | 2.8% |
-| R$ 500 a 1.000 | 2,530 | 1.5% |
-| acima de R$ 1.000 | 1,949 | 1.2% |
+| R$ 50 a 100 | 66,206 | 40.2% |
+| R$ 100 a 250 | 62,229 | 37.8% |
+| ate R$ 50 | 27,113 | 16.5% |
+| R$ 250 a 500 | 4,700 | 2.9% |
+| R$ 500 a 1.000 | 2,546 | 1.5% |
+| acima de R$ 1.000 | 1,918 | 1.2% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 78,070 | 47.3% |
+| C&A | 77,858 | 47.3% |
 | Moleca | 551 | 0.3% |
 | Galícia Educação | 543 | 0.3% |
 | Beira Rio | 506 | 0.3% |
 | Vizzano | 504 | 0.3% |
-| ASICS | 482 | 0.3% |
+| ASICS | 479 | 0.3% |
 | Legale Educacional | 473 | 0.3% |
-| ON Running | 443 | 0.3% |
+| ON Running | 435 | 0.3% |
 | Modare | 425 | 0.3% |
 | Melissa | 425 | 0.3% |
-| Columbia | 353 | 0.2% |
+| Columbia | 351 | 0.2% |
 | Molekinha | 328 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 34,003 | 20.6% |
-| Moda Masculina > Roupas > Blusas | 13,344 | 8.1% |
-| Moda Feminina > Roupas > Calças | 13,328 | 8.1% |
-| Moda Feminina > Roupas > Shorts | 11,109 | 6.7% |
-| Infantil > Roupas > Blusas | 11,053 | 6.7% |
-| Moda Feminina > Roupas > Vestidos | 6,863 | 4.2% |
-| Moda Masculina > Roupas > Bermudas | 5,896 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,468 | 2.7% |
-| Moda Masculina > Roupas > Calças | 4,209 | 2.5% |
-| Infantil > Roupas > Bermudas | 4,194 | 2.5% |
-| Infantil > Roupas > Calças | 3,178 | 1.9% |
-| Moda Feminina > Moda Íntima > Sutiãs | 2,524 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 33,871 | 20.6% |
+| Moda Feminina > Roupas > Calças | 13,292 | 8.1% |
+| Moda Masculina > Roupas > Blusas | 13,271 | 8.1% |
+| Infantil > Roupas > Blusas | 11,124 | 6.8% |
+| Moda Feminina > Roupas > Shorts | 11,006 | 6.7% |
+| Moda Feminina > Roupas > Vestidos | 6,835 | 4.1% |
+| Moda Masculina > Roupas > Bermudas | 5,885 | 3.6% |
+| Moda Feminina > Roupas > Saias | 4,452 | 2.7% |
+| Infantil > Roupas > Bermudas | 4,214 | 2.6% |
+| Moda Masculina > Roupas > Calças | 4,198 | 2.5% |
+| Infantil > Roupas > Calças | 3,150 | 1.9% |
+| Moda Feminina > Moda Íntima > Sutiãs | 2,528 | 1.5% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
-- body de algodão infantil manga longa rosa claro — R$ 25.99
+- body vestido infantil de algodão manga longa floral rosa — R$ 89.99
 - kit de 2 blocos de notas you can do this — R$ 25.99
-- body de algodão infantil manga longa rosa claro — R$ 25.99
+- body vestido infantil de algodão manga longa floral rosa — R$ 89.99
 - Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
-- body de algodão infantil manga longa rosa claro — R$ 25.99
+- body vestido infantil de algodão manga longa floral rosa — R$ 89.99
 
 **Clovis Calçados BR**
 
@@ -84,11 +84,11 @@
 
 **Kabum BR**
 
-- Switch 16 Portas TP-Link 10/100 Mbps TL-SF1016D — R$ 219.90
+- Switch 16 Portas TP-Link 10/100 Mbps TL-SF1016D — R$ 239.90
 - Cabo Extensor USB 2.0 A Macho x USB 2.0 A Fêmea, PlusCable, 3 metros - — R$ 9.90
 - Cabo USB A para USB B Plus Cable, para Impressora, 5 Metros - PC-USB50 — R$ 16.90
 - Adaptador Wireless TP-Link TL-WN821N, USB, 300M — R$ 69.90
-- Apresentador sem fio Logitech R400 com Laser Pointer Vermelho, Conexão — R$ 139.99
+- Pen Drive 16GB SanDisk Cruzer Blade, USB 2.0, Preto - SDCZ50-016G-B35 — R$ 59.99
 
 **Lauri Esporte**
 
