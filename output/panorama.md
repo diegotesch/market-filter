@@ -1,21 +1,22 @@
 # Panorama do catalogo
 
-- **164,712** produtos coletados
-- **10** feed(s)
+- **233,650** produtos coletados
+- **20** feed(s)
 
-- **164,712** com preco valido (mediana R$ 99.99, min R$ 2.90, max R$ 76,999.99)
+- **233,650** com preco valido (mediana R$ 99.99, min R$ 0.01, max R$ 4,850,000.00)
 
 ## Lojas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A BR | 148,458 | 90.1% |
-| Clovis Calçados BR | 8,198 | 5.0% |
-| Kabum BR | 4,452 | 2.7% |
-| Lauri Esporte | 2,000 | 1.2% |
-| Alianças Imperiais BR | 560 | 0.3% |
-| Afiliados Galícia Educação | 543 | 0.3% |
-| Legale Lover BR | 473 | 0.3% |
+| C&A BR | 147,311 | 63.0% |
+| NIVO | 69,995 | 30.0% |
+| Clovis Calçados BR | 8,198 | 3.5% |
+| Kabum BR | 4,475 | 1.9% |
+| Lauri Esporte | 1,995 | 0.9% |
+| Afiliados Galícia Educação | 615 | 0.3% |
+| Alianças Imperiais BR | 560 | 0.2% |
+| Legale Lover BR | 473 | 0.2% |
 | Shark-Ninja BR | 23 | 0.0% |
 | Exypna | 5 | 0.0% |
 
@@ -23,56 +24,64 @@
 
 | | Produtos | % |
 |---|---:|---:|
-| R$ 50 a 100 | 66,206 | 40.2% |
-| R$ 100 a 250 | 62,229 | 37.8% |
-| ate R$ 50 | 27,113 | 16.5% |
-| R$ 250 a 500 | 4,700 | 2.9% |
-| R$ 500 a 1.000 | 2,546 | 1.5% |
-| acima de R$ 1.000 | 1,918 | 1.2% |
+| R$ 50 a 100 | 79,935 | 34.2% |
+| R$ 100 a 250 | 78,928 | 33.8% |
+| ate R$ 50 | 49,019 | 21.0% |
+| R$ 250 a 500 | 13,454 | 5.8% |
+| R$ 500 a 1.000 | 6,685 | 2.9% |
+| acima de R$ 1.000 | 5,629 | 2.4% |
 
 ## Marcas
 
 | | Produtos | % |
 |---|---:|---:|
-| C&A | 77,858 | 47.3% |
-| Moleca | 551 | 0.3% |
-| Galícia Educação | 543 | 0.3% |
-| Beira Rio | 506 | 0.3% |
-| Vizzano | 504 | 0.3% |
-| ASICS | 479 | 0.3% |
-| Legale Educacional | 473 | 0.3% |
-| ON Running | 435 | 0.3% |
-| Modare | 425 | 0.3% |
-| Melissa | 425 | 0.3% |
-| Columbia | 351 | 0.2% |
-| Molekinha | 328 | 0.2% |
+| C&A | 77,417 | 33.1% |
+| Galícia Educação | 615 | 0.3% |
+| Moleca | 551 | 0.2% |
+| Beira Rio | 506 | 0.2% |
+| Vizzano | 504 | 0.2% |
+| Jóias Prime | 500 | 0.2% |
+| ASICS | 482 | 0.2% |
+| Legale Educacional | 473 | 0.2% |
+| ON Running | 437 | 0.2% |
+| Melissa | 431 | 0.2% |
+| Modare | 425 | 0.2% |
+| Loja Pinus | 416 | 0.2% |
 
 ## Categorias
 
 | | Produtos | % |
 |---|---:|---:|
-| Moda Feminina > Roupas > Blusas | 33,871 | 20.6% |
-| Moda Feminina > Roupas > Calças | 13,292 | 8.1% |
-| Moda Masculina > Roupas > Blusas | 13,271 | 8.1% |
-| Infantil > Roupas > Blusas | 11,124 | 6.8% |
-| Moda Feminina > Roupas > Shorts | 11,006 | 6.7% |
-| Moda Feminina > Roupas > Vestidos | 6,835 | 4.1% |
-| Moda Masculina > Roupas > Bermudas | 5,885 | 3.6% |
-| Moda Feminina > Roupas > Saias | 4,452 | 2.7% |
-| Infantil > Roupas > Bermudas | 4,214 | 2.6% |
-| Moda Masculina > Roupas > Calças | 4,198 | 2.5% |
-| Infantil > Roupas > Calças | 3,150 | 1.9% |
-| Moda Feminina > Moda Íntima > Sutiãs | 2,528 | 1.5% |
+| Moda Feminina > Roupas > Blusas | 33,600 | 14.4% |
+| Moda Masculina > Roupas > Blusas | 13,146 | 5.6% |
+| Moda Feminina > Roupas > Calças | 13,116 | 5.6% |
+| Infantil > Roupas > Blusas | 11,091 | 4.7% |
+| Moda Feminina > Roupas > Shorts | 10,897 | 4.7% |
+| Outros produtos | 9,054 | 3.9% |
+| Moda Feminina > Roupas > Vestidos | 6,775 | 2.9% |
+| Moda Masculina > Roupas > Bermudas | 5,839 | 2.5% |
+| Moda Feminina > Roupas > Saias | 4,391 | 1.9% |
+| Infantil > Roupas > Bermudas | 4,202 | 1.8% |
+| Moda Masculina > Roupas > Calças | 4,194 | 1.8% |
+| Infantil > Roupas > Calças | 3,151 | 1.3% |
 
 ## Exemplos de produto
 
 **C&A BR**
 
-- body vestido infantil de algodão manga longa floral rosa — R$ 89.99
+- conjunto curto infantil de algodão laranja — R$ 69.99
+- conjunto curto infantil de algodão laranja — R$ 69.99
+- conjunto curto infantil de algodão laranja — R$ 69.99
 - kit de 2 blocos de notas you can do this — R$ 25.99
-- body vestido infantil de algodão manga longa floral rosa — R$ 89.99
-- Kit de 3 Cadernos de Papel Estampados Quadriculados Multicor — R$ 39.99
-- body vestido infantil de algodão manga longa floral rosa — R$ 89.99
+- vestido infantil de algodão manga longa floral azul — R$ 59.99
+
+**NIVO**
+
+- Kit Presente G — R$ 318.80
+- Vela PINHEIRO — R$ 34.80
+- Kit 3 Calcinhas Pós-parto Alta Confort — R$ 239.90
+- Calcinha Pós-parto Alta Firm c/ Fechos — R$ 84.90
+- Chemise CHIARA — R$ 239.00
 
 **Clovis Calçados BR**
 
@@ -97,14 +106,6 @@
 - Tênis On Running The Roger Advantage Masculino Branco 40 — R$ 989.10
 - Tênis On Running The Roger Advantage Masculino Branco 41 — R$ 989.10
 - Tênis On Running The Roger Advantage Masculino Branco 42 — R$ 989.10
-
-**Alianças Imperiais BR**
-
-- (COMBO) Par de alianças 6mm abaulada+ anel mod. Madrid — R$ 457.90
-- (COMBO) Par de alianças 6mm mod. A4 abaulada+ anel Rainha — R$ 457.90
-- (COMBO) Par de alianças 6mm mod. A6 abaulada+ anel Princesa — R$ 457.90
-- (COMBO) Par de alianças 6mm Mod. R5+ Anel Princesa — R$ 457.90
-- (COMBO) Par de alianças 8mm mod R8 + anel Rainha — R$ 475.90
 
 **Afiliados Galícia Educação**
 
